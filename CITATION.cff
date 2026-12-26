@@ -1,0 +1,28 @@
+﻿cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "CCR-M7: Class-Conditional Risk-Calibrated Rejection for Open-World Intrusion Detection"
+type: software
+authors:
+  - family-names: "Al Amien"
+    given-names: "Januar"
+    email: "januaralamien@umri.ac.id"
+    affiliation: "Universitas Muhammadiyah Riau"
+    orcid: "https://orcid.org/0000-0002-6382-6536"
+  - family-names: "Ab Ghani"
+    given-names: "Hadhrami"
+    affiliation: "Universiti Malaysia Kelantan"
+  - family-names: "Md Saleh"
+    given-names: "Nurul Izrin"
+    affiliation: "Universiti Teknikal Malaysia Melaka"
+  - family-names: "Soni"
+    given-names: "Soni"
+    affiliation: "Universitas Muhammadiyah Riau"
+version: "0.1.0"
+date-released: "2026-12-26"
+license: MIT
+keywords:
+  - intrusion detection
+  - open-set recognition
+  - distribution shift
+  - calibrated rejection
+  - risk allocation

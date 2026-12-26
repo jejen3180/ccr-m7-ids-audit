@@ -1,0 +1,22 @@
+X-IIoTID residual-leakage audit (v5 clean pipeline, partition 0, chronological 60/40)
+dropped columns = ['Date', 'Timestamp', 'Scr_IP', 'Des_IP', 'Scr_port', 'Des_port', '__dt', 'class2', 'class3']
+n_features=78, n_train=302460, n_test=276326, n_unknown_test=81968
+split_clean overlap removed=5454
+Top 15 transformed features by ANOVA F (unknown vs known in test; diagnostic only):
+  col[28]: F_unknown_vs_known=nan, F_known_train=nan
+  col[29]: F_unknown_vs_known=nan, F_known_train=nan
+  col[3]: F_unknown_vs_known=210297.6, F_known_train=13150.7
+  col[58]: F_unknown_vs_known=78287.2, F_known_train=26956.1
+  col[5]: F_unknown_vs_known=54853.5, F_known_train=7888.3
+  col[75]: F_unknown_vs_known=39556.5, F_known_train=4070.1
+  col[30]: F_unknown_vs_known=37679.4, F_known_train=17676.0
+  col[31]: F_unknown_vs_known=35788.7, F_known_train=17934.8
+  col[76]: F_unknown_vs_known=32685.6, F_known_train=44423.5
+  col[70]: F_unknown_vs_known=31068.7, F_known_train=6772.6
+  col[60]: F_unknown_vs_known=19548.6, F_known_train=231.1
+  col[56]: F_unknown_vs_known=15746.4, F_known_train=25332.0
+  col[32]: F_unknown_vs_known=15547.3, F_known_train=23211.2
+  col[44]: F_unknown_vs_known=15173.4, F_known_train=5417.6
+  col[37]: F_unknown_vs_known=15149.3, F_known_train=23499.0
+Max F_known_train=nan at col[28]
+Exact feature-duplicate rows shared train/test (after split_clean dedup): 0

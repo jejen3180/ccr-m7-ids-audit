@@ -1,0 +1,69 @@
+{
+  "dataset": "xiiotid",
+  "part_seed": 2026,
+  "n_partitions": 10,
+  "n_seeds": 3,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "partitions": [
+    {
+      "known": [
+        "C&C",
+        "Dictionary",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware"
+      ],
+      "openness": 0.09861218113400272,
+      "n_known_attack_in_test": 6,
+      "partition": 6
+    },
+    {
+      "known": [
+        "BruteForce",
+        "Dictionary",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing"
+      ],
+      "unknown": [
+        "C&C",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "Modbus_register_reading",
+        "RDOS",
+        "crypto-ransomware",
+        "insider_malcious"
+      ],
+      "openness": 0.1436511614223248,
+      "n_known_attack_in_test": 4,
+      "partition": 7
+    }
+  ]
+}

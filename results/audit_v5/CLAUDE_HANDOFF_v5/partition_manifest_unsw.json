@@ -1,0 +1,203 @@
+{
+  "dataset": "unsw",
+  "part_seed": 2026,
+  "n_partitions": 10,
+  "n_seeds": 3,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "partitions": [
+    {
+      "known": [
+        "Analysis",
+        "DoS",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "Backdoor",
+        "Exploits",
+        "Shellcode",
+        "Worms"
+      ],
+      "openness": 0.1339745962155614,
+      "n_known_attack_in_test": 5,
+      "partition": 0
+    },
+    {
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "Fuzzers",
+        "Shellcode",
+        "Worms"
+      ],
+      "openness": 0.09251478702696991,
+      "n_known_attack_in_test": 6,
+      "partition": 1
+    },
+    {
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Generic",
+        "Normal",
+        "Shellcode"
+      ],
+      "unknown": [
+        "Fuzzers",
+        "Reconnaissance",
+        "Worms"
+      ],
+      "openness": 0.09251478702696991,
+      "n_known_attack_in_test": 6,
+      "partition": 2
+    },
+    {
+      "known": [
+        "Analysis",
+        "DoS",
+        "Fuzzers",
+        "Normal",
+        "Shellcode"
+      ],
+      "unknown": [
+        "Backdoor",
+        "Exploits",
+        "Generic",
+        "Reconnaissance",
+        "Worms"
+      ],
+      "openness": 0.18350341907227397,
+      "n_known_attack_in_test": 4,
+      "partition": 3
+    },
+    {
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "Exploits",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "DoS",
+        "Fuzzers",
+        "Generic",
+        "Shellcode",
+        "Worms"
+      ],
+      "openness": 0.18350341907227397,
+      "n_known_attack_in_test": 4,
+      "partition": 4
+    },
+    {
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Shellcode"
+      ],
+      "unknown": [
+        "DoS",
+        "Reconnaissance",
+        "Worms"
+      ],
+      "openness": 0.09251478702696991,
+      "n_known_attack_in_test": 6,
+      "partition": 5
+    },
+    {
+      "known": [
+        "Backdoor",
+        "Exploits",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "Analysis",
+        "DoS",
+        "Fuzzers",
+        "Shellcode",
+        "Worms"
+      ],
+      "openness": 0.18350341907227397,
+      "n_known_attack_in_test": 4,
+      "partition": 6
+    },
+    {
+      "known": [
+        "Backdoor",
+        "DoS",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance",
+        "Shellcode"
+      ],
+      "unknown": [
+        "Analysis",
+        "Exploits",
+        "Worms"
+      ],
+      "openness": 0.09251478702696991,
+      "n_known_attack_in_test": 6,
+      "partition": 7
+    },
+    {
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "DoS",
+        "Exploits",
+        "Shellcode",
+        "Worms"
+      ],
+      "openness": 0.1339745962155614,
+      "n_known_attack_in_test": 5,
+      "partition": 8
+    },
+    {
+      "known": [
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "Analysis",
+        "Shellcode",
+        "Worms"
+      ],
+      "openness": 0.09251478702696991,
+      "n_known_attack_in_test": 6,
+      "partition": 9
+    }
+  ]
+}

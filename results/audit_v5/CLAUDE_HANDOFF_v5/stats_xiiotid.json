@@ -1,0 +1,1556 @@
+{
+  "splits": [
+    {
+      "train_known": 378075,
+      "test_known": 194358,
+      "test_unknown": 81968,
+      "removed_overlap": 5454,
+      "test_known_labels": {
+        "Normal": 168732,
+        "Exfiltration": 14014,
+        "insider_malcious": 8788,
+        "Modbus_register_reading": 1144,
+        "Dictionary": 1039,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "RDOS": 49021,
+        "BruteForce": 29913,
+        "C&C": 1852,
+        "fuzzing": 791,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 0,
+      "seed": 42,
+      "known": [
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "C&C",
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware",
+        "fuzzing"
+      ]
+    },
+    {
+      "train_known": 378075,
+      "test_known": 194358,
+      "test_unknown": 81968,
+      "removed_overlap": 5454,
+      "test_known_labels": {
+        "Normal": 168732,
+        "Exfiltration": 14014,
+        "insider_malcious": 8788,
+        "Modbus_register_reading": 1144,
+        "Dictionary": 1039,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "RDOS": 49021,
+        "BruteForce": 29913,
+        "C&C": 1852,
+        "fuzzing": 791,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 0,
+      "seed": 43,
+      "known": [
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "C&C",
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware",
+        "fuzzing"
+      ]
+    },
+    {
+      "train_known": 378075,
+      "test_known": 194358,
+      "test_unknown": 81968,
+      "removed_overlap": 5454,
+      "test_known_labels": {
+        "Normal": 168732,
+        "Exfiltration": 14014,
+        "insider_malcious": 8788,
+        "Modbus_register_reading": 1144,
+        "Dictionary": 1039,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "RDOS": 49021,
+        "BruteForce": 29913,
+        "C&C": 1852,
+        "fuzzing": 791,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 0,
+      "seed": 44,
+      "known": [
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "C&C",
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware",
+        "fuzzing"
+      ]
+    },
+    {
+      "train_known": 406321,
+      "test_known": 243376,
+      "test_unknown": 32798,
+      "removed_overlap": 5606,
+      "test_known_labels": {
+        "Normal": 168732,
+        "RDOS": 48950,
+        "Exfiltration": 14014,
+        "insider_malcious": 8788,
+        "Modbus_register_reading": 1144,
+        "Dictionary": 1039,
+        "fuzzing": 709
+      },
+      "test_unknown_labels": {
+        "BruteForce": 29913,
+        "C&C": 1852,
+        "Reverse_shell": 642,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 1,
+      "seed": 42,
+      "known": [
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "RDOS",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "C&C",
+        "Fake_notification",
+        "MitM",
+        "Reverse_shell",
+        "crypto-ransomware"
+      ]
+    },
+    {
+      "train_known": 406321,
+      "test_known": 243376,
+      "test_unknown": 32798,
+      "removed_overlap": 5606,
+      "test_known_labels": {
+        "Normal": 168732,
+        "RDOS": 48950,
+        "Exfiltration": 14014,
+        "insider_malcious": 8788,
+        "Modbus_register_reading": 1144,
+        "Dictionary": 1039,
+        "fuzzing": 709
+      },
+      "test_unknown_labels": {
+        "BruteForce": 29913,
+        "C&C": 1852,
+        "Reverse_shell": 642,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 1,
+      "seed": 43,
+      "known": [
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "RDOS",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "C&C",
+        "Fake_notification",
+        "MitM",
+        "Reverse_shell",
+        "crypto-ransomware"
+      ]
+    },
+    {
+      "train_known": 406321,
+      "test_known": 243376,
+      "test_unknown": 32798,
+      "removed_overlap": 5606,
+      "test_known_labels": {
+        "Normal": 168732,
+        "RDOS": 48950,
+        "Exfiltration": 14014,
+        "insider_malcious": 8788,
+        "Modbus_register_reading": 1144,
+        "Dictionary": 1039,
+        "fuzzing": 709
+      },
+      "test_unknown_labels": {
+        "BruteForce": 29913,
+        "C&C": 1852,
+        "Reverse_shell": 642,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 1,
+      "seed": 44,
+      "known": [
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "RDOS",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "C&C",
+        "Fake_notification",
+        "MitM",
+        "Reverse_shell",
+        "crypto-ransomware"
+      ]
+    },
+    {
+      "train_known": 386528,
+      "test_known": 209814,
+      "test_unknown": 66420,
+      "removed_overlap": 5546,
+      "test_known_labels": {
+        "Normal": 168732,
+        "BruteForce": 29800,
+        "insider_malcious": 8788,
+        "Modbus_register_reading": 1144,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "RDOS": 49021,
+        "Exfiltration": 14014,
+        "C&C": 1852,
+        "Dictionary": 1142,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 2,
+      "seed": 42,
+      "known": [
+        "BruteForce",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "C&C",
+        "Dictionary",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware"
+      ]
+    },
+    {
+      "train_known": 386528,
+      "test_known": 209814,
+      "test_unknown": 66420,
+      "removed_overlap": 5546,
+      "test_known_labels": {
+        "Normal": 168732,
+        "BruteForce": 29800,
+        "insider_malcious": 8788,
+        "Modbus_register_reading": 1144,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "RDOS": 49021,
+        "Exfiltration": 14014,
+        "C&C": 1852,
+        "Dictionary": 1142,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 2,
+      "seed": 43,
+      "known": [
+        "BruteForce",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "C&C",
+        "Dictionary",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware"
+      ]
+    },
+    {
+      "train_known": 386528,
+      "test_known": 209814,
+      "test_unknown": 66420,
+      "removed_overlap": 5546,
+      "test_known_labels": {
+        "Normal": 168732,
+        "BruteForce": 29800,
+        "insider_malcious": 8788,
+        "Modbus_register_reading": 1144,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "RDOS": 49021,
+        "Exfiltration": 14014,
+        "C&C": 1852,
+        "Dictionary": 1142,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 2,
+      "seed": 44,
+      "known": [
+        "BruteForce",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "C&C",
+        "Dictionary",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware"
+      ]
+    },
+    {
+      "train_known": 417937,
+      "test_known": 265029,
+      "test_unknown": 12231,
+      "removed_overlap": 4520,
+      "test_known_labels": {
+        "Normal": 168732,
+        "RDOS": 48950,
+        "BruteForce": 29800,
+        "Exfiltration": 14014,
+        "Modbus_register_reading": 1144,
+        "Dictionary": 1039,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "insider_malcious": 9988,
+        "C&C": 1852,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 3,
+      "seed": 42,
+      "known": [
+        "BruteForce",
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "RDOS",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing"
+      ],
+      "unknown": [
+        "C&C",
+        "Fake_notification",
+        "MitM",
+        "crypto-ransomware",
+        "insider_malcious"
+      ]
+    },
+    {
+      "train_known": 417937,
+      "test_known": 265029,
+      "test_unknown": 12231,
+      "removed_overlap": 4520,
+      "test_known_labels": {
+        "Normal": 168732,
+        "RDOS": 48950,
+        "BruteForce": 29800,
+        "Exfiltration": 14014,
+        "Modbus_register_reading": 1144,
+        "Dictionary": 1039,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "insider_malcious": 9988,
+        "C&C": 1852,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 3,
+      "seed": 43,
+      "known": [
+        "BruteForce",
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "RDOS",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing"
+      ],
+      "unknown": [
+        "C&C",
+        "Fake_notification",
+        "MitM",
+        "crypto-ransomware",
+        "insider_malcious"
+      ]
+    },
+    {
+      "train_known": 417937,
+      "test_known": 265029,
+      "test_unknown": 12231,
+      "removed_overlap": 4520,
+      "test_known_labels": {
+        "Normal": 168732,
+        "RDOS": 48950,
+        "BruteForce": 29800,
+        "Exfiltration": 14014,
+        "Modbus_register_reading": 1144,
+        "Dictionary": 1039,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "insider_malcious": 9988,
+        "C&C": 1852,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 3,
+      "seed": 44,
+      "known": [
+        "BruteForce",
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "RDOS",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing"
+      ],
+      "unknown": [
+        "C&C",
+        "Fake_notification",
+        "MitM",
+        "crypto-ransomware",
+        "insider_malcious"
+      ]
+    },
+    {
+      "train_known": 393767,
+      "test_known": 228859,
+      "test_unknown": 47314,
+      "removed_overlap": 5607,
+      "test_known_labels": {
+        "Normal": 168732,
+        "RDOS": 48950,
+        "insider_malcious": 8788,
+        "Dictionary": 1039,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "BruteForce": 29913,
+        "Exfiltration": 14014,
+        "C&C": 1852,
+        "Modbus_register_reading": 1144,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 4,
+      "seed": 42,
+      "known": [
+        "Dictionary",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Normal",
+        "RDOS",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "C&C",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "Modbus_register_reading",
+        "crypto-ransomware"
+      ]
+    },
+    {
+      "train_known": 393767,
+      "test_known": 228859,
+      "test_unknown": 47314,
+      "removed_overlap": 5607,
+      "test_known_labels": {
+        "Normal": 168732,
+        "RDOS": 48950,
+        "insider_malcious": 8788,
+        "Dictionary": 1039,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "BruteForce": 29913,
+        "Exfiltration": 14014,
+        "C&C": 1852,
+        "Modbus_register_reading": 1144,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 4,
+      "seed": 43,
+      "known": [
+        "Dictionary",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Normal",
+        "RDOS",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "C&C",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "Modbus_register_reading",
+        "crypto-ransomware"
+      ]
+    },
+    {
+      "train_known": 393767,
+      "test_known": 228859,
+      "test_unknown": 47314,
+      "removed_overlap": 5607,
+      "test_known_labels": {
+        "Normal": 168732,
+        "RDOS": 48950,
+        "insider_malcious": 8788,
+        "Dictionary": 1039,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "BruteForce": 29913,
+        "Exfiltration": 14014,
+        "C&C": 1852,
+        "Modbus_register_reading": 1144,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 4,
+      "seed": 44,
+      "known": [
+        "Dictionary",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Normal",
+        "RDOS",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "C&C",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "Modbus_register_reading",
+        "crypto-ransomware"
+      ]
+    },
+    {
+      "train_known": 396126,
+      "test_known": 234585,
+      "test_unknown": 42869,
+      "removed_overlap": 4326,
+      "test_known_labels": {
+        "Normal": 168732,
+        "RDOS": 48950,
+        "Exfiltration": 14014,
+        "C&C": 1850,
+        "Dictionary": 1039
+      },
+      "test_unknown_labels": {
+        "BruteForce": 29913,
+        "insider_malcious": 9988,
+        "Modbus_register_reading": 1144,
+        "fuzzing": 791,
+        "Reverse_shell": 642,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 5,
+      "seed": 42,
+      "known": [
+        "C&C",
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Normal",
+        "RDOS",
+        "Scanning_vulnerability",
+        "TCP Relay"
+      ],
+      "unknown": [
+        "BruteForce",
+        "Fake_notification",
+        "MitM",
+        "Modbus_register_reading",
+        "Reverse_shell",
+        "crypto-ransomware",
+        "fuzzing",
+        "insider_malcious"
+      ]
+    },
+    {
+      "train_known": 396126,
+      "test_known": 234585,
+      "test_unknown": 42869,
+      "removed_overlap": 4326,
+      "test_known_labels": {
+        "Normal": 168732,
+        "RDOS": 48950,
+        "Exfiltration": 14014,
+        "C&C": 1850,
+        "Dictionary": 1039
+      },
+      "test_unknown_labels": {
+        "BruteForce": 29913,
+        "insider_malcious": 9988,
+        "Modbus_register_reading": 1144,
+        "fuzzing": 791,
+        "Reverse_shell": 642,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 5,
+      "seed": 43,
+      "known": [
+        "C&C",
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Normal",
+        "RDOS",
+        "Scanning_vulnerability",
+        "TCP Relay"
+      ],
+      "unknown": [
+        "BruteForce",
+        "Fake_notification",
+        "MitM",
+        "Modbus_register_reading",
+        "Reverse_shell",
+        "crypto-ransomware",
+        "fuzzing",
+        "insider_malcious"
+      ]
+    },
+    {
+      "train_known": 396126,
+      "test_known": 234585,
+      "test_unknown": 42869,
+      "removed_overlap": 4326,
+      "test_known_labels": {
+        "Normal": 168732,
+        "RDOS": 48950,
+        "Exfiltration": 14014,
+        "C&C": 1850,
+        "Dictionary": 1039
+      },
+      "test_unknown_labels": {
+        "BruteForce": 29913,
+        "insider_malcious": 9988,
+        "Modbus_register_reading": 1144,
+        "fuzzing": 791,
+        "Reverse_shell": 642,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 5,
+      "seed": 44,
+      "known": [
+        "C&C",
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Normal",
+        "RDOS",
+        "Scanning_vulnerability",
+        "TCP Relay"
+      ],
+      "unknown": [
+        "BruteForce",
+        "Fake_notification",
+        "MitM",
+        "Modbus_register_reading",
+        "Reverse_shell",
+        "crypto-ransomware",
+        "fuzzing",
+        "insider_malcious"
+      ]
+    },
+    {
+      "train_known": 371390,
+      "test_known": 182903,
+      "test_unknown": 93339,
+      "removed_overlap": 5538,
+      "test_known_labels": {
+        "Normal": 168732,
+        "insider_malcious": 8788,
+        "C&C": 1850,
+        "Modbus_register_reading": 1144,
+        "Dictionary": 1039,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "RDOS": 49021,
+        "BruteForce": 29913,
+        "Exfiltration": 14014,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 6,
+      "seed": 42,
+      "known": [
+        "C&C",
+        "Dictionary",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware"
+      ]
+    },
+    {
+      "train_known": 371390,
+      "test_known": 182903,
+      "test_unknown": 93339,
+      "removed_overlap": 5538,
+      "test_known_labels": {
+        "Normal": 168732,
+        "insider_malcious": 8788,
+        "C&C": 1850,
+        "Modbus_register_reading": 1144,
+        "Dictionary": 1039,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "RDOS": 49021,
+        "BruteForce": 29913,
+        "Exfiltration": 14014,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 6,
+      "seed": 43,
+      "known": [
+        "C&C",
+        "Dictionary",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware"
+      ]
+    },
+    {
+      "train_known": 371390,
+      "test_known": 182903,
+      "test_unknown": 93339,
+      "removed_overlap": 5538,
+      "test_known_labels": {
+        "Normal": 168732,
+        "insider_malcious": 8788,
+        "C&C": 1850,
+        "Modbus_register_reading": 1144,
+        "Dictionary": 1039,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "RDOS": 49021,
+        "BruteForce": 29913,
+        "Exfiltration": 14014,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 6,
+      "seed": 44,
+      "known": [
+        "C&C",
+        "Dictionary",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware"
+      ]
+    },
+    {
+      "train_known": 376825,
+      "test_known": 200921,
+      "test_unknown": 76410,
+      "removed_overlap": 4449,
+      "test_known_labels": {
+        "Normal": 168732,
+        "BruteForce": 29800,
+        "Dictionary": 1039,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "RDOS": 49021,
+        "Exfiltration": 14014,
+        "insider_malcious": 9988,
+        "C&C": 1852,
+        "Modbus_register_reading": 1144,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 7,
+      "seed": 42,
+      "known": [
+        "BruteForce",
+        "Dictionary",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing"
+      ],
+      "unknown": [
+        "C&C",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "Modbus_register_reading",
+        "RDOS",
+        "crypto-ransomware",
+        "insider_malcious"
+      ]
+    },
+    {
+      "train_known": 376825,
+      "test_known": 200921,
+      "test_unknown": 76410,
+      "removed_overlap": 4449,
+      "test_known_labels": {
+        "Normal": 168732,
+        "BruteForce": 29800,
+        "Dictionary": 1039,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "RDOS": 49021,
+        "Exfiltration": 14014,
+        "insider_malcious": 9988,
+        "C&C": 1852,
+        "Modbus_register_reading": 1144,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 7,
+      "seed": 43,
+      "known": [
+        "BruteForce",
+        "Dictionary",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing"
+      ],
+      "unknown": [
+        "C&C",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "Modbus_register_reading",
+        "RDOS",
+        "crypto-ransomware",
+        "insider_malcious"
+      ]
+    },
+    {
+      "train_known": 376825,
+      "test_known": 200921,
+      "test_unknown": 76410,
+      "removed_overlap": 4449,
+      "test_known_labels": {
+        "Normal": 168732,
+        "BruteForce": 29800,
+        "Dictionary": 1039,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "RDOS": 49021,
+        "Exfiltration": 14014,
+        "insider_malcious": 9988,
+        "C&C": 1852,
+        "Modbus_register_reading": 1144,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 7,
+      "seed": 44,
+      "known": [
+        "BruteForce",
+        "Dictionary",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing"
+      ],
+      "unknown": [
+        "C&C",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "Modbus_register_reading",
+        "RDOS",
+        "crypto-ransomware",
+        "insider_malcious"
+      ]
+    },
+    {
+      "train_known": 423393,
+      "test_known": 273919,
+      "test_unknown": 2324,
+      "removed_overlap": 5537,
+      "test_known_labels": {
+        "Normal": 168732,
+        "RDOS": 48950,
+        "BruteForce": 29800,
+        "Exfiltration": 14014,
+        "insider_malcious": 8788,
+        "C&C": 1850,
+        "Modbus_register_reading": 1144,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "Dictionary": 1142,
+        "fuzzing": 791,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 8,
+      "seed": 42,
+      "known": [
+        "BruteForce",
+        "C&C",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "RDOS",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "Dictionary",
+        "Fake_notification",
+        "MitM",
+        "crypto-ransomware",
+        "fuzzing"
+      ]
+    },
+    {
+      "train_known": 423393,
+      "test_known": 273919,
+      "test_unknown": 2324,
+      "removed_overlap": 5537,
+      "test_known_labels": {
+        "Normal": 168732,
+        "RDOS": 48950,
+        "BruteForce": 29800,
+        "Exfiltration": 14014,
+        "insider_malcious": 8788,
+        "C&C": 1850,
+        "Modbus_register_reading": 1144,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "Dictionary": 1142,
+        "fuzzing": 791,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 8,
+      "seed": 43,
+      "known": [
+        "BruteForce",
+        "C&C",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "RDOS",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "Dictionary",
+        "Fake_notification",
+        "MitM",
+        "crypto-ransomware",
+        "fuzzing"
+      ]
+    },
+    {
+      "train_known": 423393,
+      "test_known": 273919,
+      "test_unknown": 2324,
+      "removed_overlap": 5537,
+      "test_known_labels": {
+        "Normal": 168732,
+        "RDOS": 48950,
+        "BruteForce": 29800,
+        "Exfiltration": 14014,
+        "insider_malcious": 8788,
+        "C&C": 1850,
+        "Modbus_register_reading": 1144,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "Dictionary": 1142,
+        "fuzzing": 791,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 8,
+      "seed": 44,
+      "known": [
+        "BruteForce",
+        "C&C",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "RDOS",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "Dictionary",
+        "Fake_notification",
+        "MitM",
+        "crypto-ransomware",
+        "fuzzing"
+      ]
+    },
+    {
+      "train_known": 396699,
+      "test_known": 226717,
+      "test_unknown": 49412,
+      "removed_overlap": 5651,
+      "test_known_labels": {
+        "Normal": 168732,
+        "BruteForce": 29800,
+        "Exfiltration": 14014,
+        "insider_malcious": 8788,
+        "C&C": 1850,
+        "Modbus_register_reading": 1144,
+        "Dictionary": 1039,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "RDOS": 49021,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 9,
+      "seed": 42,
+      "known": [
+        "BruteForce",
+        "C&C",
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware"
+      ]
+    },
+    {
+      "train_known": 396699,
+      "test_known": 226717,
+      "test_unknown": 49412,
+      "removed_overlap": 5651,
+      "test_known_labels": {
+        "Normal": 168732,
+        "BruteForce": 29800,
+        "Exfiltration": 14014,
+        "insider_malcious": 8788,
+        "C&C": 1850,
+        "Modbus_register_reading": 1144,
+        "Dictionary": 1039,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "RDOS": 49021,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 9,
+      "seed": 43,
+      "known": [
+        "BruteForce",
+        "C&C",
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware"
+      ]
+    },
+    {
+      "train_known": 396699,
+      "test_known": 226717,
+      "test_unknown": 49412,
+      "removed_overlap": 5651,
+      "test_known_labels": {
+        "Normal": 168732,
+        "BruteForce": 29800,
+        "Exfiltration": 14014,
+        "insider_malcious": 8788,
+        "C&C": 1850,
+        "Modbus_register_reading": 1144,
+        "Dictionary": 1039,
+        "fuzzing": 709,
+        "Reverse_shell": 641
+      },
+      "test_unknown_labels": {
+        "RDOS": 49021,
+        "crypto-ransomware": 301,
+        "MitM": 76,
+        "Fake_notification": 14
+      },
+      "dataset": "xiiotid",
+      "partition": 9,
+      "seed": 44,
+      "known": [
+        "BruteForce",
+        "C&C",
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware"
+      ]
+    }
+  ],
+  "shift": [
+    {
+      "dataset": "xiiotid",
+      "partition": 0,
+      "openness": 0.1201173098718803,
+      "mmd_known_train_vs_known_test": 0.016831398010253906,
+      "mmd_known_train_vs_unknown_test": 0.06623923778533936,
+      "test_known_label_count": 6
+    },
+    {
+      "dataset": "xiiotid",
+      "partition": 1,
+      "openness": 0.09861218113400272,
+      "mmd_known_train_vs_known_test": 0.010862350463867188,
+      "mmd_known_train_vs_unknown_test": 0.14193308353424072,
+      "test_known_label_count": 7
+    },
+    {
+      "dataset": "xiiotid",
+      "partition": 2,
+      "openness": 0.1201173098718803,
+      "mmd_known_train_vs_known_test": 0.011356830596923828,
+      "mmd_known_train_vs_unknown_test": 0.09829509258270264,
+      "test_known_label_count": 6
+    },
+    {
+      "dataset": "xiiotid",
+      "partition": 3,
+      "openness": 0.07886762705632344,
+      "mmd_known_train_vs_known_test": 0.008494853973388672,
+      "mmd_known_train_vs_unknown_test": 0.38399672508239746,
+      "test_known_label_count": 8
+    },
+    {
+      "dataset": "xiiotid",
+      "partition": 4,
+      "openness": 0.1201173098718803,
+      "mmd_known_train_vs_known_test": 0.008368492126464844,
+      "mmd_known_train_vs_unknown_test": 0.12266957759857178,
+      "test_known_label_count": 6
+    },
+    {
+      "dataset": "xiiotid",
+      "partition": 5,
+      "openness": 0.1436511614223248,
+      "mmd_known_train_vs_known_test": 0.013346076011657715,
+      "mmd_known_train_vs_unknown_test": 0.1239311695098877,
+      "test_known_label_count": 5
+    },
+    {
+      "dataset": "xiiotid",
+      "partition": 6,
+      "openness": 0.09861218113400272,
+      "mmd_known_train_vs_known_test": 0.011173129081726074,
+      "mmd_known_train_vs_unknown_test": 0.047332048416137695,
+      "test_known_label_count": 7
+    },
+    {
+      "dataset": "xiiotid",
+      "partition": 7,
+      "openness": 0.1436511614223248,
+      "mmd_known_train_vs_known_test": 0.012289762496948242,
+      "mmd_known_train_vs_unknown_test": 0.11152017116546631,
+      "test_known_label_count": 5
+    },
+    {
+      "dataset": "xiiotid",
+      "partition": 8,
+      "openness": 0.07886762705632344,
+      "mmd_known_train_vs_known_test": 0.008811473846435547,
+      "mmd_known_train_vs_unknown_test": 0.11415183544158936,
+      "test_known_label_count": 8
+    },
+    {
+      "dataset": "xiiotid",
+      "partition": 9,
+      "openness": 0.06066356337227574,
+      "mmd_known_train_vs_known_test": 0.013917684555053711,
+      "mmd_known_train_vs_unknown_test": 0.17816674709320068,
+      "test_known_label_count": 9
+    }
+  ]
+}

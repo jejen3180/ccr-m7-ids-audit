@@ -1,0 +1,26 @@
+{
+  "unsw": {
+    "rows": 600,
+    "partitions": 10,
+    "seeds": 3,
+    "raw_npz": 150,
+    "auroc_min": 0.3327825966472527,
+    "auroc_max": 0.8529638589732575
+  },
+  "cicids_day": {
+    "rows": 600,
+    "partitions": 10,
+    "seeds": 3,
+    "raw_npz": 150,
+    "auroc_min": 0.160755182215936,
+    "auroc_max": 0.931522425753974
+  },
+  "xiiotid": {
+    "rows": 600,
+    "partitions": 10,
+    "seeds": 3,
+    "raw_npz": 150,
+    "auroc_min": 0.218451373192655,
+    "auroc_max": 0.9788611883087588
+  }
+}

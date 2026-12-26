@@ -1,0 +1,837 @@
+class,n,fpr,dataset,partition,seed,method,target_fpr,scenario
+BENIGN,2936,0.04529972752043597,cicids_day,0,42,m7_global,0.05,S3_recalibration
+DoS GoldenEye,4,1.0,cicids_day,0,42,m7_global,0.05,S3_recalibration
+DoS Hulk,32,0.125,cicids_day,0,42,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,16,0.125,cicids_day,0,42,m7_global,0.05,S3_recalibration
+DoS slowloris,2,1.0,cicids_day,0,42,m7_global,0.05,S3_recalibration
+FTP-Patator,2,0.5,cicids_day,0,42,m7_global,0.05,S3_recalibration
+SSH-Patator,5,0.8,cicids_day,0,42,m7_global,0.05,S3_recalibration
+BENIGN,2936,0.05381471389645776,cicids_day,0,42,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,4,0.0,cicids_day,0,42,ccr_m7,0.05,S3_recalibration
+DoS Hulk,32,0.0625,cicids_day,0,42,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,16,0.125,cicids_day,0,42,ccr_m7,0.05,S3_recalibration
+DoS slowloris,2,0.0,cicids_day,0,42,ccr_m7,0.05,S3_recalibration
+FTP-Patator,2,0.0,cicids_day,0,42,ccr_m7,0.05,S3_recalibration
+SSH-Patator,5,0.0,cicids_day,0,42,ccr_m7,0.05,S3_recalibration
+BENIGN,2936,0.0909400544959128,cicids_day,0,42,m7_global,0.1,S3_recalibration
+DoS GoldenEye,4,1.0,cicids_day,0,42,m7_global,0.1,S3_recalibration
+DoS Hulk,32,1.0,cicids_day,0,42,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,16,0.125,cicids_day,0,42,m7_global,0.1,S3_recalibration
+DoS slowloris,2,1.0,cicids_day,0,42,m7_global,0.1,S3_recalibration
+FTP-Patator,2,0.5,cicids_day,0,42,m7_global,0.1,S3_recalibration
+SSH-Patator,5,1.0,cicids_day,0,42,m7_global,0.1,S3_recalibration
+BENIGN,2936,0.10524523160762943,cicids_day,0,42,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,4,0.0,cicids_day,0,42,ccr_m7,0.1,S3_recalibration
+DoS Hulk,32,0.0625,cicids_day,0,42,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,16,0.125,cicids_day,0,42,ccr_m7,0.1,S3_recalibration
+DoS slowloris,2,0.0,cicids_day,0,42,ccr_m7,0.1,S3_recalibration
+FTP-Patator,2,0.0,cicids_day,0,42,ccr_m7,0.1,S3_recalibration
+SSH-Patator,5,0.0,cicids_day,0,42,ccr_m7,0.1,S3_recalibration
+BENIGN,2924,0.036935704514363885,cicids_day,0,43,m7_global,0.05,S3_recalibration
+DoS GoldenEye,4,1.0,cicids_day,0,43,m7_global,0.05,S3_recalibration
+DoS Hulk,39,0.15384615384615385,cicids_day,0,43,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,0,43,m7_global,0.05,S3_recalibration
+DoS slowloris,4,0.25,cicids_day,0,43,m7_global,0.05,S3_recalibration
+FTP-Patator,6,1.0,cicids_day,0,43,m7_global,0.05,S3_recalibration
+SSH-Patator,5,0.2,cicids_day,0,43,m7_global,0.05,S3_recalibration
+BENIGN,2924,0.04616963064295486,cicids_day,0,43,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,4,0.0,cicids_day,0,43,ccr_m7,0.05,S3_recalibration
+DoS Hulk,39,0.07692307692307693,cicids_day,0,43,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,0,43,ccr_m7,0.05,S3_recalibration
+DoS slowloris,4,0.0,cicids_day,0,43,ccr_m7,0.05,S3_recalibration
+FTP-Patator,6,0.3333333333333333,cicids_day,0,43,ccr_m7,0.05,S3_recalibration
+SSH-Patator,5,0.0,cicids_day,0,43,ccr_m7,0.05,S3_recalibration
+BENIGN,2924,0.08002735978112176,cicids_day,0,43,m7_global,0.1,S3_recalibration
+DoS GoldenEye,4,1.0,cicids_day,0,43,m7_global,0.1,S3_recalibration
+DoS Hulk,39,0.8717948717948718,cicids_day,0,43,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,0,43,m7_global,0.1,S3_recalibration
+DoS slowloris,4,0.25,cicids_day,0,43,m7_global,0.1,S3_recalibration
+FTP-Patator,6,1.0,cicids_day,0,43,m7_global,0.1,S3_recalibration
+SSH-Patator,5,0.2,cicids_day,0,43,m7_global,0.1,S3_recalibration
+BENIGN,2924,0.09746922024623803,cicids_day,0,43,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,4,0.25,cicids_day,0,43,ccr_m7,0.1,S3_recalibration
+DoS Hulk,39,0.1282051282051282,cicids_day,0,43,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,0,43,ccr_m7,0.1,S3_recalibration
+DoS slowloris,4,0.0,cicids_day,0,43,ccr_m7,0.1,S3_recalibration
+FTP-Patator,6,0.3333333333333333,cicids_day,0,43,ccr_m7,0.1,S3_recalibration
+SSH-Patator,5,0.0,cicids_day,0,43,ccr_m7,0.1,S3_recalibration
+BENIGN,2907,0.03955968352253182,cicids_day,0,44,m7_global,0.05,S3_recalibration
+DoS GoldenEye,10,0.8,cicids_day,0,44,m7_global,0.05,S3_recalibration
+DoS Hulk,43,0.37209302325581395,cicids_day,0,44,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,18,0.16666666666666666,cicids_day,0,44,m7_global,0.05,S3_recalibration
+DoS slowloris,2,0.0,cicids_day,0,44,m7_global,0.05,S3_recalibration
+FTP-Patator,8,1.0,cicids_day,0,44,m7_global,0.05,S3_recalibration
+SSH-Patator,8,0.875,cicids_day,0,44,m7_global,0.05,S3_recalibration
+BENIGN,2907,0.05194358445132439,cicids_day,0,44,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,10,0.1,cicids_day,0,44,ccr_m7,0.05,S3_recalibration
+DoS Hulk,43,0.09302325581395349,cicids_day,0,44,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,18,0.16666666666666666,cicids_day,0,44,ccr_m7,0.05,S3_recalibration
+DoS slowloris,2,0.0,cicids_day,0,44,ccr_m7,0.05,S3_recalibration
+FTP-Patator,8,0.25,cicids_day,0,44,ccr_m7,0.05,S3_recalibration
+SSH-Patator,8,0.125,cicids_day,0,44,ccr_m7,0.05,S3_recalibration
+BENIGN,2907,0.08668730650154799,cicids_day,0,44,m7_global,0.1,S3_recalibration
+DoS GoldenEye,10,0.9,cicids_day,0,44,m7_global,0.1,S3_recalibration
+DoS Hulk,43,1.0,cicids_day,0,44,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,18,0.16666666666666666,cicids_day,0,44,m7_global,0.1,S3_recalibration
+DoS slowloris,2,1.0,cicids_day,0,44,m7_global,0.1,S3_recalibration
+FTP-Patator,8,1.0,cicids_day,0,44,m7_global,0.1,S3_recalibration
+SSH-Patator,8,1.0,cicids_day,0,44,m7_global,0.1,S3_recalibration
+BENIGN,2907,0.10182318541451668,cicids_day,0,44,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,10,0.2,cicids_day,0,44,ccr_m7,0.1,S3_recalibration
+DoS Hulk,43,0.18604651162790697,cicids_day,0,44,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,18,0.16666666666666666,cicids_day,0,44,ccr_m7,0.1,S3_recalibration
+DoS slowloris,2,0.0,cicids_day,0,44,ccr_m7,0.1,S3_recalibration
+FTP-Patator,8,0.25,cicids_day,0,44,ccr_m7,0.1,S3_recalibration
+SSH-Patator,8,0.125,cicids_day,0,44,ccr_m7,0.1,S3_recalibration
+BENIGN,2929,0.04848071013997952,cicids_day,1,42,m7_global,0.05,S3_recalibration
+DoS GoldenEye,6,0.6666666666666666,cicids_day,1,42,m7_global,0.05,S3_recalibration
+DoS Hulk,22,0.13636363636363635,cicids_day,1,42,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,21,0.047619047619047616,cicids_day,1,42,m7_global,0.05,S3_recalibration
+DoS slowloris,5,0.8,cicids_day,1,42,m7_global,0.05,S3_recalibration
+FTP-Patator,7,0.5714285714285714,cicids_day,1,42,m7_global,0.05,S3_recalibration
+SSH-Patator,7,1.0,cicids_day,1,42,m7_global,0.05,S3_recalibration
+BENIGN,2929,0.05428473881870946,cicids_day,1,42,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,6,0.0,cicids_day,1,42,ccr_m7,0.05,S3_recalibration
+DoS Hulk,22,0.09090909090909091,cicids_day,1,42,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,21,0.0,cicids_day,1,42,ccr_m7,0.05,S3_recalibration
+DoS slowloris,5,0.0,cicids_day,1,42,ccr_m7,0.05,S3_recalibration
+FTP-Patator,7,0.0,cicids_day,1,42,ccr_m7,0.05,S3_recalibration
+SSH-Patator,7,0.14285714285714285,cicids_day,1,42,ccr_m7,0.05,S3_recalibration
+BENIGN,2929,0.08193922840559918,cicids_day,1,42,m7_global,0.1,S3_recalibration
+DoS GoldenEye,6,0.6666666666666666,cicids_day,1,42,m7_global,0.1,S3_recalibration
+DoS Hulk,22,1.0,cicids_day,1,42,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,21,0.047619047619047616,cicids_day,1,42,m7_global,0.1,S3_recalibration
+DoS slowloris,5,1.0,cicids_day,1,42,m7_global,0.1,S3_recalibration
+FTP-Patator,7,0.7142857142857143,cicids_day,1,42,m7_global,0.1,S3_recalibration
+SSH-Patator,7,1.0,cicids_day,1,42,m7_global,0.1,S3_recalibration
+BENIGN,2929,0.09593717992488904,cicids_day,1,42,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,6,0.0,cicids_day,1,42,ccr_m7,0.1,S3_recalibration
+DoS Hulk,22,0.13636363636363635,cicids_day,1,42,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,21,0.047619047619047616,cicids_day,1,42,ccr_m7,0.1,S3_recalibration
+DoS slowloris,5,0.0,cicids_day,1,42,ccr_m7,0.1,S3_recalibration
+FTP-Patator,7,0.0,cicids_day,1,42,ccr_m7,0.1,S3_recalibration
+SSH-Patator,7,0.14285714285714285,cicids_day,1,42,ccr_m7,0.1,S3_recalibration
+BENIGN,2905,0.04647160068846816,cicids_day,1,43,m7_global,0.05,S3_recalibration
+DoS GoldenEye,11,0.9090909090909091,cicids_day,1,43,m7_global,0.05,S3_recalibration
+DoS Hulk,42,0.09523809523809523,cicids_day,1,43,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,12,0.08333333333333333,cicids_day,1,43,m7_global,0.05,S3_recalibration
+DoS slowloris,4,0.0,cicids_day,1,43,m7_global,0.05,S3_recalibration
+FTP-Patator,11,0.7272727272727273,cicids_day,1,43,m7_global,0.05,S3_recalibration
+SSH-Patator,12,0.4166666666666667,cicids_day,1,43,m7_global,0.05,S3_recalibration
+BENIGN,2905,0.054388984509466436,cicids_day,1,43,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,11,0.09090909090909091,cicids_day,1,43,ccr_m7,0.05,S3_recalibration
+DoS Hulk,42,0.047619047619047616,cicids_day,1,43,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,12,0.0,cicids_day,1,43,ccr_m7,0.05,S3_recalibration
+DoS slowloris,4,0.0,cicids_day,1,43,ccr_m7,0.05,S3_recalibration
+FTP-Patator,11,0.0,cicids_day,1,43,ccr_m7,0.05,S3_recalibration
+SSH-Patator,12,0.08333333333333333,cicids_day,1,43,ccr_m7,0.05,S3_recalibration
+BENIGN,2905,0.07917383820998279,cicids_day,1,43,m7_global,0.1,S3_recalibration
+DoS GoldenEye,11,0.9090909090909091,cicids_day,1,43,m7_global,0.1,S3_recalibration
+DoS Hulk,42,0.8095238095238095,cicids_day,1,43,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,12,0.08333333333333333,cicids_day,1,43,m7_global,0.1,S3_recalibration
+DoS slowloris,4,0.5,cicids_day,1,43,m7_global,0.1,S3_recalibration
+FTP-Patator,11,1.0,cicids_day,1,43,m7_global,0.1,S3_recalibration
+SSH-Patator,12,0.5,cicids_day,1,43,m7_global,0.1,S3_recalibration
+BENIGN,2905,0.09397590361445783,cicids_day,1,43,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,11,0.09090909090909091,cicids_day,1,43,ccr_m7,0.1,S3_recalibration
+DoS Hulk,42,0.07142857142857142,cicids_day,1,43,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,12,0.08333333333333333,cicids_day,1,43,ccr_m7,0.1,S3_recalibration
+DoS slowloris,4,0.0,cicids_day,1,43,ccr_m7,0.1,S3_recalibration
+FTP-Patator,11,0.0,cicids_day,1,43,ccr_m7,0.1,S3_recalibration
+SSH-Patator,12,0.16666666666666666,cicids_day,1,43,ccr_m7,0.1,S3_recalibration
+BENIGN,2922,0.03696098562628337,cicids_day,1,44,m7_global,0.05,S3_recalibration
+DoS GoldenEye,7,1.0,cicids_day,1,44,m7_global,0.05,S3_recalibration
+DoS Hulk,32,0.5,cicids_day,1,44,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,1,44,m7_global,0.05,S3_recalibration
+DoS slowloris,3,1.0,cicids_day,1,44,m7_global,0.05,S3_recalibration
+FTP-Patator,8,0.75,cicids_day,1,44,m7_global,0.05,S3_recalibration
+SSH-Patator,9,0.6666666666666666,cicids_day,1,44,m7_global,0.05,S3_recalibration
+BENIGN,2922,0.04757015742642026,cicids_day,1,44,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,7,0.14285714285714285,cicids_day,1,44,ccr_m7,0.05,S3_recalibration
+DoS Hulk,32,0.125,cicids_day,1,44,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,1,44,ccr_m7,0.05,S3_recalibration
+DoS slowloris,3,0.0,cicids_day,1,44,ccr_m7,0.05,S3_recalibration
+FTP-Patator,8,0.125,cicids_day,1,44,ccr_m7,0.05,S3_recalibration
+SSH-Patator,9,0.1111111111111111,cicids_day,1,44,ccr_m7,0.05,S3_recalibration
+BENIGN,2922,0.07357973990417523,cicids_day,1,44,m7_global,0.1,S3_recalibration
+DoS GoldenEye,7,1.0,cicids_day,1,44,m7_global,0.1,S3_recalibration
+DoS Hulk,32,0.96875,cicids_day,1,44,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,1,44,m7_global,0.1,S3_recalibration
+DoS slowloris,3,1.0,cicids_day,1,44,m7_global,0.1,S3_recalibration
+FTP-Patator,8,1.0,cicids_day,1,44,m7_global,0.1,S3_recalibration
+SSH-Patator,9,0.8888888888888888,cicids_day,1,44,m7_global,0.1,S3_recalibration
+BENIGN,2922,0.09000684462696783,cicids_day,1,44,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,7,0.14285714285714285,cicids_day,1,44,ccr_m7,0.1,S3_recalibration
+DoS Hulk,32,0.15625,cicids_day,1,44,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,1,44,ccr_m7,0.1,S3_recalibration
+DoS slowloris,3,0.3333333333333333,cicids_day,1,44,ccr_m7,0.1,S3_recalibration
+FTP-Patator,8,0.125,cicids_day,1,44,ccr_m7,0.1,S3_recalibration
+SSH-Patator,9,0.3333333333333333,cicids_day,1,44,ccr_m7,0.1,S3_recalibration
+BENIGN,2923,0.041737940472117686,cicids_day,2,42,m7_global,0.05,S3_recalibration
+DoS GoldenEye,6,0.8333333333333334,cicids_day,2,42,m7_global,0.05,S3_recalibration
+DoS Hulk,27,0.1111111111111111,cicids_day,2,42,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,23,0.0,cicids_day,2,42,m7_global,0.05,S3_recalibration
+DoS slowloris,7,0.8571428571428571,cicids_day,2,42,m7_global,0.05,S3_recalibration
+FTP-Patator,6,0.8333333333333334,cicids_day,2,42,m7_global,0.05,S3_recalibration
+SSH-Patator,5,1.0,cicids_day,2,42,m7_global,0.05,S3_recalibration
+BENIGN,2923,0.04892234006158057,cicids_day,2,42,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,6,0.16666666666666666,cicids_day,2,42,ccr_m7,0.05,S3_recalibration
+DoS Hulk,27,0.07407407407407407,cicids_day,2,42,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,23,0.0,cicids_day,2,42,ccr_m7,0.05,S3_recalibration
+DoS slowloris,7,0.0,cicids_day,2,42,ccr_m7,0.05,S3_recalibration
+FTP-Patator,6,0.0,cicids_day,2,42,ccr_m7,0.05,S3_recalibration
+SSH-Patator,5,0.0,cicids_day,2,42,ccr_m7,0.05,S3_recalibration
+BENIGN,2923,0.07765993841943208,cicids_day,2,42,m7_global,0.1,S3_recalibration
+DoS GoldenEye,6,0.8333333333333334,cicids_day,2,42,m7_global,0.1,S3_recalibration
+DoS Hulk,27,1.0,cicids_day,2,42,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,23,0.0,cicids_day,2,42,m7_global,0.1,S3_recalibration
+DoS slowloris,7,1.0,cicids_day,2,42,m7_global,0.1,S3_recalibration
+FTP-Patator,6,0.8333333333333334,cicids_day,2,42,m7_global,0.1,S3_recalibration
+SSH-Patator,5,1.0,cicids_day,2,42,m7_global,0.1,S3_recalibration
+BENIGN,2923,0.09716045159083134,cicids_day,2,42,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,6,0.16666666666666666,cicids_day,2,42,ccr_m7,0.1,S3_recalibration
+DoS Hulk,27,0.1111111111111111,cicids_day,2,42,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,23,0.0,cicids_day,2,42,ccr_m7,0.1,S3_recalibration
+DoS slowloris,7,0.0,cicids_day,2,42,ccr_m7,0.1,S3_recalibration
+FTP-Patator,6,0.16666666666666666,cicids_day,2,42,ccr_m7,0.1,S3_recalibration
+SSH-Patator,5,0.0,cicids_day,2,42,ccr_m7,0.1,S3_recalibration
+BENIGN,2925,0.042735042735042736,cicids_day,2,43,m7_global,0.05,S3_recalibration
+DoS GoldenEye,7,0.8571428571428571,cicids_day,2,43,m7_global,0.05,S3_recalibration
+DoS Hulk,34,0.20588235294117646,cicids_day,2,43,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,11,0.18181818181818182,cicids_day,2,43,m7_global,0.05,S3_recalibration
+DoS slowloris,4,0.0,cicids_day,2,43,m7_global,0.05,S3_recalibration
+FTP-Patator,9,0.7777777777777778,cicids_day,2,43,m7_global,0.05,S3_recalibration
+SSH-Patator,7,0.5714285714285714,cicids_day,2,43,m7_global,0.05,S3_recalibration
+BENIGN,2925,0.0505982905982906,cicids_day,2,43,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,7,0.14285714285714285,cicids_day,2,43,ccr_m7,0.05,S3_recalibration
+DoS Hulk,34,0.11764705882352941,cicids_day,2,43,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,11,0.0,cicids_day,2,43,ccr_m7,0.05,S3_recalibration
+DoS slowloris,4,0.0,cicids_day,2,43,ccr_m7,0.05,S3_recalibration
+FTP-Patator,9,0.1111111111111111,cicids_day,2,43,ccr_m7,0.05,S3_recalibration
+SSH-Patator,7,0.0,cicids_day,2,43,ccr_m7,0.05,S3_recalibration
+BENIGN,2925,0.08068376068376068,cicids_day,2,43,m7_global,0.1,S3_recalibration
+DoS GoldenEye,7,0.8571428571428571,cicids_day,2,43,m7_global,0.1,S3_recalibration
+DoS Hulk,34,0.9117647058823529,cicids_day,2,43,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,11,0.18181818181818182,cicids_day,2,43,m7_global,0.1,S3_recalibration
+DoS slowloris,4,0.25,cicids_day,2,43,m7_global,0.1,S3_recalibration
+FTP-Patator,9,1.0,cicids_day,2,43,m7_global,0.1,S3_recalibration
+SSH-Patator,7,0.7142857142857143,cicids_day,2,43,m7_global,0.1,S3_recalibration
+BENIGN,2925,0.1011965811965812,cicids_day,2,43,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,7,0.2857142857142857,cicids_day,2,43,ccr_m7,0.1,S3_recalibration
+DoS Hulk,34,0.14705882352941177,cicids_day,2,43,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,11,0.18181818181818182,cicids_day,2,43,ccr_m7,0.1,S3_recalibration
+DoS slowloris,4,0.0,cicids_day,2,43,ccr_m7,0.1,S3_recalibration
+FTP-Patator,9,0.1111111111111111,cicids_day,2,43,ccr_m7,0.1,S3_recalibration
+SSH-Patator,7,0.14285714285714285,cicids_day,2,43,ccr_m7,0.1,S3_recalibration
+BENIGN,2926,0.036226930963773066,cicids_day,2,44,m7_global,0.05,S3_recalibration
+DoS GoldenEye,4,1.0,cicids_day,2,44,m7_global,0.05,S3_recalibration
+DoS Hulk,30,0.4,cicids_day,2,44,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,20,0.05,cicids_day,2,44,m7_global,0.05,S3_recalibration
+DoS slowloris,2,0.5,cicids_day,2,44,m7_global,0.05,S3_recalibration
+FTP-Patator,9,0.7777777777777778,cicids_day,2,44,m7_global,0.05,S3_recalibration
+SSH-Patator,5,0.4,cicids_day,2,44,m7_global,0.05,S3_recalibration
+BENIGN,2926,0.045454545454545456,cicids_day,2,44,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,4,0.25,cicids_day,2,44,ccr_m7,0.05,S3_recalibration
+DoS Hulk,30,0.03333333333333333,cicids_day,2,44,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,20,0.05,cicids_day,2,44,ccr_m7,0.05,S3_recalibration
+DoS slowloris,2,0.0,cicids_day,2,44,ccr_m7,0.05,S3_recalibration
+FTP-Patator,9,0.1111111111111111,cicids_day,2,44,ccr_m7,0.05,S3_recalibration
+SSH-Patator,5,0.0,cicids_day,2,44,ccr_m7,0.05,S3_recalibration
+BENIGN,2926,0.0748462064251538,cicids_day,2,44,m7_global,0.1,S3_recalibration
+DoS GoldenEye,4,1.0,cicids_day,2,44,m7_global,0.1,S3_recalibration
+DoS Hulk,30,0.9666666666666667,cicids_day,2,44,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,20,0.05,cicids_day,2,44,m7_global,0.1,S3_recalibration
+DoS slowloris,2,1.0,cicids_day,2,44,m7_global,0.1,S3_recalibration
+FTP-Patator,9,1.0,cicids_day,2,44,m7_global,0.1,S3_recalibration
+SSH-Patator,5,0.8,cicids_day,2,44,m7_global,0.1,S3_recalibration
+BENIGN,2926,0.09432672590567327,cicids_day,2,44,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,4,0.25,cicids_day,2,44,ccr_m7,0.1,S3_recalibration
+DoS Hulk,30,0.13333333333333333,cicids_day,2,44,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,20,0.05,cicids_day,2,44,ccr_m7,0.1,S3_recalibration
+DoS slowloris,2,0.5,cicids_day,2,44,ccr_m7,0.1,S3_recalibration
+FTP-Patator,9,0.1111111111111111,cicids_day,2,44,ccr_m7,0.1,S3_recalibration
+SSH-Patator,5,0.0,cicids_day,2,44,ccr_m7,0.1,S3_recalibration
+BENIGN,2937,0.0446033367381682,cicids_day,3,42,m7_global,0.05,S3_recalibration
+DoS Hulk,30,0.06666666666666667,cicids_day,3,42,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,18,0.0,cicids_day,3,42,m7_global,0.05,S3_recalibration
+DoS slowloris,2,1.0,cicids_day,3,42,m7_global,0.05,S3_recalibration
+FTP-Patator,5,0.4,cicids_day,3,42,m7_global,0.05,S3_recalibration
+SSH-Patator,5,0.8,cicids_day,3,42,m7_global,0.05,S3_recalibration
+BENIGN,2937,0.05005107252298264,cicids_day,3,42,ccr_m7,0.05,S3_recalibration
+DoS Hulk,30,0.03333333333333333,cicids_day,3,42,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,18,0.0,cicids_day,3,42,ccr_m7,0.05,S3_recalibration
+DoS slowloris,2,0.5,cicids_day,3,42,ccr_m7,0.05,S3_recalibration
+FTP-Patator,5,0.2,cicids_day,3,42,ccr_m7,0.05,S3_recalibration
+SSH-Patator,5,0.0,cicids_day,3,42,ccr_m7,0.05,S3_recalibration
+BENIGN,2937,0.08614232209737828,cicids_day,3,42,m7_global,0.1,S3_recalibration
+DoS Hulk,30,1.0,cicids_day,3,42,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,18,0.0,cicids_day,3,42,m7_global,0.1,S3_recalibration
+DoS slowloris,2,1.0,cicids_day,3,42,m7_global,0.1,S3_recalibration
+FTP-Patator,5,0.8,cicids_day,3,42,m7_global,0.1,S3_recalibration
+SSH-Patator,5,1.0,cicids_day,3,42,m7_global,0.1,S3_recalibration
+BENIGN,2937,0.10248552945182159,cicids_day,3,42,ccr_m7,0.1,S3_recalibration
+DoS Hulk,30,0.06666666666666667,cicids_day,3,42,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,18,0.05555555555555555,cicids_day,3,42,ccr_m7,0.1,S3_recalibration
+DoS slowloris,2,0.5,cicids_day,3,42,ccr_m7,0.1,S3_recalibration
+FTP-Patator,5,0.2,cicids_day,3,42,ccr_m7,0.1,S3_recalibration
+SSH-Patator,5,0.0,cicids_day,3,42,ccr_m7,0.1,S3_recalibration
+BENIGN,2928,0.045423497267759565,cicids_day,3,43,m7_global,0.05,S3_recalibration
+DoS GoldenEye,2,1.0,cicids_day,3,43,m7_global,0.05,S3_recalibration
+DoS Hulk,43,0.16279069767441862,cicids_day,3,43,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,8,0.25,cicids_day,3,43,m7_global,0.05,S3_recalibration
+DoS slowloris,7,0.2857142857142857,cicids_day,3,43,m7_global,0.05,S3_recalibration
+FTP-Patator,5,1.0,cicids_day,3,43,m7_global,0.05,S3_recalibration
+SSH-Patator,4,0.75,cicids_day,3,43,m7_global,0.05,S3_recalibration
+BENIGN,2928,0.0546448087431694,cicids_day,3,43,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,2,0.0,cicids_day,3,43,ccr_m7,0.05,S3_recalibration
+DoS Hulk,43,0.09302325581395349,cicids_day,3,43,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,8,0.125,cicids_day,3,43,ccr_m7,0.05,S3_recalibration
+DoS slowloris,7,0.0,cicids_day,3,43,ccr_m7,0.05,S3_recalibration
+FTP-Patator,5,0.4,cicids_day,3,43,ccr_m7,0.05,S3_recalibration
+SSH-Patator,4,0.0,cicids_day,3,43,ccr_m7,0.05,S3_recalibration
+BENIGN,2928,0.08640710382513661,cicids_day,3,43,m7_global,0.1,S3_recalibration
+DoS GoldenEye,2,1.0,cicids_day,3,43,m7_global,0.1,S3_recalibration
+DoS Hulk,43,0.8372093023255814,cicids_day,3,43,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,8,0.25,cicids_day,3,43,m7_global,0.1,S3_recalibration
+DoS slowloris,7,0.2857142857142857,cicids_day,3,43,m7_global,0.1,S3_recalibration
+FTP-Patator,5,1.0,cicids_day,3,43,m7_global,0.1,S3_recalibration
+SSH-Patator,4,0.75,cicids_day,3,43,m7_global,0.1,S3_recalibration
+BENIGN,2928,0.10314207650273224,cicids_day,3,43,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,2,0.0,cicids_day,3,43,ccr_m7,0.1,S3_recalibration
+DoS Hulk,43,0.11627906976744186,cicids_day,3,43,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,8,0.375,cicids_day,3,43,ccr_m7,0.1,S3_recalibration
+DoS slowloris,7,0.0,cicids_day,3,43,ccr_m7,0.1,S3_recalibration
+FTP-Patator,5,0.4,cicids_day,3,43,ccr_m7,0.1,S3_recalibration
+SSH-Patator,4,0.0,cicids_day,3,43,ccr_m7,0.1,S3_recalibration
+BENIGN,2910,0.03848797250859107,cicids_day,3,44,m7_global,0.05,S3_recalibration
+DoS GoldenEye,10,0.9,cicids_day,3,44,m7_global,0.05,S3_recalibration
+DoS Hulk,39,0.41025641025641024,cicids_day,3,44,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,15,0.13333333333333333,cicids_day,3,44,m7_global,0.05,S3_recalibration
+DoS slowloris,5,0.8,cicids_day,3,44,m7_global,0.05,S3_recalibration
+FTP-Patator,9,1.0,cicids_day,3,44,m7_global,0.05,S3_recalibration
+SSH-Patator,8,1.0,cicids_day,3,44,m7_global,0.05,S3_recalibration
+BENIGN,2910,0.04742268041237113,cicids_day,3,44,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,10,0.1,cicids_day,3,44,ccr_m7,0.05,S3_recalibration
+DoS Hulk,39,0.05128205128205128,cicids_day,3,44,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,15,0.13333333333333333,cicids_day,3,44,ccr_m7,0.05,S3_recalibration
+DoS slowloris,5,0.0,cicids_day,3,44,ccr_m7,0.05,S3_recalibration
+FTP-Patator,9,0.0,cicids_day,3,44,ccr_m7,0.05,S3_recalibration
+SSH-Patator,8,0.125,cicids_day,3,44,ccr_m7,0.05,S3_recalibration
+BENIGN,2910,0.08075601374570447,cicids_day,3,44,m7_global,0.1,S3_recalibration
+DoS GoldenEye,10,1.0,cicids_day,3,44,m7_global,0.1,S3_recalibration
+DoS Hulk,39,0.9743589743589743,cicids_day,3,44,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,15,0.13333333333333333,cicids_day,3,44,m7_global,0.1,S3_recalibration
+DoS slowloris,5,1.0,cicids_day,3,44,m7_global,0.1,S3_recalibration
+FTP-Patator,9,1.0,cicids_day,3,44,m7_global,0.1,S3_recalibration
+SSH-Patator,8,1.0,cicids_day,3,44,m7_global,0.1,S3_recalibration
+BENIGN,2910,0.0986254295532646,cicids_day,3,44,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,10,0.1,cicids_day,3,44,ccr_m7,0.1,S3_recalibration
+DoS Hulk,39,0.15384615384615385,cicids_day,3,44,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,15,0.13333333333333333,cicids_day,3,44,ccr_m7,0.1,S3_recalibration
+DoS slowloris,5,0.0,cicids_day,3,44,ccr_m7,0.1,S3_recalibration
+FTP-Patator,9,0.1111111111111111,cicids_day,3,44,ccr_m7,0.1,S3_recalibration
+SSH-Patator,8,0.375,cicids_day,3,44,ccr_m7,0.1,S3_recalibration
+BENIGN,2918,0.050034270047978065,cicids_day,4,42,m7_global,0.05,S3_recalibration
+DoS GoldenEye,6,0.8333333333333334,cicids_day,4,42,m7_global,0.05,S3_recalibration
+DoS Hulk,37,0.10810810810810811,cicids_day,4,42,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,22,0.045454545454545456,cicids_day,4,42,m7_global,0.05,S3_recalibration
+DoS slowloris,4,0.75,cicids_day,4,42,m7_global,0.05,S3_recalibration
+FTP-Patator,7,0.5714285714285714,cicids_day,4,42,m7_global,0.05,S3_recalibration
+SSH-Patator,3,0.6666666666666666,cicids_day,4,42,m7_global,0.05,S3_recalibration
+BENIGN,2918,0.05962988348183688,cicids_day,4,42,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,6,0.0,cicids_day,4,42,ccr_m7,0.05,S3_recalibration
+DoS Hulk,37,0.05405405405405406,cicids_day,4,42,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,22,0.045454545454545456,cicids_day,4,42,ccr_m7,0.05,S3_recalibration
+DoS slowloris,4,0.25,cicids_day,4,42,ccr_m7,0.05,S3_recalibration
+FTP-Patator,7,0.14285714285714285,cicids_day,4,42,ccr_m7,0.05,S3_recalibration
+SSH-Patator,3,0.0,cicids_day,4,42,ccr_m7,0.05,S3_recalibration
+BENIGN,2918,0.09184372858122002,cicids_day,4,42,m7_global,0.1,S3_recalibration
+DoS GoldenEye,6,0.8333333333333334,cicids_day,4,42,m7_global,0.1,S3_recalibration
+DoS Hulk,37,1.0,cicids_day,4,42,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,22,0.045454545454545456,cicids_day,4,42,m7_global,0.1,S3_recalibration
+DoS slowloris,4,1.0,cicids_day,4,42,m7_global,0.1,S3_recalibration
+FTP-Patator,7,1.0,cicids_day,4,42,m7_global,0.1,S3_recalibration
+SSH-Patator,3,1.0,cicids_day,4,42,m7_global,0.1,S3_recalibration
+BENIGN,2918,0.11000685400959562,cicids_day,4,42,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,6,0.0,cicids_day,4,42,ccr_m7,0.1,S3_recalibration
+DoS Hulk,37,0.10810810810810811,cicids_day,4,42,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,22,0.045454545454545456,cicids_day,4,42,ccr_m7,0.1,S3_recalibration
+DoS slowloris,4,0.75,cicids_day,4,42,ccr_m7,0.1,S3_recalibration
+FTP-Patator,7,0.2857142857142857,cicids_day,4,42,ccr_m7,0.1,S3_recalibration
+SSH-Patator,3,0.3333333333333333,cicids_day,4,42,ccr_m7,0.1,S3_recalibration
+BENIGN,2919,0.03802672147995889,cicids_day,4,43,m7_global,0.05,S3_recalibration
+DoS GoldenEye,7,0.8571428571428571,cicids_day,4,43,m7_global,0.05,S3_recalibration
+DoS Hulk,33,0.09090909090909091,cicids_day,4,43,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,14,0.14285714285714285,cicids_day,4,43,m7_global,0.05,S3_recalibration
+DoS slowloris,1,1.0,cicids_day,4,43,m7_global,0.05,S3_recalibration
+FTP-Patator,9,0.6666666666666666,cicids_day,4,43,m7_global,0.05,S3_recalibration
+SSH-Patator,14,0.5,cicids_day,4,43,m7_global,0.05,S3_recalibration
+BENIGN,2919,0.049674546077423776,cicids_day,4,43,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,7,0.0,cicids_day,4,43,ccr_m7,0.05,S3_recalibration
+DoS Hulk,33,0.09090909090909091,cicids_day,4,43,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,14,0.14285714285714285,cicids_day,4,43,ccr_m7,0.05,S3_recalibration
+DoS slowloris,1,0.0,cicids_day,4,43,ccr_m7,0.05,S3_recalibration
+FTP-Patator,9,0.0,cicids_day,4,43,ccr_m7,0.05,S3_recalibration
+SSH-Patator,14,0.07142857142857142,cicids_day,4,43,ccr_m7,0.05,S3_recalibration
+BENIGN,2919,0.07434052757793765,cicids_day,4,43,m7_global,0.1,S3_recalibration
+DoS GoldenEye,7,0.8571428571428571,cicids_day,4,43,m7_global,0.1,S3_recalibration
+DoS Hulk,33,0.7272727272727273,cicids_day,4,43,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,14,0.14285714285714285,cicids_day,4,43,m7_global,0.1,S3_recalibration
+DoS slowloris,1,1.0,cicids_day,4,43,m7_global,0.1,S3_recalibration
+FTP-Patator,9,0.8888888888888888,cicids_day,4,43,m7_global,0.1,S3_recalibration
+SSH-Patator,14,0.5714285714285714,cicids_day,4,43,m7_global,0.1,S3_recalibration
+BENIGN,2919,0.09112709832134293,cicids_day,4,43,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,7,0.2857142857142857,cicids_day,4,43,ccr_m7,0.1,S3_recalibration
+DoS Hulk,33,0.09090909090909091,cicids_day,4,43,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,14,0.14285714285714285,cicids_day,4,43,ccr_m7,0.1,S3_recalibration
+DoS slowloris,1,0.0,cicids_day,4,43,ccr_m7,0.1,S3_recalibration
+FTP-Patator,9,0.2222222222222222,cicids_day,4,43,ccr_m7,0.1,S3_recalibration
+SSH-Patator,14,0.21428571428571427,cicids_day,4,43,ccr_m7,0.1,S3_recalibration
+BENIGN,2911,0.03813122638268636,cicids_day,4,44,m7_global,0.05,S3_recalibration
+DoS GoldenEye,10,0.8,cicids_day,4,44,m7_global,0.05,S3_recalibration
+DoS Hulk,36,0.3888888888888889,cicids_day,4,44,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,16,0.0,cicids_day,4,44,m7_global,0.05,S3_recalibration
+DoS slowloris,8,0.875,cicids_day,4,44,m7_global,0.05,S3_recalibration
+FTP-Patator,9,0.7777777777777778,cicids_day,4,44,m7_global,0.05,S3_recalibration
+SSH-Patator,6,0.8333333333333334,cicids_day,4,44,m7_global,0.05,S3_recalibration
+BENIGN,2911,0.052559257986946065,cicids_day,4,44,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,10,0.1,cicids_day,4,44,ccr_m7,0.05,S3_recalibration
+DoS Hulk,36,0.1111111111111111,cicids_day,4,44,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,16,0.0,cicids_day,4,44,ccr_m7,0.05,S3_recalibration
+DoS slowloris,8,0.125,cicids_day,4,44,ccr_m7,0.05,S3_recalibration
+FTP-Patator,9,0.0,cicids_day,4,44,ccr_m7,0.05,S3_recalibration
+SSH-Patator,6,0.3333333333333333,cicids_day,4,44,ccr_m7,0.05,S3_recalibration
+BENIGN,2911,0.08485056681552731,cicids_day,4,44,m7_global,0.1,S3_recalibration
+DoS GoldenEye,10,1.0,cicids_day,4,44,m7_global,0.1,S3_recalibration
+DoS Hulk,36,1.0,cicids_day,4,44,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,16,0.0,cicids_day,4,44,m7_global,0.1,S3_recalibration
+DoS slowloris,8,1.0,cicids_day,4,44,m7_global,0.1,S3_recalibration
+FTP-Patator,9,1.0,cicids_day,4,44,m7_global,0.1,S3_recalibration
+SSH-Patator,6,1.0,cicids_day,4,44,m7_global,0.1,S3_recalibration
+BENIGN,2911,0.10237031947784267,cicids_day,4,44,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,10,0.1,cicids_day,4,44,ccr_m7,0.1,S3_recalibration
+DoS Hulk,36,0.2222222222222222,cicids_day,4,44,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,16,0.1875,cicids_day,4,44,ccr_m7,0.1,S3_recalibration
+DoS slowloris,8,0.125,cicids_day,4,44,ccr_m7,0.1,S3_recalibration
+FTP-Patator,9,0.0,cicids_day,4,44,ccr_m7,0.1,S3_recalibration
+SSH-Patator,6,0.3333333333333333,cicids_day,4,44,ccr_m7,0.1,S3_recalibration
+BENIGN,2913,0.042567799519395814,cicids_day,5,42,m7_global,0.05,S3_recalibration
+DoS GoldenEye,3,1.0,cicids_day,5,42,m7_global,0.05,S3_recalibration
+DoS Hulk,36,0.1388888888888889,cicids_day,5,42,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,30,0.06666666666666667,cicids_day,5,42,m7_global,0.05,S3_recalibration
+DoS slowloris,5,1.0,cicids_day,5,42,m7_global,0.05,S3_recalibration
+FTP-Patator,7,0.5714285714285714,cicids_day,5,42,m7_global,0.05,S3_recalibration
+SSH-Patator,3,0.6666666666666666,cicids_day,5,42,m7_global,0.05,S3_recalibration
+BENIGN,2913,0.04703055269481634,cicids_day,5,42,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,3,0.0,cicids_day,5,42,ccr_m7,0.05,S3_recalibration
+DoS Hulk,36,0.05555555555555555,cicids_day,5,42,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,30,0.0,cicids_day,5,42,ccr_m7,0.05,S3_recalibration
+DoS slowloris,5,0.2,cicids_day,5,42,ccr_m7,0.05,S3_recalibration
+FTP-Patator,7,0.0,cicids_day,5,42,ccr_m7,0.05,S3_recalibration
+SSH-Patator,3,0.0,cicids_day,5,42,ccr_m7,0.05,S3_recalibration
+BENIGN,2913,0.08273257809818058,cicids_day,5,42,m7_global,0.1,S3_recalibration
+DoS GoldenEye,3,1.0,cicids_day,5,42,m7_global,0.1,S3_recalibration
+DoS Hulk,36,1.0,cicids_day,5,42,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,30,0.06666666666666667,cicids_day,5,42,m7_global,0.1,S3_recalibration
+DoS slowloris,5,1.0,cicids_day,5,42,m7_global,0.1,S3_recalibration
+FTP-Patator,7,0.8571428571428571,cicids_day,5,42,m7_global,0.1,S3_recalibration
+SSH-Patator,3,1.0,cicids_day,5,42,m7_global,0.1,S3_recalibration
+BENIGN,2913,0.09749399244764848,cicids_day,5,42,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,3,0.0,cicids_day,5,42,ccr_m7,0.1,S3_recalibration
+DoS Hulk,36,0.1388888888888889,cicids_day,5,42,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,30,0.06666666666666667,cicids_day,5,42,ccr_m7,0.1,S3_recalibration
+DoS slowloris,5,0.2,cicids_day,5,42,ccr_m7,0.1,S3_recalibration
+FTP-Patator,7,0.0,cicids_day,5,42,ccr_m7,0.1,S3_recalibration
+SSH-Patator,3,0.0,cicids_day,5,42,ccr_m7,0.1,S3_recalibration
+BENIGN,2915,0.03430531732418525,cicids_day,5,43,m7_global,0.05,S3_recalibration
+DoS GoldenEye,4,1.0,cicids_day,5,43,m7_global,0.05,S3_recalibration
+DoS Hulk,33,0.09090909090909091,cicids_day,5,43,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,10,0.0,cicids_day,5,43,m7_global,0.05,S3_recalibration
+DoS slowloris,6,0.6666666666666666,cicids_day,5,43,m7_global,0.05,S3_recalibration
+FTP-Patator,15,0.8,cicids_day,5,43,m7_global,0.05,S3_recalibration
+SSH-Patator,14,0.6428571428571429,cicids_day,5,43,m7_global,0.05,S3_recalibration
+BENIGN,2915,0.041852487135506,cicids_day,5,43,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,4,0.0,cicids_day,5,43,ccr_m7,0.05,S3_recalibration
+DoS Hulk,33,0.06060606060606061,cicids_day,5,43,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,10,0.0,cicids_day,5,43,ccr_m7,0.05,S3_recalibration
+DoS slowloris,6,0.0,cicids_day,5,43,ccr_m7,0.05,S3_recalibration
+FTP-Patator,15,0.06666666666666667,cicids_day,5,43,ccr_m7,0.05,S3_recalibration
+SSH-Patator,14,0.0,cicids_day,5,43,ccr_m7,0.05,S3_recalibration
+BENIGN,2915,0.07204116638078903,cicids_day,5,43,m7_global,0.1,S3_recalibration
+DoS GoldenEye,4,1.0,cicids_day,5,43,m7_global,0.1,S3_recalibration
+DoS Hulk,33,0.7878787878787878,cicids_day,5,43,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,10,0.0,cicids_day,5,43,m7_global,0.1,S3_recalibration
+DoS slowloris,6,0.8333333333333334,cicids_day,5,43,m7_global,0.1,S3_recalibration
+FTP-Patator,15,1.0,cicids_day,5,43,m7_global,0.1,S3_recalibration
+SSH-Patator,14,0.7142857142857143,cicids_day,5,43,m7_global,0.1,S3_recalibration
+BENIGN,2915,0.08816466552315609,cicids_day,5,43,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,4,0.0,cicids_day,5,43,ccr_m7,0.1,S3_recalibration
+DoS Hulk,33,0.06060606060606061,cicids_day,5,43,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,10,0.0,cicids_day,5,43,ccr_m7,0.1,S3_recalibration
+DoS slowloris,6,0.16666666666666666,cicids_day,5,43,ccr_m7,0.1,S3_recalibration
+FTP-Patator,15,0.06666666666666667,cicids_day,5,43,ccr_m7,0.1,S3_recalibration
+SSH-Patator,14,0.0,cicids_day,5,43,ccr_m7,0.1,S3_recalibration
+BENIGN,2902,0.042384562370778776,cicids_day,5,44,m7_global,0.05,S3_recalibration
+DoS GoldenEye,11,0.9090909090909091,cicids_day,5,44,m7_global,0.05,S3_recalibration
+DoS Hulk,42,0.47619047619047616,cicids_day,5,44,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,21,0.0,cicids_day,5,44,m7_global,0.05,S3_recalibration
+DoS slowloris,1,1.0,cicids_day,5,44,m7_global,0.05,S3_recalibration
+FTP-Patator,11,0.6363636363636364,cicids_day,5,44,m7_global,0.05,S3_recalibration
+SSH-Patator,8,0.625,cicids_day,5,44,m7_global,0.05,S3_recalibration
+BENIGN,2902,0.05513439007580979,cicids_day,5,44,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,11,0.09090909090909091,cicids_day,5,44,ccr_m7,0.05,S3_recalibration
+DoS Hulk,42,0.07142857142857142,cicids_day,5,44,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,21,0.0,cicids_day,5,44,ccr_m7,0.05,S3_recalibration
+DoS slowloris,1,0.0,cicids_day,5,44,ccr_m7,0.05,S3_recalibration
+FTP-Patator,11,0.0,cicids_day,5,44,ccr_m7,0.05,S3_recalibration
+SSH-Patator,8,0.0,cicids_day,5,44,ccr_m7,0.05,S3_recalibration
+BENIGN,2902,0.09131633356305996,cicids_day,5,44,m7_global,0.1,S3_recalibration
+DoS GoldenEye,11,0.9090909090909091,cicids_day,5,44,m7_global,0.1,S3_recalibration
+DoS Hulk,42,1.0,cicids_day,5,44,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,21,0.0,cicids_day,5,44,m7_global,0.1,S3_recalibration
+DoS slowloris,1,1.0,cicids_day,5,44,m7_global,0.1,S3_recalibration
+FTP-Patator,11,1.0,cicids_day,5,44,m7_global,0.1,S3_recalibration
+SSH-Patator,8,1.0,cicids_day,5,44,m7_global,0.1,S3_recalibration
+BENIGN,2902,0.10613370089593384,cicids_day,5,44,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,11,0.09090909090909091,cicids_day,5,44,ccr_m7,0.1,S3_recalibration
+DoS Hulk,42,0.16666666666666666,cicids_day,5,44,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,21,0.047619047619047616,cicids_day,5,44,ccr_m7,0.1,S3_recalibration
+DoS slowloris,1,0.0,cicids_day,5,44,ccr_m7,0.1,S3_recalibration
+FTP-Patator,11,0.0,cicids_day,5,44,ccr_m7,0.1,S3_recalibration
+SSH-Patator,8,0.0,cicids_day,5,44,ccr_m7,0.1,S3_recalibration
+BENIGN,2938,0.041524846834581346,cicids_day,6,42,m7_global,0.05,S3_recalibration
+DoS GoldenEye,5,1.0,cicids_day,6,42,m7_global,0.05,S3_recalibration
+DoS Hulk,27,0.07407407407407407,cicids_day,6,42,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,14,0.07142857142857142,cicids_day,6,42,m7_global,0.05,S3_recalibration
+DoS slowloris,2,0.5,cicids_day,6,42,m7_global,0.05,S3_recalibration
+FTP-Patator,3,0.3333333333333333,cicids_day,6,42,m7_global,0.05,S3_recalibration
+SSH-Patator,8,0.75,cicids_day,6,42,m7_global,0.05,S3_recalibration
+BENIGN,2938,0.04833219877467665,cicids_day,6,42,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,5,0.0,cicids_day,6,42,ccr_m7,0.05,S3_recalibration
+DoS Hulk,27,0.07407407407407407,cicids_day,6,42,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,14,0.07142857142857142,cicids_day,6,42,ccr_m7,0.05,S3_recalibration
+DoS slowloris,2,0.0,cicids_day,6,42,ccr_m7,0.05,S3_recalibration
+FTP-Patator,3,0.0,cicids_day,6,42,ccr_m7,0.05,S3_recalibration
+SSH-Patator,8,0.0,cicids_day,6,42,ccr_m7,0.05,S3_recalibration
+BENIGN,2938,0.08373042886317222,cicids_day,6,42,m7_global,0.1,S3_recalibration
+DoS GoldenEye,5,1.0,cicids_day,6,42,m7_global,0.1,S3_recalibration
+DoS Hulk,27,1.0,cicids_day,6,42,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,14,0.07142857142857142,cicids_day,6,42,m7_global,0.1,S3_recalibration
+DoS slowloris,2,1.0,cicids_day,6,42,m7_global,0.1,S3_recalibration
+FTP-Patator,3,0.6666666666666666,cicids_day,6,42,m7_global,0.1,S3_recalibration
+SSH-Patator,8,1.0,cicids_day,6,42,m7_global,0.1,S3_recalibration
+BENIGN,2938,0.0987066031313819,cicids_day,6,42,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,5,0.0,cicids_day,6,42,ccr_m7,0.1,S3_recalibration
+DoS Hulk,27,0.07407407407407407,cicids_day,6,42,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,14,0.07142857142857142,cicids_day,6,42,ccr_m7,0.1,S3_recalibration
+DoS slowloris,2,0.0,cicids_day,6,42,ccr_m7,0.1,S3_recalibration
+FTP-Patator,3,0.0,cicids_day,6,42,ccr_m7,0.1,S3_recalibration
+SSH-Patator,8,0.125,cicids_day,6,42,ccr_m7,0.1,S3_recalibration
+BENIGN,2924,0.04138166894664843,cicids_day,6,43,m7_global,0.05,S3_recalibration
+DoS GoldenEye,8,1.0,cicids_day,6,43,m7_global,0.05,S3_recalibration
+DoS Hulk,34,0.14705882352941177,cicids_day,6,43,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,15,0.13333333333333333,cicids_day,6,43,m7_global,0.05,S3_recalibration
+DoS slowloris,5,0.4,cicids_day,6,43,m7_global,0.05,S3_recalibration
+FTP-Patator,7,0.8571428571428571,cicids_day,6,43,m7_global,0.05,S3_recalibration
+SSH-Patator,4,1.0,cicids_day,6,43,m7_global,0.05,S3_recalibration
+BENIGN,2924,0.0506155950752394,cicids_day,6,43,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,8,0.0,cicids_day,6,43,ccr_m7,0.05,S3_recalibration
+DoS Hulk,34,0.058823529411764705,cicids_day,6,43,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,6,43,ccr_m7,0.05,S3_recalibration
+DoS slowloris,5,0.0,cicids_day,6,43,ccr_m7,0.05,S3_recalibration
+FTP-Patator,7,0.2857142857142857,cicids_day,6,43,ccr_m7,0.05,S3_recalibration
+SSH-Patator,4,0.0,cicids_day,6,43,ccr_m7,0.05,S3_recalibration
+BENIGN,2924,0.08413132694938441,cicids_day,6,43,m7_global,0.1,S3_recalibration
+DoS GoldenEye,8,1.0,cicids_day,6,43,m7_global,0.1,S3_recalibration
+DoS Hulk,34,0.8823529411764706,cicids_day,6,43,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,15,0.13333333333333333,cicids_day,6,43,m7_global,0.1,S3_recalibration
+DoS slowloris,5,0.4,cicids_day,6,43,m7_global,0.1,S3_recalibration
+FTP-Patator,7,0.8571428571428571,cicids_day,6,43,m7_global,0.1,S3_recalibration
+SSH-Patator,4,1.0,cicids_day,6,43,m7_global,0.1,S3_recalibration
+BENIGN,2924,0.09815321477428181,cicids_day,6,43,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,8,0.0,cicids_day,6,43,ccr_m7,0.1,S3_recalibration
+DoS Hulk,34,0.11764705882352941,cicids_day,6,43,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,15,0.13333333333333333,cicids_day,6,43,ccr_m7,0.1,S3_recalibration
+DoS slowloris,5,0.0,cicids_day,6,43,ccr_m7,0.1,S3_recalibration
+FTP-Patator,7,0.2857142857142857,cicids_day,6,43,ccr_m7,0.1,S3_recalibration
+SSH-Patator,4,0.0,cicids_day,6,43,ccr_m7,0.1,S3_recalibration
+BENIGN,2897,0.04107697618225751,cicids_day,6,44,m7_global,0.05,S3_recalibration
+DoS GoldenEye,11,0.8181818181818182,cicids_day,6,44,m7_global,0.05,S3_recalibration
+DoS Hulk,45,0.4444444444444444,cicids_day,6,44,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,19,0.15789473684210525,cicids_day,6,44,m7_global,0.05,S3_recalibration
+DoS slowloris,3,0.6666666666666666,cicids_day,6,44,m7_global,0.05,S3_recalibration
+FTP-Patator,14,0.7142857142857143,cicids_day,6,44,m7_global,0.05,S3_recalibration
+SSH-Patator,7,0.8571428571428571,cicids_day,6,44,m7_global,0.05,S3_recalibration
+BENIGN,2897,0.05384880911287539,cicids_day,6,44,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,11,0.18181818181818182,cicids_day,6,44,ccr_m7,0.05,S3_recalibration
+DoS Hulk,45,0.06666666666666667,cicids_day,6,44,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,19,0.15789473684210525,cicids_day,6,44,ccr_m7,0.05,S3_recalibration
+DoS slowloris,3,0.0,cicids_day,6,44,ccr_m7,0.05,S3_recalibration
+FTP-Patator,14,0.21428571428571427,cicids_day,6,44,ccr_m7,0.05,S3_recalibration
+SSH-Patator,7,0.14285714285714285,cicids_day,6,44,ccr_m7,0.05,S3_recalibration
+BENIGN,2897,0.08215395236451502,cicids_day,6,44,m7_global,0.1,S3_recalibration
+DoS GoldenEye,11,0.9090909090909091,cicids_day,6,44,m7_global,0.1,S3_recalibration
+DoS Hulk,45,1.0,cicids_day,6,44,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,19,0.15789473684210525,cicids_day,6,44,m7_global,0.1,S3_recalibration
+DoS slowloris,3,1.0,cicids_day,6,44,m7_global,0.1,S3_recalibration
+FTP-Patator,14,1.0,cicids_day,6,44,m7_global,0.1,S3_recalibration
+SSH-Patator,7,1.0,cicids_day,6,44,m7_global,0.1,S3_recalibration
+BENIGN,2897,0.09837763203313774,cicids_day,6,44,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,11,0.18181818181818182,cicids_day,6,44,ccr_m7,0.1,S3_recalibration
+DoS Hulk,45,0.13333333333333333,cicids_day,6,44,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,19,0.3157894736842105,cicids_day,6,44,ccr_m7,0.1,S3_recalibration
+DoS slowloris,3,0.0,cicids_day,6,44,ccr_m7,0.1,S3_recalibration
+FTP-Patator,14,0.21428571428571427,cicids_day,6,44,ccr_m7,0.1,S3_recalibration
+SSH-Patator,7,0.14285714285714285,cicids_day,6,44,ccr_m7,0.1,S3_recalibration
+BENIGN,2936,0.04529972752043597,cicids_day,7,42,m7_global,0.05,S3_recalibration
+DoS GoldenEye,4,1.0,cicids_day,7,42,m7_global,0.05,S3_recalibration
+DoS Hulk,32,0.125,cicids_day,7,42,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,16,0.125,cicids_day,7,42,m7_global,0.05,S3_recalibration
+DoS slowloris,2,1.0,cicids_day,7,42,m7_global,0.05,S3_recalibration
+FTP-Patator,2,0.5,cicids_day,7,42,m7_global,0.05,S3_recalibration
+SSH-Patator,5,0.8,cicids_day,7,42,m7_global,0.05,S3_recalibration
+BENIGN,2936,0.05381471389645776,cicids_day,7,42,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,4,0.0,cicids_day,7,42,ccr_m7,0.05,S3_recalibration
+DoS Hulk,32,0.0625,cicids_day,7,42,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,16,0.125,cicids_day,7,42,ccr_m7,0.05,S3_recalibration
+DoS slowloris,2,0.0,cicids_day,7,42,ccr_m7,0.05,S3_recalibration
+FTP-Patator,2,0.0,cicids_day,7,42,ccr_m7,0.05,S3_recalibration
+SSH-Patator,5,0.0,cicids_day,7,42,ccr_m7,0.05,S3_recalibration
+BENIGN,2936,0.0909400544959128,cicids_day,7,42,m7_global,0.1,S3_recalibration
+DoS GoldenEye,4,1.0,cicids_day,7,42,m7_global,0.1,S3_recalibration
+DoS Hulk,32,1.0,cicids_day,7,42,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,16,0.125,cicids_day,7,42,m7_global,0.1,S3_recalibration
+DoS slowloris,2,1.0,cicids_day,7,42,m7_global,0.1,S3_recalibration
+FTP-Patator,2,0.5,cicids_day,7,42,m7_global,0.1,S3_recalibration
+SSH-Patator,5,1.0,cicids_day,7,42,m7_global,0.1,S3_recalibration
+BENIGN,2936,0.10524523160762943,cicids_day,7,42,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,4,0.0,cicids_day,7,42,ccr_m7,0.1,S3_recalibration
+DoS Hulk,32,0.0625,cicids_day,7,42,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,16,0.125,cicids_day,7,42,ccr_m7,0.1,S3_recalibration
+DoS slowloris,2,0.0,cicids_day,7,42,ccr_m7,0.1,S3_recalibration
+FTP-Patator,2,0.0,cicids_day,7,42,ccr_m7,0.1,S3_recalibration
+SSH-Patator,5,0.0,cicids_day,7,42,ccr_m7,0.1,S3_recalibration
+BENIGN,2924,0.036935704514363885,cicids_day,7,43,m7_global,0.05,S3_recalibration
+DoS GoldenEye,4,1.0,cicids_day,7,43,m7_global,0.05,S3_recalibration
+DoS Hulk,39,0.15384615384615385,cicids_day,7,43,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,7,43,m7_global,0.05,S3_recalibration
+DoS slowloris,4,0.25,cicids_day,7,43,m7_global,0.05,S3_recalibration
+FTP-Patator,6,1.0,cicids_day,7,43,m7_global,0.05,S3_recalibration
+SSH-Patator,5,0.2,cicids_day,7,43,m7_global,0.05,S3_recalibration
+BENIGN,2924,0.04616963064295486,cicids_day,7,43,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,4,0.0,cicids_day,7,43,ccr_m7,0.05,S3_recalibration
+DoS Hulk,39,0.07692307692307693,cicids_day,7,43,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,7,43,ccr_m7,0.05,S3_recalibration
+DoS slowloris,4,0.0,cicids_day,7,43,ccr_m7,0.05,S3_recalibration
+FTP-Patator,6,0.3333333333333333,cicids_day,7,43,ccr_m7,0.05,S3_recalibration
+SSH-Patator,5,0.0,cicids_day,7,43,ccr_m7,0.05,S3_recalibration
+BENIGN,2924,0.08002735978112176,cicids_day,7,43,m7_global,0.1,S3_recalibration
+DoS GoldenEye,4,1.0,cicids_day,7,43,m7_global,0.1,S3_recalibration
+DoS Hulk,39,0.8717948717948718,cicids_day,7,43,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,7,43,m7_global,0.1,S3_recalibration
+DoS slowloris,4,0.25,cicids_day,7,43,m7_global,0.1,S3_recalibration
+FTP-Patator,6,1.0,cicids_day,7,43,m7_global,0.1,S3_recalibration
+SSH-Patator,5,0.2,cicids_day,7,43,m7_global,0.1,S3_recalibration
+BENIGN,2924,0.09746922024623803,cicids_day,7,43,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,4,0.25,cicids_day,7,43,ccr_m7,0.1,S3_recalibration
+DoS Hulk,39,0.1282051282051282,cicids_day,7,43,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,7,43,ccr_m7,0.1,S3_recalibration
+DoS slowloris,4,0.0,cicids_day,7,43,ccr_m7,0.1,S3_recalibration
+FTP-Patator,6,0.3333333333333333,cicids_day,7,43,ccr_m7,0.1,S3_recalibration
+SSH-Patator,5,0.0,cicids_day,7,43,ccr_m7,0.1,S3_recalibration
+BENIGN,2907,0.03955968352253182,cicids_day,7,44,m7_global,0.05,S3_recalibration
+DoS GoldenEye,10,0.8,cicids_day,7,44,m7_global,0.05,S3_recalibration
+DoS Hulk,43,0.37209302325581395,cicids_day,7,44,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,18,0.16666666666666666,cicids_day,7,44,m7_global,0.05,S3_recalibration
+DoS slowloris,2,0.0,cicids_day,7,44,m7_global,0.05,S3_recalibration
+FTP-Patator,8,1.0,cicids_day,7,44,m7_global,0.05,S3_recalibration
+SSH-Patator,8,0.875,cicids_day,7,44,m7_global,0.05,S3_recalibration
+BENIGN,2907,0.05194358445132439,cicids_day,7,44,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,10,0.1,cicids_day,7,44,ccr_m7,0.05,S3_recalibration
+DoS Hulk,43,0.09302325581395349,cicids_day,7,44,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,18,0.16666666666666666,cicids_day,7,44,ccr_m7,0.05,S3_recalibration
+DoS slowloris,2,0.0,cicids_day,7,44,ccr_m7,0.05,S3_recalibration
+FTP-Patator,8,0.25,cicids_day,7,44,ccr_m7,0.05,S3_recalibration
+SSH-Patator,8,0.125,cicids_day,7,44,ccr_m7,0.05,S3_recalibration
+BENIGN,2907,0.08668730650154799,cicids_day,7,44,m7_global,0.1,S3_recalibration
+DoS GoldenEye,10,0.9,cicids_day,7,44,m7_global,0.1,S3_recalibration
+DoS Hulk,43,1.0,cicids_day,7,44,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,18,0.16666666666666666,cicids_day,7,44,m7_global,0.1,S3_recalibration
+DoS slowloris,2,1.0,cicids_day,7,44,m7_global,0.1,S3_recalibration
+FTP-Patator,8,1.0,cicids_day,7,44,m7_global,0.1,S3_recalibration
+SSH-Patator,8,1.0,cicids_day,7,44,m7_global,0.1,S3_recalibration
+BENIGN,2907,0.10182318541451668,cicids_day,7,44,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,10,0.2,cicids_day,7,44,ccr_m7,0.1,S3_recalibration
+DoS Hulk,43,0.18604651162790697,cicids_day,7,44,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,18,0.16666666666666666,cicids_day,7,44,ccr_m7,0.1,S3_recalibration
+DoS slowloris,2,0.0,cicids_day,7,44,ccr_m7,0.1,S3_recalibration
+FTP-Patator,8,0.25,cicids_day,7,44,ccr_m7,0.1,S3_recalibration
+SSH-Patator,8,0.125,cicids_day,7,44,ccr_m7,0.1,S3_recalibration
+BENIGN,2938,0.041524846834581346,cicids_day,8,42,m7_global,0.05,S3_recalibration
+DoS GoldenEye,5,1.0,cicids_day,8,42,m7_global,0.05,S3_recalibration
+DoS Hulk,27,0.07407407407407407,cicids_day,8,42,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,14,0.07142857142857142,cicids_day,8,42,m7_global,0.05,S3_recalibration
+DoS slowloris,2,0.5,cicids_day,8,42,m7_global,0.05,S3_recalibration
+FTP-Patator,3,0.3333333333333333,cicids_day,8,42,m7_global,0.05,S3_recalibration
+SSH-Patator,8,0.75,cicids_day,8,42,m7_global,0.05,S3_recalibration
+BENIGN,2938,0.04833219877467665,cicids_day,8,42,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,5,0.0,cicids_day,8,42,ccr_m7,0.05,S3_recalibration
+DoS Hulk,27,0.07407407407407407,cicids_day,8,42,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,14,0.07142857142857142,cicids_day,8,42,ccr_m7,0.05,S3_recalibration
+DoS slowloris,2,0.0,cicids_day,8,42,ccr_m7,0.05,S3_recalibration
+FTP-Patator,3,0.0,cicids_day,8,42,ccr_m7,0.05,S3_recalibration
+SSH-Patator,8,0.0,cicids_day,8,42,ccr_m7,0.05,S3_recalibration
+BENIGN,2938,0.08373042886317222,cicids_day,8,42,m7_global,0.1,S3_recalibration
+DoS GoldenEye,5,1.0,cicids_day,8,42,m7_global,0.1,S3_recalibration
+DoS Hulk,27,1.0,cicids_day,8,42,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,14,0.07142857142857142,cicids_day,8,42,m7_global,0.1,S3_recalibration
+DoS slowloris,2,1.0,cicids_day,8,42,m7_global,0.1,S3_recalibration
+FTP-Patator,3,0.6666666666666666,cicids_day,8,42,m7_global,0.1,S3_recalibration
+SSH-Patator,8,1.0,cicids_day,8,42,m7_global,0.1,S3_recalibration
+BENIGN,2938,0.0987066031313819,cicids_day,8,42,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,5,0.0,cicids_day,8,42,ccr_m7,0.1,S3_recalibration
+DoS Hulk,27,0.07407407407407407,cicids_day,8,42,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,14,0.07142857142857142,cicids_day,8,42,ccr_m7,0.1,S3_recalibration
+DoS slowloris,2,0.0,cicids_day,8,42,ccr_m7,0.1,S3_recalibration
+FTP-Patator,3,0.0,cicids_day,8,42,ccr_m7,0.1,S3_recalibration
+SSH-Patator,8,0.125,cicids_day,8,42,ccr_m7,0.1,S3_recalibration
+BENIGN,2924,0.04138166894664843,cicids_day,8,43,m7_global,0.05,S3_recalibration
+DoS GoldenEye,8,1.0,cicids_day,8,43,m7_global,0.05,S3_recalibration
+DoS Hulk,34,0.14705882352941177,cicids_day,8,43,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,15,0.13333333333333333,cicids_day,8,43,m7_global,0.05,S3_recalibration
+DoS slowloris,5,0.4,cicids_day,8,43,m7_global,0.05,S3_recalibration
+FTP-Patator,7,0.8571428571428571,cicids_day,8,43,m7_global,0.05,S3_recalibration
+SSH-Patator,4,1.0,cicids_day,8,43,m7_global,0.05,S3_recalibration
+BENIGN,2924,0.0506155950752394,cicids_day,8,43,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,8,0.0,cicids_day,8,43,ccr_m7,0.05,S3_recalibration
+DoS Hulk,34,0.058823529411764705,cicids_day,8,43,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,8,43,ccr_m7,0.05,S3_recalibration
+DoS slowloris,5,0.0,cicids_day,8,43,ccr_m7,0.05,S3_recalibration
+FTP-Patator,7,0.2857142857142857,cicids_day,8,43,ccr_m7,0.05,S3_recalibration
+SSH-Patator,4,0.0,cicids_day,8,43,ccr_m7,0.05,S3_recalibration
+BENIGN,2924,0.08413132694938441,cicids_day,8,43,m7_global,0.1,S3_recalibration
+DoS GoldenEye,8,1.0,cicids_day,8,43,m7_global,0.1,S3_recalibration
+DoS Hulk,34,0.8823529411764706,cicids_day,8,43,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,15,0.13333333333333333,cicids_day,8,43,m7_global,0.1,S3_recalibration
+DoS slowloris,5,0.4,cicids_day,8,43,m7_global,0.1,S3_recalibration
+FTP-Patator,7,0.8571428571428571,cicids_day,8,43,m7_global,0.1,S3_recalibration
+SSH-Patator,4,1.0,cicids_day,8,43,m7_global,0.1,S3_recalibration
+BENIGN,2924,0.09815321477428181,cicids_day,8,43,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,8,0.0,cicids_day,8,43,ccr_m7,0.1,S3_recalibration
+DoS Hulk,34,0.11764705882352941,cicids_day,8,43,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,15,0.13333333333333333,cicids_day,8,43,ccr_m7,0.1,S3_recalibration
+DoS slowloris,5,0.0,cicids_day,8,43,ccr_m7,0.1,S3_recalibration
+FTP-Patator,7,0.2857142857142857,cicids_day,8,43,ccr_m7,0.1,S3_recalibration
+SSH-Patator,4,0.0,cicids_day,8,43,ccr_m7,0.1,S3_recalibration
+BENIGN,2897,0.04107697618225751,cicids_day,8,44,m7_global,0.05,S3_recalibration
+DoS GoldenEye,11,0.8181818181818182,cicids_day,8,44,m7_global,0.05,S3_recalibration
+DoS Hulk,45,0.4444444444444444,cicids_day,8,44,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,19,0.15789473684210525,cicids_day,8,44,m7_global,0.05,S3_recalibration
+DoS slowloris,3,0.6666666666666666,cicids_day,8,44,m7_global,0.05,S3_recalibration
+FTP-Patator,14,0.7142857142857143,cicids_day,8,44,m7_global,0.05,S3_recalibration
+SSH-Patator,7,0.8571428571428571,cicids_day,8,44,m7_global,0.05,S3_recalibration
+BENIGN,2897,0.05384880911287539,cicids_day,8,44,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,11,0.18181818181818182,cicids_day,8,44,ccr_m7,0.05,S3_recalibration
+DoS Hulk,45,0.06666666666666667,cicids_day,8,44,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,19,0.15789473684210525,cicids_day,8,44,ccr_m7,0.05,S3_recalibration
+DoS slowloris,3,0.0,cicids_day,8,44,ccr_m7,0.05,S3_recalibration
+FTP-Patator,14,0.21428571428571427,cicids_day,8,44,ccr_m7,0.05,S3_recalibration
+SSH-Patator,7,0.14285714285714285,cicids_day,8,44,ccr_m7,0.05,S3_recalibration
+BENIGN,2897,0.08215395236451502,cicids_day,8,44,m7_global,0.1,S3_recalibration
+DoS GoldenEye,11,0.9090909090909091,cicids_day,8,44,m7_global,0.1,S3_recalibration
+DoS Hulk,45,1.0,cicids_day,8,44,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,19,0.15789473684210525,cicids_day,8,44,m7_global,0.1,S3_recalibration
+DoS slowloris,3,1.0,cicids_day,8,44,m7_global,0.1,S3_recalibration
+FTP-Patator,14,1.0,cicids_day,8,44,m7_global,0.1,S3_recalibration
+SSH-Patator,7,1.0,cicids_day,8,44,m7_global,0.1,S3_recalibration
+BENIGN,2897,0.09837763203313774,cicids_day,8,44,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,11,0.18181818181818182,cicids_day,8,44,ccr_m7,0.1,S3_recalibration
+DoS Hulk,45,0.13333333333333333,cicids_day,8,44,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,19,0.3157894736842105,cicids_day,8,44,ccr_m7,0.1,S3_recalibration
+DoS slowloris,3,0.0,cicids_day,8,44,ccr_m7,0.1,S3_recalibration
+FTP-Patator,14,0.21428571428571427,cicids_day,8,44,ccr_m7,0.1,S3_recalibration
+SSH-Patator,7,0.14285714285714285,cicids_day,8,44,ccr_m7,0.1,S3_recalibration
+BENIGN,2917,0.04868015083990401,cicids_day,9,42,m7_global,0.05,S3_recalibration
+DoS GoldenEye,6,1.0,cicids_day,9,42,m7_global,0.05,S3_recalibration
+DoS Hulk,35,0.08571428571428572,cicids_day,9,42,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,18,0.0,cicids_day,9,42,m7_global,0.05,S3_recalibration
+DoS slowloris,5,0.8,cicids_day,9,42,m7_global,0.05,S3_recalibration
+FTP-Patator,8,0.75,cicids_day,9,42,m7_global,0.05,S3_recalibration
+SSH-Patator,8,0.75,cicids_day,9,42,m7_global,0.05,S3_recalibration
+BENIGN,2917,0.055536510113129926,cicids_day,9,42,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,6,0.0,cicids_day,9,42,ccr_m7,0.05,S3_recalibration
+DoS Hulk,35,0.05714285714285714,cicids_day,9,42,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,18,0.0,cicids_day,9,42,ccr_m7,0.05,S3_recalibration
+DoS slowloris,5,0.2,cicids_day,9,42,ccr_m7,0.05,S3_recalibration
+FTP-Patator,8,0.125,cicids_day,9,42,ccr_m7,0.05,S3_recalibration
+SSH-Patator,8,0.0,cicids_day,9,42,ccr_m7,0.05,S3_recalibration
+BENIGN,2917,0.09221803222488859,cicids_day,9,42,m7_global,0.1,S3_recalibration
+DoS GoldenEye,6,1.0,cicids_day,9,42,m7_global,0.1,S3_recalibration
+DoS Hulk,35,1.0,cicids_day,9,42,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,18,0.0,cicids_day,9,42,m7_global,0.1,S3_recalibration
+DoS slowloris,5,1.0,cicids_day,9,42,m7_global,0.1,S3_recalibration
+FTP-Patator,8,0.75,cicids_day,9,42,m7_global,0.1,S3_recalibration
+SSH-Patator,8,1.0,cicids_day,9,42,m7_global,0.1,S3_recalibration
+BENIGN,2917,0.10730202262598561,cicids_day,9,42,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,6,0.0,cicids_day,9,42,ccr_m7,0.1,S3_recalibration
+DoS Hulk,35,0.08571428571428572,cicids_day,9,42,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,18,0.0,cicids_day,9,42,ccr_m7,0.1,S3_recalibration
+DoS slowloris,5,0.2,cicids_day,9,42,ccr_m7,0.1,S3_recalibration
+FTP-Patator,8,0.25,cicids_day,9,42,ccr_m7,0.1,S3_recalibration
+SSH-Patator,8,0.0,cicids_day,9,42,ccr_m7,0.1,S3_recalibration
+BENIGN,2920,0.0386986301369863,cicids_day,9,43,m7_global,0.05,S3_recalibration
+DoS GoldenEye,9,0.8888888888888888,cicids_day,9,43,m7_global,0.05,S3_recalibration
+DoS Hulk,31,0.12903225806451613,cicids_day,9,43,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,13,0.07692307692307693,cicids_day,9,43,m7_global,0.05,S3_recalibration
+DoS slowloris,5,0.8,cicids_day,9,43,m7_global,0.05,S3_recalibration
+FTP-Patator,6,0.6666666666666666,cicids_day,9,43,m7_global,0.05,S3_recalibration
+SSH-Patator,13,0.38461538461538464,cicids_day,9,43,m7_global,0.05,S3_recalibration
+BENIGN,2920,0.04452054794520548,cicids_day,9,43,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,9,0.1111111111111111,cicids_day,9,43,ccr_m7,0.05,S3_recalibration
+DoS Hulk,31,0.0,cicids_day,9,43,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,13,0.07692307692307693,cicids_day,9,43,ccr_m7,0.05,S3_recalibration
+DoS slowloris,5,0.0,cicids_day,9,43,ccr_m7,0.05,S3_recalibration
+FTP-Patator,6,0.0,cicids_day,9,43,ccr_m7,0.05,S3_recalibration
+SSH-Patator,13,0.0,cicids_day,9,43,ccr_m7,0.05,S3_recalibration
+BENIGN,2920,0.08082191780821918,cicids_day,9,43,m7_global,0.1,S3_recalibration
+DoS GoldenEye,9,1.0,cicids_day,9,43,m7_global,0.1,S3_recalibration
+DoS Hulk,31,0.7741935483870968,cicids_day,9,43,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,13,0.07692307692307693,cicids_day,9,43,m7_global,0.1,S3_recalibration
+DoS slowloris,5,0.8,cicids_day,9,43,m7_global,0.1,S3_recalibration
+FTP-Patator,6,1.0,cicids_day,9,43,m7_global,0.1,S3_recalibration
+SSH-Patator,13,0.46153846153846156,cicids_day,9,43,m7_global,0.1,S3_recalibration
+BENIGN,2920,0.09863013698630137,cicids_day,9,43,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,9,0.1111111111111111,cicids_day,9,43,ccr_m7,0.1,S3_recalibration
+DoS Hulk,31,0.06451612903225806,cicids_day,9,43,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,13,0.07692307692307693,cicids_day,9,43,ccr_m7,0.1,S3_recalibration
+DoS slowloris,5,0.0,cicids_day,9,43,ccr_m7,0.1,S3_recalibration
+FTP-Patator,6,0.16666666666666666,cicids_day,9,43,ccr_m7,0.1,S3_recalibration
+SSH-Patator,13,0.07692307692307693,cicids_day,9,43,ccr_m7,0.1,S3_recalibration
+BENIGN,2925,0.03076923076923077,cicids_day,9,44,m7_global,0.05,S3_recalibration
+DoS GoldenEye,4,1.0,cicids_day,9,44,m7_global,0.05,S3_recalibration
+DoS Hulk,38,0.42105263157894735,cicids_day,9,44,m7_global,0.05,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,9,44,m7_global,0.05,S3_recalibration
+DoS slowloris,6,0.6666666666666666,cicids_day,9,44,m7_global,0.05,S3_recalibration
+FTP-Patator,4,0.75,cicids_day,9,44,m7_global,0.05,S3_recalibration
+SSH-Patator,4,1.0,cicids_day,9,44,m7_global,0.05,S3_recalibration
+BENIGN,2925,0.04341880341880342,cicids_day,9,44,ccr_m7,0.05,S3_recalibration
+DoS GoldenEye,4,0.25,cicids_day,9,44,ccr_m7,0.05,S3_recalibration
+DoS Hulk,38,0.07894736842105263,cicids_day,9,44,ccr_m7,0.05,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,9,44,ccr_m7,0.05,S3_recalibration
+DoS slowloris,6,0.0,cicids_day,9,44,ccr_m7,0.05,S3_recalibration
+FTP-Patator,4,0.0,cicids_day,9,44,ccr_m7,0.05,S3_recalibration
+SSH-Patator,4,0.5,cicids_day,9,44,ccr_m7,0.05,S3_recalibration
+BENIGN,2925,0.06974358974358974,cicids_day,9,44,m7_global,0.1,S3_recalibration
+DoS GoldenEye,4,1.0,cicids_day,9,44,m7_global,0.1,S3_recalibration
+DoS Hulk,38,1.0,cicids_day,9,44,m7_global,0.1,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,9,44,m7_global,0.1,S3_recalibration
+DoS slowloris,6,1.0,cicids_day,9,44,m7_global,0.1,S3_recalibration
+FTP-Patator,4,1.0,cicids_day,9,44,m7_global,0.1,S3_recalibration
+SSH-Patator,4,1.0,cicids_day,9,44,m7_global,0.1,S3_recalibration
+BENIGN,2925,0.0882051282051282,cicids_day,9,44,ccr_m7,0.1,S3_recalibration
+DoS GoldenEye,4,0.25,cicids_day,9,44,ccr_m7,0.1,S3_recalibration
+DoS Hulk,38,0.10526315789473684,cicids_day,9,44,ccr_m7,0.1,S3_recalibration
+DoS Slowhttptest,15,0.06666666666666667,cicids_day,9,44,ccr_m7,0.1,S3_recalibration
+DoS slowloris,6,0.0,cicids_day,9,44,ccr_m7,0.1,S3_recalibration
+FTP-Patator,4,0.0,cicids_day,9,44,ccr_m7,0.1,S3_recalibration
+SSH-Patator,4,0.5,cicids_day,9,44,ccr_m7,0.1,S3_recalibration

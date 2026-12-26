@@ -1,0 +1,16 @@
+﻿# .gitignore
+__pycache__/
+*.pyc
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+.DS_Store
+Thumbs.db
+# large/raw artifacts (not for git)
+results/audit_v5/raw_*.npz
+results/**/_invalid_*/

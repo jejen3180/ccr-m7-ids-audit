@@ -1,0 +1,251 @@
+{
+  "dataset": "cicids_day",
+  "part_seed": 2026,
+  "n_partitions": 10,
+  "n_seeds": 3,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "partitions": [
+    {
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "PortScan",
+        "WebAttack-BruteForce",
+        "WebAttack-XSS"
+      ],
+      "openness": 0.11808289631180313,
+      "n_known_attack_in_test": 1,
+      "excluded_rare_classes": [
+        "Heartbleed",
+        "Infiltration",
+        "WebAttack-SqlInjection"
+      ],
+      "partition": 0
+    },
+    {
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "DDoS",
+        "PortScan",
+        "WebAttack-XSS"
+      ],
+      "openness": 0.11808289631180313,
+      "n_known_attack_in_test": 1,
+      "excluded_rare_classes": [
+        "Heartbleed",
+        "Infiltration",
+        "WebAttack-SqlInjection"
+      ],
+      "partition": 1
+    },
+    {
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "DDoS",
+        "PortScan",
+        "WebAttack-BruteForce",
+        "WebAttack-XSS"
+      ],
+      "openness": 0.11808289631180313,
+      "n_known_attack_in_test": 1,
+      "excluded_rare_classes": [
+        "Heartbleed",
+        "Infiltration",
+        "WebAttack-SqlInjection"
+      ],
+      "partition": 2
+    },
+    {
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "DDoS"
+      ],
+      "openness": 0.06458565330651467,
+      "n_known_attack_in_test": 1,
+      "excluded_rare_classes": [
+        "Heartbleed",
+        "Infiltration",
+        "WebAttack-SqlInjection"
+      ],
+      "partition": 3
+    },
+    {
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "WebAttack-BruteForce",
+        "WebAttack-XSS"
+      ],
+      "openness": 0.06458565330651467,
+      "n_known_attack_in_test": 1,
+      "excluded_rare_classes": [
+        "Heartbleed",
+        "Infiltration",
+        "WebAttack-SqlInjection"
+      ],
+      "partition": 4
+    },
+    {
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "WebAttack-BruteForce"
+      ],
+      "openness": 0.06458565330651467,
+      "n_known_attack_in_test": 1,
+      "excluded_rare_classes": [
+        "Heartbleed",
+        "Infiltration",
+        "WebAttack-SqlInjection"
+      ],
+      "partition": 5
+    },
+    {
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "PortScan",
+        "WebAttack-BruteForce"
+      ],
+      "openness": 0.06458565330651467,
+      "n_known_attack_in_test": 1,
+      "excluded_rare_classes": [
+        "Heartbleed",
+        "Infiltration",
+        "WebAttack-SqlInjection"
+      ],
+      "partition": 6
+    },
+    {
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "DDoS",
+        "WebAttack-BruteForce",
+        "WebAttack-XSS"
+      ],
+      "openness": 0.11808289631180313,
+      "n_known_attack_in_test": 1,
+      "excluded_rare_classes": [
+        "Heartbleed",
+        "Infiltration",
+        "WebAttack-SqlInjection"
+      ],
+      "partition": 7
+    },
+    {
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "DDoS",
+        "WebAttack-BruteForce"
+      ],
+      "openness": 0.06458565330651467,
+      "n_known_attack_in_test": 1,
+      "excluded_rare_classes": [
+        "Heartbleed",
+        "Infiltration",
+        "WebAttack-SqlInjection"
+      ],
+      "partition": 8
+    },
+    {
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "WebAttack-XSS"
+      ],
+      "openness": 0.06458565330651467,
+      "n_known_attack_in_test": 1,
+      "excluded_rare_classes": [
+        "Heartbleed",
+        "Infiltration",
+        "WebAttack-SqlInjection"
+      ],
+      "partition": 9
+    }
+  ]
+}

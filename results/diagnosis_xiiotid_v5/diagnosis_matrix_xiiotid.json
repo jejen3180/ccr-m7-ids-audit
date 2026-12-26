@@ -1,0 +1,182 @@
+[
+  {
+    "config": "A_chron_full_drop",
+    "n_features": 77,
+    "n_train": 233562,
+    "n_test_known": 267682,
+    "n_test_unknown": 14008,
+    "test_known_labels": {
+      "Normal": 172881,
+      "RDOS": 49021,
+      "BruteForce": 29913,
+      "Exfiltration": 14014,
+      "C&C": 1853
+    },
+    "test_unknown_labels": {
+      "insider_malcious": 9988,
+      "Modbus_register_reading": 1144,
+      "Dictionary": 1142,
+      "fuzzing": 791,
+      "Reverse_shell": 642,
+      "crypto-ransomware": 301
+    },
+    "msp_auroc": 0.8636668878853417,
+    "msp_fpr_emp": 0.09880754029034451,
+    "msp_udr": 0.8152484294688749,
+    "msp_benign_far": 0.14433627755508124,
+    "energy_auroc": 0.8460902064632203,
+    "energy_fpr_emp": 0.09686867252934452,
+    "energy_udr": 0.8100371216447744,
+    "energy_benign_far": 0.14476431765202655
+  },
+  {
+    "config": "B_chron_no_drop_v4",
+    "n_features": 179,
+    "n_train": 256446,
+    "n_test_known": 312109,
+    "n_test_unknown": 14130,
+    "test_known_labels": {
+      "Normal": 176522,
+      "RDOS": 89701,
+      "BruteForce": 30009,
+      "Exfiltration": 14015,
+      "C&C": 1862
+    },
+    "test_unknown_labels": {
+      "insider_malcious": 9992,
+      "Dictionary": 1259,
+      "Modbus_register_reading": 1144,
+      "fuzzing": 792,
+      "Reverse_shell": 642,
+      "crypto-ransomware": 301
+    },
+    "msp_auroc": 0.9988603719175839,
+    "msp_fpr_emp": 0.1502712193496503,
+    "msp_udr": 0.9995046001415429,
+    "msp_benign_far": 0.16572438562898675,
+    "energy_auroc": 0.9995201596520652,
+    "energy_fpr_emp": 0.1647949914933565,
+    "energy_udr": 0.9996461429582448,
+    "energy_benign_far": 0.21937208959789714
+  },
+  {
+    "config": "C_chron_drop_label_cols",
+    "n_features": 154,
+    "n_train": 256446,
+    "n_test_known": 312109,
+    "n_test_unknown": 14130,
+    "test_known_labels": {
+      "Normal": 176522,
+      "RDOS": 89701,
+      "BruteForce": 30009,
+      "Exfiltration": 14015,
+      "C&C": 1862
+    },
+    "test_unknown_labels": {
+      "insider_malcious": 9992,
+      "Dictionary": 1259,
+      "Modbus_register_reading": 1144,
+      "fuzzing": 792,
+      "Reverse_shell": 642,
+      "crypto-ransomware": 301
+    },
+    "msp_auroc": 0.914113617174369,
+    "msp_fpr_emp": 0.12359784562444531,
+    "msp_udr": 0.8674451521585279,
+    "msp_benign_far": 0.11365722119622483,
+    "energy_auroc": 0.8843698126249137,
+    "energy_fpr_emp": 0.1595916811114066,
+    "energy_udr": 0.8624911535739561,
+    "energy_benign_far": 0.08998878326780797
+  },
+  {
+    "config": "D_chron_drop_time_ip",
+    "n_features": 105,
+    "n_train": 256371,
+    "n_test_known": 311816,
+    "n_test_unknown": 14130,
+    "test_known_labels": {
+      "Normal": 176481,
+      "RDOS": 89454,
+      "BruteForce": 30009,
+      "Exfiltration": 14015,
+      "C&C": 1857
+    },
+    "test_unknown_labels": {
+      "insider_malcious": 9992,
+      "Dictionary": 1259,
+      "Modbus_register_reading": 1144,
+      "fuzzing": 792,
+      "Reverse_shell": 642,
+      "crypto-ransomware": 301
+    },
+    "msp_auroc": 0.9982549665996975,
+    "msp_fpr_emp": 0.1450887703004336,
+    "msp_udr": 0.9983722576079264,
+    "msp_benign_far": 0.1843257914449714,
+    "energy_auroc": 0.9983400490773398,
+    "energy_fpr_emp": 0.13253649588218694,
+    "energy_udr": 0.9924982307147913,
+    "energy_benign_far": 0.17431338217711823
+  },
+  {
+    "config": "E_rand_full_drop",
+    "n_features": 78,
+    "n_train": 269054,
+    "n_test_known": 225555,
+    "n_test_unknown": 10806,
+    "test_known_labels": {
+      "Normal": 166253,
+      "RDOS": 30690,
+      "BruteForce": 18754,
+      "Exfiltration": 8748,
+      "C&C": 1110
+    },
+    "test_unknown_labels": {
+      "insider_malcious": 6403,
+      "Modbus_register_reading": 2397,
+      "Dictionary": 935,
+      "fuzzing": 515,
+      "Reverse_shell": 375,
+      "crypto-ransomware": 181
+    },
+    "msp_auroc": 0.7329260469003407,
+    "msp_fpr_emp": 0.09901354436833588,
+    "msp_udr": 0.6738848787710531,
+    "msp_benign_far": 0.10198913703812863,
+    "energy_auroc": 0.7206230804207951,
+    "energy_fpr_emp": 0.10009532043182372,
+    "energy_udr": 0.6826762909494725,
+    "energy_benign_far": 0.1314622894022965
+  },
+  {
+    "config": "F_chron_full_drop_dedup",
+    "n_features": 77,
+    "n_train": 233562,
+    "n_test_known": 263346,
+    "n_test_unknown": 12622,
+    "test_known_labels": {
+      "Normal": 168732,
+      "RDOS": 48950,
+      "BruteForce": 29800,
+      "Exfiltration": 14014,
+      "C&C": 1850
+    },
+    "test_unknown_labels": {
+      "insider_malcious": 8788,
+      "Modbus_register_reading": 1144,
+      "Dictionary": 1039,
+      "fuzzing": 709,
+      "Reverse_shell": 641,
+      "crypto-ransomware": 301
+    },
+    "msp_auroc": 0.8555137949095779,
+    "msp_fpr_emp": 0.09706241978233958,
+    "msp_udr": 0.8014577721438758,
+    "msp_benign_far": 0.14274707820686058,
+    "energy_auroc": 0.8377971776035937,
+    "energy_fpr_emp": 0.09493214250453776,
+    "energy_udr": 0.795832673110442,
+    "energy_benign_far": 0.14284782969442666
+  }
+]

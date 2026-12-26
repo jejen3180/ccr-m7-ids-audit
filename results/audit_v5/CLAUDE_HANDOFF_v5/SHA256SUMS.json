@@ -1,0 +1,134 @@
+{
+  "HANDOFF_UNSW_v5.md": {
+    "sha256": "76cba2741750b59bc9c2ca41844f4b56f2e5bffca39c9eaf3bacc43fe72a84c3",
+    "bytes": 3664
+  },
+  "ci_cicids_day.csv": {
+    "sha256": "ac24bc615ae9284504f547a0acfcf7a1423c2fba9c37a9c9ce49df6b10db8c1a",
+    "bytes": 17327
+  },
+  "ci_unsw.csv": {
+    "sha256": "cd7397b5f1b3a9c9d96c3864d93d390f43154a98181985ab983f6f34f18b6ff3",
+    "bytes": 17679
+  },
+  "ci_xiiotid.csv": {
+    "sha256": "f6808f30c94135a8eeab3d922909d957fdac5c9c1b3761fe53cd31710c2b354c",
+    "bytes": 17581
+  },
+  "combo_ci_cicids_day.csv": {
+    "sha256": "b5e6514c56cf57dda59e42839c9d4d48c257e7fb0d1f7f8631d2bdfa2a2eafeb",
+    "bytes": 31823
+  },
+  "combo_ci_unsw.csv": {
+    "sha256": "2904db0c1f048f97f846c6b2b4ff79555c8bd8f9fa496512f708bf24dbe10336",
+    "bytes": 32411
+  },
+  "combo_ci_xiiotid.csv": {
+    "sha256": "a1f28d928f9c64bce2227ca942957df26a3070a8b2725648fedbde94469b8cb1",
+    "bytes": 32155
+  },
+  "combo_metrics_cicids_day.csv": {
+    "sha256": "e3c2555b5865dc29418397bab6d751f12a0c1cc358f06a05b1b52f9450756944",
+    "bytes": 400975
+  },
+  "combo_metrics_unsw.csv": {
+    "sha256": "391044f0cecacee5c757ebbc7a599d73d686e499c56131c9dfc5aafcf9ec0baa",
+    "bytes": 413020
+  },
+  "combo_metrics_xiiotid.csv": {
+    "sha256": "37ff8e97cd1838694017e196017ac4ec95f4a4d1c69667b471471682d536a8df",
+    "bytes": 415759
+  },
+  "combo_tests_cicids_day.csv": {
+    "sha256": "7720f2a5e5da041309528fdf684de0624f954ca614c5bf17650a717e0b4469f6",
+    "bytes": 38425
+  },
+  "combo_tests_unsw.csv": {
+    "sha256": "27e4efec5348d36b3da790250b28dc74e0710c00ba941e28b95ff8f13f732453",
+    "bytes": 37108
+  },
+  "combo_tests_xiiotid.csv": {
+    "sha256": "dec06dcf8c9892ede317c14000d622c759b950d5526dd1b5310f83dc047556bc",
+    "bytes": 37784
+  },
+  "integrity_summary.json": {
+    "sha256": "a77bf4a38f3b2e004f02efeb428c72f0aefc162aa3f7b78155100dc5a9d78862",
+    "bytes": 528
+  },
+  "metrics_cicids_day.csv": {
+    "sha256": "308f1a7c2a46fb0f94fbf9212f44901ebaa173f1f329db2d80791350a61744e9",
+    "bytes": 223449
+  },
+  "metrics_unsw.csv": {
+    "sha256": "ec06da3b2df381533d66bc2164a4e0fbdf14a74c75ec4da0f90344c4428c42da",
+    "bytes": 228644
+  },
+  "metrics_xiiotid.csv": {
+    "sha256": "64628467509dd78bcdfb2d8e816bb0dd2ff3bf1877607179389518459bc004da",
+    "bytes": 224543
+  },
+  "partition_level_cicids_day.csv": {
+    "sha256": "24bc94cf1f1d1d06a181962f82684e254ee2d0d70dc8fe032d4ef4441ef5ec26",
+    "bytes": 47242
+  },
+  "partition_level_unsw.csv": {
+    "sha256": "38437f244a471481f3a4d983f48acab35442aefdbe316b039050b26069383bfc",
+    "bytes": 46278
+  },
+  "partition_level_xiiotid.csv": {
+    "sha256": "470c1af4bca5b7b93f49ce82f84412966e702fa218ffb9380449639a7b376e3a",
+    "bytes": 46479
+  },
+  "partition_manifest_cicids_day.json": {
+    "sha256": "28a8ce3ecd37891f941544abefa2c3d2adc23e3d17a6a76b382b75506c399d2b",
+    "bytes": 5455
+  },
+  "partition_manifest_unsw.json": {
+    "sha256": "a3511368361c0ff137bf076bcd6f81bd49948775b21189b700177daa38f3c92b",
+    "bytes": 3895
+  },
+  "partition_manifest_xiiotid.json": {
+    "sha256": "5c235ce6e3537524c6c2b1289e7e67c46ef67d77b3395e7532b77cc1478c7ebc",
+    "bytes": 6915
+  },
+  "run_cicids_day.log": {
+    "sha256": "26562a6eace2b89af9b386017bbb2de9ce3992921485ec376a75e3a8c5a2347b",
+    "bytes": 1724
+  },
+  "run_unsw.log": {
+    "sha256": "5383183764a6a790a8f22fb3d61d76101d931a12fa94f57c0c97d9dee263c3d6",
+    "bytes": 1352
+  },
+  "stats_cicids_day.json": {
+    "sha256": "6a8a4b637608e7b86de284f8d8dd99db19baef1b97ababaf7aac2a955461a156",
+    "bytes": 23221
+  },
+  "stats_holm_cicids_ablation.csv": {
+    "sha256": "48404862b401c89be9a23c08057841ced10836ddc5f83443fec0492d51eed811",
+    "bytes": 3646
+  },
+  "stats_holm_v5.csv": {
+    "sha256": "a01212645e83dcb78212d0254c6f64d388a61d62d21ef24c1fbc04650b92d661",
+    "bytes": 10385
+  },
+  "stats_unsw.json": {
+    "sha256": "3c5a2cf388a16294ef45a7155a8cb1ed49f41d5dc455fd6fbfce7031739a3f9c",
+    "bytes": 26953
+  },
+  "stats_xiiotid.json": {
+    "sha256": "e68df2591fb782d4fa67d5ffa52359dafcb8f2d018d263b7c23c359cd9464bd1",
+    "bytes": 39784
+  },
+  "tests_cicids_day.csv": {
+    "sha256": "2fd859776a9feaa4738a2091f8fb74b88cfba9f69a339ff4021e82d329fe7cce",
+    "bytes": 6302
+  },
+  "tests_unsw.csv": {
+    "sha256": "e2f8685dc5f56aa35c9d1919ee1007e23653d9075c05975983bf6f910c3c5560",
+    "bytes": 6044
+  },
+  "tests_xiiotid.csv": {
+    "sha256": "2d37d1b560143ae1235f1ff657a9fab348ad4b38606567ecc70f53ef5315a7f0",
+    "bytes": 6199
+  }
+}

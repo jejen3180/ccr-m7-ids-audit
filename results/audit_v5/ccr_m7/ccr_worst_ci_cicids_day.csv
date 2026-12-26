@@ -1,0 +1,5 @@
+dataset,scenario,method,target_fpr,n_partitions,worst_class_fpr_mean,worst_class_fpr_lo,worst_class_fpr_hi,worst_class_fpr_sd_between_partitions
+cicids_day,S3_recalibration,ccr_m7,0.05,10,0.21430575597242263,0.17565295815295814,0.255083183020683,0.06712548384658865
+cicids_day,S3_recalibration,ccr_m7,0.1,10,0.28529866332497905,0.23628973475355053,0.3433145363408521,0.09151951694526145
+cicids_day,S3_recalibration,m7_global,0.05,10,0.9692580567580569,0.9500120250120251,0.9867833092833093,0.03178788482946705
+cicids_day,S3_recalibration,m7_global,0.1,10,1.0,1.0,1.0,0.0

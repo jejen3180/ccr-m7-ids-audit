@@ -1,0 +1,1004 @@
+{
+  "splits": [
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 34070,
+      "removed_overlap": 35,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "PortScan": 29995,
+        "Bot": 1953,
+        "WebAttack-BruteForce": 1470,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 0,
+      "seed": 42,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "PortScan",
+        "WebAttack-BruteForce",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 34072,
+      "removed_overlap": 33,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "PortScan": 29997,
+        "Bot": 1953,
+        "WebAttack-BruteForce": 1470,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 0,
+      "seed": 43,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "PortScan",
+        "WebAttack-BruteForce",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29959,
+      "test_unknown": 34075,
+      "removed_overlap": 41,
+      "test_known_labels": {
+        "BENIGN": 29959
+      },
+      "test_unknown_labels": {
+        "PortScan": 30000,
+        "Bot": 1953,
+        "WebAttack-BruteForce": 1470,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 0,
+      "seed": 44,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "PortScan",
+        "WebAttack-BruteForce",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 62600,
+      "removed_overlap": 35,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "DDoS": 30000,
+        "PortScan": 29995,
+        "Bot": 1953,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 1,
+      "seed": 42,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "DDoS",
+        "PortScan",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 62602,
+      "removed_overlap": 33,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "DDoS": 30000,
+        "PortScan": 29997,
+        "Bot": 1953,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 1,
+      "seed": 43,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "DDoS",
+        "PortScan",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29959,
+      "test_unknown": 62604,
+      "removed_overlap": 42,
+      "test_known_labels": {
+        "BENIGN": 29959
+      },
+      "test_unknown_labels": {
+        "PortScan": 30000,
+        "DDoS": 29999,
+        "Bot": 1953,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 1,
+      "seed": 44,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "DDoS",
+        "PortScan",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 62117,
+      "removed_overlap": 35,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "DDoS": 30000,
+        "PortScan": 29995,
+        "WebAttack-BruteForce": 1470,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 2,
+      "seed": 42,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "DDoS",
+        "PortScan",
+        "WebAttack-BruteForce",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 62119,
+      "removed_overlap": 33,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "DDoS": 30000,
+        "PortScan": 29997,
+        "WebAttack-BruteForce": 1470,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 2,
+      "seed": 43,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "DDoS",
+        "PortScan",
+        "WebAttack-BruteForce",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29959,
+      "test_unknown": 62121,
+      "removed_overlap": 42,
+      "test_known_labels": {
+        "BENIGN": 29959
+      },
+      "test_unknown_labels": {
+        "PortScan": 30000,
+        "DDoS": 29999,
+        "WebAttack-BruteForce": 1470,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 2,
+      "seed": 44,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "DDoS",
+        "PortScan",
+        "WebAttack-BruteForce",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 31953,
+      "removed_overlap": 30,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "DDoS": 30000,
+        "Bot": 1953
+      },
+      "dataset": "cicids_day",
+      "partition": 3,
+      "seed": 42,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "DDoS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 31953,
+      "removed_overlap": 30,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "DDoS": 30000,
+        "Bot": 1953
+      },
+      "dataset": "cicids_day",
+      "partition": 3,
+      "seed": 43,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "DDoS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29959,
+      "test_unknown": 31952,
+      "removed_overlap": 42,
+      "test_known_labels": {
+        "BENIGN": 29959
+      },
+      "test_unknown_labels": {
+        "DDoS": 29999,
+        "Bot": 1953
+      },
+      "dataset": "cicids_day",
+      "partition": 3,
+      "seed": 44,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "DDoS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 2122,
+      "removed_overlap": 30,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "WebAttack-BruteForce": 1470,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 4,
+      "seed": 42,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "WebAttack-BruteForce",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 2122,
+      "removed_overlap": 30,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "WebAttack-BruteForce": 1470,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 4,
+      "seed": 43,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "WebAttack-BruteForce",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29959,
+      "test_unknown": 2122,
+      "removed_overlap": 41,
+      "test_known_labels": {
+        "BENIGN": 29959
+      },
+      "test_unknown_labels": {
+        "WebAttack-BruteForce": 1470,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 4,
+      "seed": 44,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "WebAttack-BruteForce",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 3423,
+      "removed_overlap": 30,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "Bot": 1953,
+        "WebAttack-BruteForce": 1470
+      },
+      "dataset": "cicids_day",
+      "partition": 5,
+      "seed": 42,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "WebAttack-BruteForce"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 3423,
+      "removed_overlap": 30,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "Bot": 1953,
+        "WebAttack-BruteForce": 1470
+      },
+      "dataset": "cicids_day",
+      "partition": 5,
+      "seed": 43,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "WebAttack-BruteForce"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29959,
+      "test_unknown": 3423,
+      "removed_overlap": 41,
+      "test_known_labels": {
+        "BENIGN": 29959
+      },
+      "test_unknown_labels": {
+        "Bot": 1953,
+        "WebAttack-BruteForce": 1470
+      },
+      "dataset": "cicids_day",
+      "partition": 5,
+      "seed": 44,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "WebAttack-BruteForce"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 31465,
+      "removed_overlap": 35,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "PortScan": 29995,
+        "WebAttack-BruteForce": 1470
+      },
+      "dataset": "cicids_day",
+      "partition": 6,
+      "seed": 42,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "PortScan",
+        "WebAttack-BruteForce"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 31467,
+      "removed_overlap": 33,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "PortScan": 29997,
+        "WebAttack-BruteForce": 1470
+      },
+      "dataset": "cicids_day",
+      "partition": 6,
+      "seed": 43,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "PortScan",
+        "WebAttack-BruteForce"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29959,
+      "test_unknown": 31470,
+      "removed_overlap": 41,
+      "test_known_labels": {
+        "BENIGN": 29959
+      },
+      "test_unknown_labels": {
+        "PortScan": 30000,
+        "WebAttack-BruteForce": 1470
+      },
+      "dataset": "cicids_day",
+      "partition": 6,
+      "seed": 44,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "PortScan",
+        "WebAttack-BruteForce"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 34075,
+      "removed_overlap": 30,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "DDoS": 30000,
+        "Bot": 1953,
+        "WebAttack-BruteForce": 1470,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 7,
+      "seed": 42,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "DDoS",
+        "WebAttack-BruteForce",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 34075,
+      "removed_overlap": 30,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "DDoS": 30000,
+        "Bot": 1953,
+        "WebAttack-BruteForce": 1470,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 7,
+      "seed": 43,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "DDoS",
+        "WebAttack-BruteForce",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29959,
+      "test_unknown": 34074,
+      "removed_overlap": 42,
+      "test_known_labels": {
+        "BENIGN": 29959
+      },
+      "test_unknown_labels": {
+        "DDoS": 29999,
+        "Bot": 1953,
+        "WebAttack-BruteForce": 1470,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 7,
+      "seed": 44,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "DDoS",
+        "WebAttack-BruteForce",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 31470,
+      "removed_overlap": 30,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "DDoS": 30000,
+        "WebAttack-BruteForce": 1470
+      },
+      "dataset": "cicids_day",
+      "partition": 8,
+      "seed": 42,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "DDoS",
+        "WebAttack-BruteForce"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 31470,
+      "removed_overlap": 30,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "DDoS": 30000,
+        "WebAttack-BruteForce": 1470
+      },
+      "dataset": "cicids_day",
+      "partition": 8,
+      "seed": 43,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "DDoS",
+        "WebAttack-BruteForce"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29959,
+      "test_unknown": 31469,
+      "removed_overlap": 42,
+      "test_known_labels": {
+        "BENIGN": 29959
+      },
+      "test_unknown_labels": {
+        "DDoS": 29999,
+        "WebAttack-BruteForce": 1470
+      },
+      "dataset": "cicids_day",
+      "partition": 8,
+      "seed": 44,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "DDoS",
+        "WebAttack-BruteForce"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 2605,
+      "removed_overlap": 30,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "Bot": 1953,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 9,
+      "seed": 42,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29970,
+      "test_unknown": 2605,
+      "removed_overlap": 30,
+      "test_known_labels": {
+        "BENIGN": 29970
+      },
+      "test_unknown_labels": {
+        "Bot": 1953,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 9,
+      "seed": 43,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "WebAttack-XSS"
+      ]
+    },
+    {
+      "train_known": 90036,
+      "test_known": 29959,
+      "test_unknown": 2605,
+      "removed_overlap": 41,
+      "test_known_labels": {
+        "BENIGN": 29959
+      },
+      "test_unknown_labels": {
+        "Bot": 1953,
+        "WebAttack-XSS": 652
+      },
+      "dataset": "cicids_day",
+      "partition": 9,
+      "seed": 44,
+      "known": [
+        "BENIGN",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "SSH-Patator"
+      ],
+      "unknown": [
+        "Bot",
+        "WebAttack-XSS"
+      ]
+    }
+  ],
+  "shift": [
+    {
+      "dataset": "cicids_day",
+      "partition": 0,
+      "openness": 0.11808289631180313,
+      "mmd_known_train_vs_known_test": 0.0748671293258667,
+      "mmd_known_train_vs_unknown_test": 0.2524176836013794,
+      "test_known_label_count": 1
+    },
+    {
+      "dataset": "cicids_day",
+      "partition": 1,
+      "openness": 0.11808289631180313,
+      "mmd_known_train_vs_known_test": 0.07802963256835938,
+      "mmd_known_train_vs_unknown_test": 0.07569563388824463,
+      "test_known_label_count": 1
+    },
+    {
+      "dataset": "cicids_day",
+      "partition": 2,
+      "openness": 0.11808289631180313,
+      "mmd_known_train_vs_known_test": 0.0746159553527832,
+      "mmd_known_train_vs_unknown_test": 0.07726156711578369,
+      "test_known_label_count": 1
+    },
+    {
+      "dataset": "cicids_day",
+      "partition": 3,
+      "openness": 0.06458565330651467,
+      "mmd_known_train_vs_known_test": 0.07541799545288086,
+      "mmd_known_train_vs_unknown_test": 0.08351743221282959,
+      "test_known_label_count": 1
+    },
+    {
+      "dataset": "cicids_day",
+      "partition": 4,
+      "openness": 0.06458565330651467,
+      "mmd_known_train_vs_known_test": 0.08013343811035156,
+      "mmd_known_train_vs_unknown_test": 0.3596076965332031,
+      "test_known_label_count": 1
+    },
+    {
+      "dataset": "cicids_day",
+      "partition": 5,
+      "openness": 0.06458565330651467,
+      "mmd_known_train_vs_known_test": 0.07783842086791992,
+      "mmd_known_train_vs_unknown_test": 0.16232573986053467,
+      "test_known_label_count": 1
+    },
+    {
+      "dataset": "cicids_day",
+      "partition": 6,
+      "openness": 0.06458565330651467,
+      "mmd_known_train_vs_known_test": 0.07585477828979492,
+      "mmd_known_train_vs_unknown_test": 0.27971911430358887,
+      "test_known_label_count": 1
+    },
+    {
+      "dataset": "cicids_day",
+      "partition": 7,
+      "openness": 0.11808289631180313,
+      "mmd_known_train_vs_known_test": 0.0748668909072876,
+      "mmd_known_train_vs_unknown_test": 0.077239990234375,
+      "test_known_label_count": 1
+    },
+    {
+      "dataset": "cicids_day",
+      "partition": 8,
+      "openness": 0.06458565330651467,
+      "mmd_known_train_vs_known_test": 0.07585453987121582,
+      "mmd_known_train_vs_unknown_test": 0.09237730503082275,
+      "test_known_label_count": 1
+    },
+    {
+      "dataset": "cicids_day",
+      "partition": 9,
+      "openness": 0.06458565330651467,
+      "mmd_known_train_vs_known_test": 0.07336318492889404,
+      "mmd_known_train_vs_unknown_test": 0.15452980995178223,
+      "test_known_label_count": 1
+    }
+  ]
+}

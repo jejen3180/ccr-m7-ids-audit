@@ -1,0 +1,293 @@
+{
+  "dataset": "xiiotid",
+  "part_seed": 2026,
+  "n_partitions": 10,
+  "n_seeds": 3,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "partitions": [
+    {
+      "known": [
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "C&C",
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware",
+        "fuzzing"
+      ],
+      "openness": 0.1201173098718803,
+      "n_known_attack_in_test": 5,
+      "partition": 0
+    },
+    {
+      "known": [
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "RDOS",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "C&C",
+        "Fake_notification",
+        "MitM",
+        "Reverse_shell",
+        "crypto-ransomware"
+      ],
+      "openness": 0.09861218113400272,
+      "n_known_attack_in_test": 6,
+      "partition": 1
+    },
+    {
+      "known": [
+        "BruteForce",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "C&C",
+        "Dictionary",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware"
+      ],
+      "openness": 0.1201173098718803,
+      "n_known_attack_in_test": 5,
+      "partition": 2
+    },
+    {
+      "known": [
+        "BruteForce",
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "RDOS",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing"
+      ],
+      "unknown": [
+        "C&C",
+        "Fake_notification",
+        "MitM",
+        "crypto-ransomware",
+        "insider_malcious"
+      ],
+      "openness": 0.07886762705632344,
+      "n_known_attack_in_test": 7,
+      "partition": 3
+    },
+    {
+      "known": [
+        "Dictionary",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Normal",
+        "RDOS",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "C&C",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "Modbus_register_reading",
+        "crypto-ransomware"
+      ],
+      "openness": 0.1201173098718803,
+      "n_known_attack_in_test": 5,
+      "partition": 4
+    },
+    {
+      "known": [
+        "C&C",
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Normal",
+        "RDOS",
+        "Scanning_vulnerability",
+        "TCP Relay"
+      ],
+      "unknown": [
+        "BruteForce",
+        "Fake_notification",
+        "MitM",
+        "Modbus_register_reading",
+        "Reverse_shell",
+        "crypto-ransomware",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "openness": 0.1436511614223248,
+      "n_known_attack_in_test": 4,
+      "partition": 5
+    },
+    {
+      "known": [
+        "C&C",
+        "Dictionary",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "BruteForce",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware"
+      ],
+      "openness": 0.09861218113400272,
+      "n_known_attack_in_test": 6,
+      "partition": 6
+    },
+    {
+      "known": [
+        "BruteForce",
+        "Dictionary",
+        "Discovering_resources",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing"
+      ],
+      "unknown": [
+        "C&C",
+        "Exfiltration",
+        "Fake_notification",
+        "MitM",
+        "Modbus_register_reading",
+        "RDOS",
+        "crypto-ransomware",
+        "insider_malcious"
+      ],
+      "openness": 0.1436511614223248,
+      "n_known_attack_in_test": 4,
+      "partition": 7
+    },
+    {
+      "known": [
+        "BruteForce",
+        "C&C",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "RDOS",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "Dictionary",
+        "Fake_notification",
+        "MitM",
+        "crypto-ransomware",
+        "fuzzing"
+      ],
+      "openness": 0.07886762705632344,
+      "n_known_attack_in_test": 7,
+      "partition": 8
+    },
+    {
+      "known": [
+        "BruteForce",
+        "C&C",
+        "Dictionary",
+        "Discovering_resources",
+        "Exfiltration",
+        "False_data_injection",
+        "Generic_scanning",
+        "MQTT_cloud_broker_subscription",
+        "Modbus_register_reading",
+        "Normal",
+        "Reverse_shell",
+        "Scanning_vulnerability",
+        "TCP Relay",
+        "fuzzing",
+        "insider_malcious"
+      ],
+      "unknown": [
+        "Fake_notification",
+        "MitM",
+        "RDOS",
+        "crypto-ransomware"
+      ],
+      "openness": 0.06066356337227574,
+      "n_known_attack_in_test": 8,
+      "partition": 9
+    }
+  ]
+}

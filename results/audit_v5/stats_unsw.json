@@ -1,0 +1,1196 @@
+{
+  "splits": [
+    {
+      "train_known": 47568,
+      "test_known": 83735,
+      "test_unknown": 22307,
+      "removed_overlap": 1698,
+      "test_known_labels": {
+        "Normal": 51497,
+        "Fuzzers": 15810,
+        "Reconnaissance": 7249,
+        "Generic": 3936,
+        "DoS": 3760,
+        "Analysis": 1483
+      },
+      "test_unknown_labels": {
+        "Exploits": 19783,
+        "Backdoor": 1309,
+        "Shellcode": 1088,
+        "Worms": 127
+      },
+      "dataset": "unsw",
+      "partition": 0,
+      "seed": 42,
+      "known": [
+        "Analysis",
+        "DoS",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "Backdoor",
+        "Exploits",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 47568,
+      "test_known": 83735,
+      "test_unknown": 22307,
+      "removed_overlap": 1698,
+      "test_known_labels": {
+        "Normal": 51497,
+        "Fuzzers": 15810,
+        "Reconnaissance": 7249,
+        "Generic": 3936,
+        "DoS": 3760,
+        "Analysis": 1483
+      },
+      "test_unknown_labels": {
+        "Exploits": 19783,
+        "Backdoor": 1309,
+        "Shellcode": 1088,
+        "Worms": 127
+      },
+      "dataset": "unsw",
+      "partition": 0,
+      "seed": 43,
+      "known": [
+        "Analysis",
+        "DoS",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "Backdoor",
+        "Exploits",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 47568,
+      "test_known": 83735,
+      "test_unknown": 22307,
+      "removed_overlap": 1698,
+      "test_known_labels": {
+        "Normal": 51497,
+        "Fuzzers": 15810,
+        "Reconnaissance": 7249,
+        "Generic": 3936,
+        "DoS": 3760,
+        "Analysis": 1483
+      },
+      "test_unknown_labels": {
+        "Exploits": 19783,
+        "Backdoor": 1309,
+        "Shellcode": 1088,
+        "Worms": 127
+      },
+      "dataset": "unsw",
+      "partition": 0,
+      "seed": 44,
+      "known": [
+        "Analysis",
+        "DoS",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "Backdoor",
+        "Exploits",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 50685,
+      "test_known": 89034,
+      "test_unknown": 17026,
+      "removed_overlap": 1680,
+      "test_known_labels": {
+        "Normal": 51516,
+        "Exploits": 19783,
+        "Reconnaissance": 7248,
+        "Generic": 3936,
+        "DoS": 3759,
+        "Analysis": 1483,
+        "Backdoor": 1309
+      },
+      "test_unknown_labels": {
+        "Fuzzers": 15813,
+        "Shellcode": 1087,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 1,
+      "seed": 42,
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "Fuzzers",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 50685,
+      "test_known": 89034,
+      "test_unknown": 17026,
+      "removed_overlap": 1680,
+      "test_known_labels": {
+        "Normal": 51516,
+        "Exploits": 19783,
+        "Reconnaissance": 7248,
+        "Generic": 3936,
+        "DoS": 3759,
+        "Analysis": 1483,
+        "Backdoor": 1309
+      },
+      "test_unknown_labels": {
+        "Fuzzers": 15813,
+        "Shellcode": 1087,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 1,
+      "seed": 43,
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "Fuzzers",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 50685,
+      "test_known": 89034,
+      "test_unknown": 17026,
+      "removed_overlap": 1680,
+      "test_known_labels": {
+        "Normal": 51516,
+        "Exploits": 19783,
+        "Reconnaissance": 7248,
+        "Generic": 3936,
+        "DoS": 3759,
+        "Analysis": 1483,
+        "Backdoor": 1309
+      },
+      "test_unknown_labels": {
+        "Fuzzers": 15813,
+        "Shellcode": 1087,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 1,
+      "seed": 44,
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "Fuzzers",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 48360,
+      "test_known": 82863,
+      "test_unknown": 23404,
+      "removed_overlap": 1473,
+      "test_known_labels": {
+        "Normal": 51515,
+        "Exploits": 19784,
+        "Generic": 3936,
+        "DoS": 3761,
+        "Analysis": 1484,
+        "Backdoor": 1309,
+        "Shellcode": 1074
+      },
+      "test_unknown_labels": {
+        "Fuzzers": 15814,
+        "Reconnaissance": 7464,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 2,
+      "seed": 42,
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Generic",
+        "Normal",
+        "Shellcode"
+      ],
+      "unknown": [
+        "Fuzzers",
+        "Reconnaissance",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 48360,
+      "test_known": 82863,
+      "test_unknown": 23404,
+      "removed_overlap": 1473,
+      "test_known_labels": {
+        "Normal": 51515,
+        "Exploits": 19784,
+        "Generic": 3936,
+        "DoS": 3761,
+        "Analysis": 1484,
+        "Backdoor": 1309,
+        "Shellcode": 1074
+      },
+      "test_unknown_labels": {
+        "Fuzzers": 15814,
+        "Reconnaissance": 7464,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 2,
+      "seed": 43,
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Generic",
+        "Normal",
+        "Shellcode"
+      ],
+      "unknown": [
+        "Fuzzers",
+        "Reconnaissance",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 48360,
+      "test_known": 82863,
+      "test_unknown": 23404,
+      "removed_overlap": 1473,
+      "test_known_labels": {
+        "Normal": 51515,
+        "Exploits": 19784,
+        "Generic": 3936,
+        "DoS": 3761,
+        "Analysis": 1484,
+        "Backdoor": 1309,
+        "Shellcode": 1074
+      },
+      "test_unknown_labels": {
+        "Fuzzers": 15814,
+        "Reconnaissance": 7464,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 2,
+      "seed": 44,
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Generic",
+        "Normal",
+        "Shellcode"
+      ],
+      "unknown": [
+        "Fuzzers",
+        "Reconnaissance",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 41586,
+      "test_known": 73685,
+      "test_unknown": 32906,
+      "removed_overlap": 1149,
+      "test_known_labels": {
+        "Normal": 51496,
+        "Fuzzers": 15830,
+        "DoS": 3782,
+        "Analysis": 1502,
+        "Shellcode": 1075
+      },
+      "test_unknown_labels": {
+        "Exploits": 19805,
+        "Reconnaissance": 7484,
+        "Generic": 4175,
+        "Backdoor": 1315,
+        "Worms": 127
+      },
+      "dataset": "unsw",
+      "partition": 3,
+      "seed": 42,
+      "known": [
+        "Analysis",
+        "DoS",
+        "Fuzzers",
+        "Normal",
+        "Shellcode"
+      ],
+      "unknown": [
+        "Backdoor",
+        "Exploits",
+        "Generic",
+        "Reconnaissance",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 41586,
+      "test_known": 73685,
+      "test_unknown": 32906,
+      "removed_overlap": 1149,
+      "test_known_labels": {
+        "Normal": 51496,
+        "Fuzzers": 15830,
+        "DoS": 3782,
+        "Analysis": 1502,
+        "Shellcode": 1075
+      },
+      "test_unknown_labels": {
+        "Exploits": 19805,
+        "Reconnaissance": 7484,
+        "Generic": 4175,
+        "Backdoor": 1315,
+        "Worms": 127
+      },
+      "dataset": "unsw",
+      "partition": 3,
+      "seed": 43,
+      "known": [
+        "Analysis",
+        "DoS",
+        "Fuzzers",
+        "Normal",
+        "Shellcode"
+      ],
+      "unknown": [
+        "Backdoor",
+        "Exploits",
+        "Generic",
+        "Reconnaissance",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 41586,
+      "test_known": 73685,
+      "test_unknown": 32906,
+      "removed_overlap": 1149,
+      "test_known_labels": {
+        "Normal": 51496,
+        "Fuzzers": 15830,
+        "DoS": 3782,
+        "Analysis": 1502,
+        "Shellcode": 1075
+      },
+      "test_unknown_labels": {
+        "Exploits": 19805,
+        "Reconnaissance": 7484,
+        "Generic": 4175,
+        "Backdoor": 1315,
+        "Worms": 127
+      },
+      "dataset": "unsw",
+      "partition": 3,
+      "seed": 44,
+      "known": [
+        "Analysis",
+        "DoS",
+        "Fuzzers",
+        "Normal",
+        "Shellcode"
+      ],
+      "unknown": [
+        "Backdoor",
+        "Exploits",
+        "Generic",
+        "Reconnaissance",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 45310,
+      "test_known": 81461,
+      "test_unknown": 25020,
+      "removed_overlap": 1259,
+      "test_known_labels": {
+        "Normal": 51516,
+        "Exploits": 19824,
+        "Reconnaissance": 7285,
+        "Analysis": 1506,
+        "Backdoor": 1330
+      },
+      "test_unknown_labels": {
+        "Fuzzers": 15847,
+        "Generic": 4175,
+        "DoS": 3784,
+        "Shellcode": 1088,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 4,
+      "seed": 42,
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "Exploits",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "DoS",
+        "Fuzzers",
+        "Generic",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 45310,
+      "test_known": 81461,
+      "test_unknown": 25020,
+      "removed_overlap": 1259,
+      "test_known_labels": {
+        "Normal": 51516,
+        "Exploits": 19824,
+        "Reconnaissance": 7285,
+        "Analysis": 1506,
+        "Backdoor": 1330
+      },
+      "test_unknown_labels": {
+        "Fuzzers": 15847,
+        "Generic": 4175,
+        "DoS": 3784,
+        "Shellcode": 1088,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 4,
+      "seed": 43,
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "Exploits",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "DoS",
+        "Fuzzers",
+        "Generic",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 45310,
+      "test_known": 81461,
+      "test_unknown": 25020,
+      "removed_overlap": 1259,
+      "test_known_labels": {
+        "Normal": 51516,
+        "Exploits": 19824,
+        "Reconnaissance": 7285,
+        "Analysis": 1506,
+        "Backdoor": 1330
+      },
+      "test_unknown_labels": {
+        "Fuzzers": 15847,
+        "Generic": 4175,
+        "DoS": 3784,
+        "Shellcode": 1088,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 4,
+      "seed": 44,
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "Exploits",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "DoS",
+        "Fuzzers",
+        "Generic",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 51480,
+      "test_known": 94936,
+      "test_unknown": 11374,
+      "removed_overlap": 1430,
+      "test_known_labels": {
+        "Normal": 51496,
+        "Exploits": 19800,
+        "Fuzzers": 15819,
+        "Generic": 3936,
+        "Analysis": 1488,
+        "Backdoor": 1322,
+        "Shellcode": 1075
+      },
+      "test_unknown_labels": {
+        "Reconnaissance": 7481,
+        "DoS": 3767,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 5,
+      "seed": 42,
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Shellcode"
+      ],
+      "unknown": [
+        "DoS",
+        "Reconnaissance",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 51480,
+      "test_known": 94936,
+      "test_unknown": 11374,
+      "removed_overlap": 1430,
+      "test_known_labels": {
+        "Normal": 51496,
+        "Exploits": 19800,
+        "Fuzzers": 15819,
+        "Generic": 3936,
+        "Analysis": 1488,
+        "Backdoor": 1322,
+        "Shellcode": 1075
+      },
+      "test_unknown_labels": {
+        "Reconnaissance": 7481,
+        "DoS": 3767,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 5,
+      "seed": 43,
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Shellcode"
+      ],
+      "unknown": [
+        "DoS",
+        "Reconnaissance",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 51480,
+      "test_known": 94936,
+      "test_unknown": 11374,
+      "removed_overlap": 1430,
+      "test_known_labels": {
+        "Normal": 51496,
+        "Exploits": 19800,
+        "Fuzzers": 15819,
+        "Generic": 3936,
+        "Analysis": 1488,
+        "Backdoor": 1322,
+        "Shellcode": 1075
+      },
+      "test_unknown_labels": {
+        "Reconnaissance": 7481,
+        "DoS": 3767,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 5,
+      "seed": 44,
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Shellcode"
+      ],
+      "unknown": [
+        "DoS",
+        "Reconnaissance",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 48521,
+      "test_known": 83838,
+      "test_unknown": 22291,
+      "removed_overlap": 1611,
+      "test_known_labels": {
+        "Normal": 51516,
+        "Exploits": 19800,
+        "Reconnaissance": 7264,
+        "Generic": 3936,
+        "Backdoor": 1322
+      },
+      "test_unknown_labels": {
+        "Fuzzers": 15826,
+        "DoS": 3764,
+        "Analysis": 1487,
+        "Shellcode": 1088,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 6,
+      "seed": 42,
+      "known": [
+        "Backdoor",
+        "Exploits",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "Analysis",
+        "DoS",
+        "Fuzzers",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 48521,
+      "test_known": 83838,
+      "test_unknown": 22291,
+      "removed_overlap": 1611,
+      "test_known_labels": {
+        "Normal": 51516,
+        "Exploits": 19800,
+        "Reconnaissance": 7264,
+        "Generic": 3936,
+        "Backdoor": 1322
+      },
+      "test_unknown_labels": {
+        "Fuzzers": 15826,
+        "DoS": 3764,
+        "Analysis": 1487,
+        "Shellcode": 1088,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 6,
+      "seed": 43,
+      "known": [
+        "Backdoor",
+        "Exploits",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "Analysis",
+        "DoS",
+        "Fuzzers",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 48521,
+      "test_known": 83838,
+      "test_unknown": 22291,
+      "removed_overlap": 1611,
+      "test_known_labels": {
+        "Normal": 51516,
+        "Exploits": 19800,
+        "Reconnaissance": 7264,
+        "Generic": 3936,
+        "Backdoor": 1322
+      },
+      "test_unknown_labels": {
+        "Fuzzers": 15826,
+        "DoS": 3764,
+        "Analysis": 1487,
+        "Shellcode": 1088,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 6,
+      "seed": 44,
+      "known": [
+        "Backdoor",
+        "Exploits",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "Analysis",
+        "DoS",
+        "Fuzzers",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 47846,
+      "test_known": 84635,
+      "test_unknown": 21393,
+      "removed_overlap": 1712,
+      "test_known_labels": {
+        "Normal": 51496,
+        "Fuzzers": 15810,
+        "Reconnaissance": 7249,
+        "Generic": 3936,
+        "DoS": 3760,
+        "Backdoor": 1309,
+        "Shellcode": 1075
+      },
+      "test_unknown_labels": {
+        "Exploits": 19783,
+        "Analysis": 1483,
+        "Worms": 127
+      },
+      "dataset": "unsw",
+      "partition": 7,
+      "seed": 42,
+      "known": [
+        "Backdoor",
+        "DoS",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance",
+        "Shellcode"
+      ],
+      "unknown": [
+        "Analysis",
+        "Exploits",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 47846,
+      "test_known": 84635,
+      "test_unknown": 21393,
+      "removed_overlap": 1712,
+      "test_known_labels": {
+        "Normal": 51496,
+        "Fuzzers": 15810,
+        "Reconnaissance": 7249,
+        "Generic": 3936,
+        "DoS": 3760,
+        "Backdoor": 1309,
+        "Shellcode": 1075
+      },
+      "test_unknown_labels": {
+        "Exploits": 19783,
+        "Analysis": 1483,
+        "Worms": 127
+      },
+      "dataset": "unsw",
+      "partition": 7,
+      "seed": 43,
+      "known": [
+        "Backdoor",
+        "DoS",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance",
+        "Shellcode"
+      ],
+      "unknown": [
+        "Analysis",
+        "Exploits",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 47846,
+      "test_known": 84635,
+      "test_unknown": 21393,
+      "removed_overlap": 1712,
+      "test_known_labels": {
+        "Normal": 51496,
+        "Fuzzers": 15810,
+        "Reconnaissance": 7249,
+        "Generic": 3936,
+        "DoS": 3760,
+        "Backdoor": 1309,
+        "Shellcode": 1075
+      },
+      "test_unknown_labels": {
+        "Exploits": 19783,
+        "Analysis": 1483,
+        "Worms": 127
+      },
+      "dataset": "unsw",
+      "partition": 7,
+      "seed": 44,
+      "known": [
+        "Backdoor",
+        "DoS",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance",
+        "Shellcode"
+      ],
+      "unknown": [
+        "Analysis",
+        "Exploits",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 46196,
+      "test_known": 81333,
+      "test_unknown": 24781,
+      "removed_overlap": 1626,
+      "test_known_labels": {
+        "Normal": 51497,
+        "Fuzzers": 15824,
+        "Reconnaissance": 7266,
+        "Generic": 3936,
+        "Analysis": 1487,
+        "Backdoor": 1323
+      },
+      "test_unknown_labels": {
+        "Exploits": 19800,
+        "DoS": 3765,
+        "Shellcode": 1089,
+        "Worms": 127
+      },
+      "dataset": "unsw",
+      "partition": 8,
+      "seed": 42,
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "DoS",
+        "Exploits",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 46196,
+      "test_known": 81333,
+      "test_unknown": 24781,
+      "removed_overlap": 1626,
+      "test_known_labels": {
+        "Normal": 51497,
+        "Fuzzers": 15824,
+        "Reconnaissance": 7266,
+        "Generic": 3936,
+        "Analysis": 1487,
+        "Backdoor": 1323
+      },
+      "test_unknown_labels": {
+        "Exploits": 19800,
+        "DoS": 3765,
+        "Shellcode": 1089,
+        "Worms": 127
+      },
+      "dataset": "unsw",
+      "partition": 8,
+      "seed": 43,
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "DoS",
+        "Exploits",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 46196,
+      "test_known": 81333,
+      "test_unknown": 24781,
+      "removed_overlap": 1626,
+      "test_known_labels": {
+        "Normal": 51497,
+        "Fuzzers": 15824,
+        "Reconnaissance": 7266,
+        "Generic": 3936,
+        "Analysis": 1487,
+        "Backdoor": 1323
+      },
+      "test_unknown_labels": {
+        "Exploits": 19800,
+        "DoS": 3765,
+        "Shellcode": 1089,
+        "Worms": 127
+      },
+      "dataset": "unsw",
+      "partition": 8,
+      "seed": 44,
+      "known": [
+        "Analysis",
+        "Backdoor",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "DoS",
+        "Exploits",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 55077,
+      "test_known": 103336,
+      "test_unknown": 2696,
+      "removed_overlap": 1708,
+      "test_known_labels": {
+        "Normal": 51497,
+        "Exploits": 19782,
+        "Fuzzers": 15805,
+        "Reconnaissance": 7248,
+        "Generic": 3936,
+        "DoS": 3759,
+        "Backdoor": 1309
+      },
+      "test_unknown_labels": {
+        "Analysis": 1483,
+        "Shellcode": 1087,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 9,
+      "seed": 42,
+      "known": [
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "Analysis",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 55077,
+      "test_known": 103336,
+      "test_unknown": 2696,
+      "removed_overlap": 1708,
+      "test_known_labels": {
+        "Normal": 51497,
+        "Exploits": 19782,
+        "Fuzzers": 15805,
+        "Reconnaissance": 7248,
+        "Generic": 3936,
+        "DoS": 3759,
+        "Backdoor": 1309
+      },
+      "test_unknown_labels": {
+        "Analysis": 1483,
+        "Shellcode": 1087,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 9,
+      "seed": 43,
+      "known": [
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "Analysis",
+        "Shellcode",
+        "Worms"
+      ]
+    },
+    {
+      "train_known": 55077,
+      "test_known": 103336,
+      "test_unknown": 2696,
+      "removed_overlap": 1708,
+      "test_known_labels": {
+        "Normal": 51497,
+        "Exploits": 19782,
+        "Fuzzers": 15805,
+        "Reconnaissance": 7248,
+        "Generic": 3936,
+        "DoS": 3759,
+        "Backdoor": 1309
+      },
+      "test_unknown_labels": {
+        "Analysis": 1483,
+        "Shellcode": 1087,
+        "Worms": 126
+      },
+      "dataset": "unsw",
+      "partition": 9,
+      "seed": 44,
+      "known": [
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance"
+      ],
+      "unknown": [
+        "Analysis",
+        "Shellcode",
+        "Worms"
+      ]
+    }
+  ],
+  "shift": [
+    {
+      "dataset": "unsw",
+      "partition": 0,
+      "openness": 0.1339745962155614,
+      "mmd_known_train_vs_known_test": 0.0022764205932617188,
+      "mmd_known_train_vs_unknown_test": 0.05341804027557373,
+      "test_known_label_count": 6
+    },
+    {
+      "dataset": "unsw",
+      "partition": 1,
+      "openness": 0.09251478702696991,
+      "mmd_known_train_vs_known_test": 0.003850221633911133,
+      "mmd_known_train_vs_unknown_test": 0.04071307182312012,
+      "test_known_label_count": 7
+    },
+    {
+      "dataset": "unsw",
+      "partition": 2,
+      "openness": 0.09251478702696991,
+      "mmd_known_train_vs_known_test": 0.008257150650024414,
+      "mmd_known_train_vs_unknown_test": 0.039444684982299805,
+      "test_known_label_count": 7
+    },
+    {
+      "dataset": "unsw",
+      "partition": 3,
+      "openness": 0.18350341907227397,
+      "mmd_known_train_vs_known_test": 0.00445246696472168,
+      "mmd_known_train_vs_unknown_test": 0.044551849365234375,
+      "test_known_label_count": 5
+    },
+    {
+      "dataset": "unsw",
+      "partition": 4,
+      "openness": 0.18350341907227397,
+      "mmd_known_train_vs_known_test": 0.004486560821533203,
+      "mmd_known_train_vs_unknown_test": 0.03984057903289795,
+      "test_known_label_count": 5
+    },
+    {
+      "dataset": "unsw",
+      "partition": 5,
+      "openness": 0.09251478702696991,
+      "mmd_known_train_vs_known_test": 0.00443720817565918,
+      "mmd_known_train_vs_unknown_test": 0.03872251510620117,
+      "test_known_label_count": 7
+    },
+    {
+      "dataset": "unsw",
+      "partition": 6,
+      "openness": 0.18350341907227397,
+      "mmd_known_train_vs_known_test": 0.005079984664916992,
+      "mmd_known_train_vs_unknown_test": 0.03366255760192871,
+      "test_known_label_count": 5
+    },
+    {
+      "dataset": "unsw",
+      "partition": 7,
+      "openness": 0.09251478702696991,
+      "mmd_known_train_vs_known_test": 0.005209803581237793,
+      "mmd_known_train_vs_unknown_test": 0.06481003761291504,
+      "test_known_label_count": 7
+    },
+    {
+      "dataset": "unsw",
+      "partition": 8,
+      "openness": 0.1339745962155614,
+      "mmd_known_train_vs_known_test": 0.0025730133056640625,
+      "mmd_known_train_vs_unknown_test": 0.05097544193267822,
+      "test_known_label_count": 6
+    },
+    {
+      "dataset": "unsw",
+      "partition": 9,
+      "openness": 0.09251478702696991,
+      "mmd_known_train_vs_known_test": 0.0031489133834838867,
+      "mmd_known_train_vs_unknown_test": 0.09125423431396484,
+      "test_known_label_count": 7
+    }
+  ]
+}
