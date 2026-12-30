@@ -61,13 +61,13 @@
 \cortext[1]{Corresponding author}
 
 \begin{abstract}
-Machine-learning intrusion detection systems (IDS) are usually evaluated on attack classes seen during training, but deployed networks face distribution shift and unseen attacks. Post-hoc rejection scores flag unfamiliar traffic, yet a single global threshold applies one risk budget across known classes and can over-reject minority classes. This study proposes CCR-M7, a class-conditional risk-calibrated rejection rule for a rank-normalized ensemble of maximum softmax probability, energy, and Mahalanobis scores. CCR-M7 keeps the classifier and scores fixed and allocates the target false-positive budget per predicted known class on a labeled calibration slice, with a global fallback for sparse classes. The leakage-aware evaluation uses the partition as replication unit: 10 unknown-class partitions times 3 seeds for UNSW-NB15 (official split), CICIDS2017 (day shift), and X-IIoTID (chronological split). At the 0.10 risk budget after selective recalibration (90\% known-test calibration slice; $n_{\min}=20$ with global fallback), CCR-M7 reduced worst-class known false-positive rate (FPR) relative to global M7 on all three datasets (UNSW-NB15: 0.563 to 0.118; CICIDS2017: 1.000 to 0.285; X-IIoTID: 0.928 to 0.606; one-sided paired Wilcoxon over partitions, wins 10/10, 10/10, and 9/9 non-tied; Holm-adjusted $p=0.003$ across the pre-specified three-dataset family). The UDR effect was dataset-dependent (UNSW-NB15: 0.255 to 0.252; CICIDS2017: 0.474 to 0.402; X-IIoTID: 0.356 to 0.417), and threshold-free AUROC/FPR@TPR95 were unchanged because the score is identical. A near-perfect X-IIoTID result was quarantined after a leakage audit exposed a column-drop bug; corrected results are dataset-specific. The contribution is an auditable risk-allocation calibration rule, not a universal detector.
+Machine-learning intrusion detection systems (IDS) are usually evaluated on attack classes seen during training, but deployed networks face distribution shift and unseen attacks. A single global rejection threshold can impose very unequal false-rejection risk across known traffic. This study proposes CCR-M7, a class-conditional risk-calibrated rejection rule for a rank-normalized ensemble of maximum softmax probability, energy, and Mahalanobis scores. CCR-M7 keeps the classifier and scores fixed and sets one threshold per predicted known class, with a global fallback for sparse classes. Evaluation uses 10 unknown-class partitions and 3 seeds on UNSW-NB15, CICIDS2017 (day shift), and X-IIoTID (chronological split). At a 0.10 risk budget with 90\% of the known test data used for calibration ($n_{\min}=20$ with global fallback), worst-class known false-positive rate (FPR) over predicted classes fell on UNSW-NB15 (0.563 to 0.118), CICIDS2017 (1.000 to 0.285), and X-IIoTID (0.928 to 0.606; one-sided paired Wilcoxon over partitions, wins 10/10, 10/10, and 9/9 non-tied; Holm-adjusted $p=0.003$ across the pre-specified three-dataset family). The CICIDS2017 known test data contain no attacks, so its groups are benign traffic split by predicted label. With only 10\% used for calibration, the predicted-class gain remained on UNSW-NB15 (0.567 to 0.130) but vanished on CICIDS2017 and X-IIoTID. The unknown detection rate was dataset-dependent, and score-ranking metrics were unchanged because the score is identical. CCR-M7 is therefore a risk-allocation rule that needs a sufficiently large labeled calibration slice, not a universal detector.
 \end{abstract}
 
 \begin{highlights}
 \item CCR-M7 allocates open-set rejection risk per predicted class, not globally.
-\item Leakage-aware protocol: 10 unknown-class partitions x 3 seeds per dataset.
-\item CCR-M7 lowers worst-class known FPR on UNSW-NB15, CICIDS2017, and X-IIoTID.
+\item Leakage-aware evaluation uses 10 unknown-class partitions $\times$ 3 seeds per dataset.
+\item With 90\% calibration data, predicted-class worst FPR falls on all three sets.
 \item UDR and false-alarm effects are dataset-dependent and reported transparently.
 \item X-IIoTID leakage is diagnosed; invalid near-perfect runs are quarantined.
 \end{highlights}
@@ -117,13 +117,13 @@ FIRCE 2026 (full)~\cite{firce2026} & N & Y & Y & P \\
 FADES 2026 (full)~\cite{fades2026} & N & Y & Y & P \\
 CORAL-IDS 2026 (full)~\cite{coralids2026} & Y & Y & Y & Y \\
 RADIUS 2026 (abs.)~\cite{radius2026} & P & Y & Y & N \\
-Rahaman et al. 2026 (abs.)~\cite{rahaman2026} & N & P & Y & Y \\
+Ahmed et al. 2026 (abs.)~\cite{rahaman2026} & N & P & Y & Y \\
 This work & Y & Y & Y & Y \\
 \bottomrule
 \end{tabular*}
 \end{table*}
 
-The closest full-text prior is CORAL-IDS, which combines MSP, Monte Carlo dropout entropy, and prototype distance with benign-percentile escalation thresholds, a leakage audit, and Holm-corrected paired Wilcoxon tests over ten seeds. The boundary is therefore not calibrated fusion in general. The present work differs in four auditable ways: (i) the base score is a fixed equal-weight rank normalization of MSP, energy, and Mahalanobis referenced only to known calibration scores; (ii) the proposed CCR-M7 allocates the rejection budget per predicted known class with a sparse-class fallback; (iii) inference uses unknown-class partitions as the replication unit (10 partitions $\times$ 3 seeds) across three datasets and shift types; and (iv) the report separates calibrated known rejection FPR from operational benign false-alarm rate and documents an X-IIoTID leakage diagnosis. This is a protocol/method-instantiation contribution, not a claim of being the first open-set IDS.
+The closest full-text prior is CORAL-IDS, which combines the complement of the benign probability, Monte Carlo dropout entropy, and prototype distance with benign-percentile escalation thresholds, a leakage audit, and Holm-corrected paired Wilcoxon tests over ten seeds. The boundary is therefore not calibrated fusion in general. The present work differs in four auditable ways: (i) the base score is a fixed equal-weight rank normalization of MSP, energy, and Mahalanobis referenced only to known calibration scores; (ii) the proposed CCR-M7 allocates the rejection budget per predicted known class with a sparse-class fallback; (iii) inference uses unknown-class partitions as the replication unit (10 partitions $\times$ 3 seeds) across three datasets and shift types; and (iv) the report separates calibrated known rejection FPR from operational benign false-alarm rate and documents an X-IIoTID leakage diagnosis. This is a protocol/method-instantiation contribution, not a claim of being the first open-set IDS.
 
 \section{Materials and method}
 Figure~\ref{fig:workflow} summarizes the audited workflow: known-only training, rank-normalized scoring, global/class-conditional calibration, and partition-level evaluation.
@@ -141,7 +141,7 @@ Three public IDS datasets were used (Table~\ref{tbl:datasets}): UNSW-NB15 with t
 \begin{figure}[pos=t]
   \centering
   \includegraphics[width=\columnwidth]{fig2_cas.pdf}
-  \caption{Test-set composition for the base partition (S1 context). Bars show the number of known-class and unknown-class test samples after leakage-aware preprocessing. CICIDS2017 and X-IIoTID have larger unknown portions, making unknown detection rate and false-rejection control especially relevant.}
+  \caption{Test-set composition of partition 0: shares of known-class and unknown-class test samples (mean over seeds: UNSW-NB15: 83,735/22,307; CICIDS2017: 29,966/34,072; X-IIoTID: 194,358/81,968). CICIDS2017 and X-IIoTID have larger unknown portions, making unknown detection rate and false-rejection control especially relevant.}
   \label{fig:composition}
 \end{figure}
 
@@ -236,7 +236,7 @@ X-IIoTID* & M7 global & 0.698 & 0.383 & 0.122 & 0.632 \\
 \subsection{CCR-M7 effect}
 Table~\ref{tbl:ccr} compares global M7 and CCR-M7 under S3 selective recalibration at $\alpha=0.10$ (90\% labeled known calibration slice, 10\% known evaluation; $n_{\min}=20$, global fallback). The primary effect is on risk allocation: worst-class known FPR falls sharply on all three datasets (UNSW-NB15 0.563 to 0.118; CICIDS2017 1.000 to 0.285; X-IIoTID 0.928 to 0.606). In the pre-specified three-dataset family of one-sided paired Wilcoxon tests over partitions, CCR-M7 wins in 10/10, 10/10, and 9/9 non-tied partitions (raw one-sided $p=$ 0.00098, 0.00098, and 0.00195), yielding Holm-adjusted $p=0.003$. The global known rejection FPR remains near the 0.10 budget.
 
-Figure~\ref{fig:main} provides the S1 baseline context (MSP/Energy/Mahalanobis/M7 across datasets), while Figure~\ref{fig:ccr} isolates the CCR-M7 contribution under S3 recalibration.
+Figure~\ref{fig:main} provides the S1 baseline context (MSP/Energy/Mahalanobis/M7 across datasets), while Figure~\ref{fig:ccr} isolates the CCR-M7 contribution under S3 recalibration. Table~\ref{tbl:sens} reports the diagnostic sensitivity to calibration-slice size, including the archived 10\%/90\% rerun; those additional comparisons are exploratory and are not part of the primary confirmatory family.
 
 \begin{figure*}[pos=t]
   \centering
@@ -296,12 +296,32 @@ Chronological + control + dedup & 0.856 & 0.838 \\
 \end{tabular*}
 \end{table}
 
+\begin{table*}[width=\textwidth,pos=t]
+\caption{Diagnostic sensitivity to calibration-slice size (S3, $\alpha=0.10$): global M7 $\to$ CCR-M7, means over 10 partitions. The 10\%/90\% rows come from the archived diagnostic rerun and are not part of the primary 90\%/10\% confirmatory analysis. $p$-values are unadjusted two-sided Wilcoxon signed-rank tests (for the 90\% rows, twice the one-sided primary $p$-values); ``--'' marks tied partitions. True-class worst FPR was not computed for the 90\% UNSW-NB15 and X-IIoTID runs; CICIDS2017 known test data are benign only.}
+\label{tbl:sens}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\tblwidth}{@{}p{0.14\textwidth}p{0.16\textwidth}CCCC@{}}
+\toprule
+Calibration share & Dataset & Worst FPR (pred.) & $p$ & Worst FPR (true) & UDR \\
+\midrule
+90\% & UNSW-NB15 & 0.563 $\to$ 0.118 & 0.002 & -- & 0.255 $\to$ 0.252 \\
+     & CICIDS2017 & 1.000 $\to$ 0.285 & 0.002 & 0.099 $\to$ 0.099 & 0.474 $\to$ 0.402 \\
+     & X-IIoTID* & 0.928 $\to$ 0.606 & 0.004 & -- & 0.356 $\to$ 0.417 \\ \midrule
+10\% & UNSW-NB15 & 0.567 $\to$ 0.130 & 0.002 & 0.355 $\to$ 0.249 & 0.255 $\to$ 0.253 \\
+     & CICIDS2017 & 0.997 $\to$ 0.996 & 0.250 & 0.101 $\to$ 0.108 & 0.472 $\to$ 0.473 \\
+     & X-IIoTID* & 0.937 $\to$ 0.937 & -- & 0.203 $\to$ 0.112 & 0.354 $\to$ 0.487 \\
+\bottomrule
+\end{tabular*}
+\noindent{\scriptsize *Leakage-audited corrected rerun; diagnostic only.}
+\end{table*}
+
 \section{Discussion}
 The main empirical result is narrow but useful: the same fused score can satisfy a global FPR budget while imposing extreme rejection on specific known classes. On CICIDS2017 day-shift, global M7 reached a 0.099 mean known FPR but rejected every evaluated sample in the worst predicted known class; CCR-M7 reduced that worst-class FPR to 0.285 while preserving the same global budget. This is the operational meaning of class-conditional risk calibration.
 
 The trade-off is also visible. CCR-M7 does not create new separability; it reallocates decisions along an existing score. Therefore AUROC and FPR@TPR95 are unchanged, and UDR can decrease when the global threshold was previously over-rejecting rare classes that also absorbed unknown-like scores. The method should be selected when classwise false-rejection harm matters, and reported alongside benign FAR and UDR rather than as a stand-alone accuracy gain.
 
-The evidence is limited to three public datasets, one MLP backbone, and one target-risk family. Worst-class estimates are sensitive to small predicted-class groups, and class-conditional calibration itself requires enough labeled examples per predicted class ($n_{\min}=20$, otherwise the global fallback applies); this fallback is needed for sparse X-IIoTID calibration groups such as \texttt{Generic\_scanning} and \texttt{MQTT\_cloud\_broker\_subscription}. Calibration slice size is a material operating condition, not a minor implementation detail: in a separate diagnostic rerun with only 10\% of known-test rows used for calibration and 90\% for evaluation (archived in the public artifact package), predicted-class worst-class FPR gains shrink to 0.567 to 0.130 on UNSW-NB15 and essentially vanish on CICIDS2017 (0.997 to 0.996) and X-IIoTID (0.937 to 0.937). The reported S3 results therefore apply to a setting with a large labeled in-domain known calibration slice, and the rule should not be expected to equalize per-class risk when calibration labels are scarce. Only S1 and S3 conditions are reported in the main CCR-M7 comparison (S2 is not claimed as a calibrated result here). RADIUS and Rahaman et al. were boundary-checked at abstract level because full texts were unavailable; no omission claim is made. The X-IIoTID result is leakage-audited but not stable across score families. These constraints are part of the contribution: the paper documents where calibrated rejection is reliable, where it is not, and how the claim is audited.
+The evidence is limited to three public datasets, one MLP backbone, and one target-risk family. Worst-class estimates are sensitive to small predicted-class groups, and class-conditional calibration itself requires enough labeled examples per predicted class ($n_{\min}=20$, otherwise the global fallback applies); this fallback is needed for sparse X-IIoTID calibration groups such as \texttt{Generic\_scanning} and \texttt{MQTT\_cloud\_broker\_subscription}. Calibration slice size is a material operating condition, not a minor implementation detail: in a separate diagnostic rerun with only 10\% of known-test rows used for calibration and 90\% for evaluation (Table~\ref{tbl:sens}; archived in the public artifact package), predicted-class worst-class FPR gains shrink to 0.567 to 0.130 on UNSW-NB15 and essentially vanish on CICIDS2017 (0.997 to 0.996) and X-IIoTID (0.937 to 0.937). The reported S3 results therefore apply to a setting with a large labeled in-domain known calibration slice, and the rule should not be expected to equalize per-class risk when calibration labels are scarce. Only S1 and S3 conditions are reported in the main CCR-M7 comparison (S2 is not claimed as a calibrated result here). RADIUS and Ahmed et al. were boundary-checked at abstract level because full texts were unavailable; no omission claim is made. The X-IIoTID result is leakage-audited but not stable across score families. These constraints are part of the contribution: the paper documents where calibrated rejection is reliable, where it is not, and how the claim is audited.
 
 \section{Conclusion}
 CCR-M7 is a class-conditional risk-calibrated rejection rule for open-world IDS. It keeps the rank-normalized MSP+Energy+Mahalanobis score fixed and assigns rejection budgets per predicted known class, with a global fallback for sparse classes ($n_{\min}=20$). Across UNSW-NB15, CICIDS2017 day-shift, and X-IIoTID, it reduced worst-class known FPR substantially under the same 0.10 budget while leaving threshold-free score ranking unchanged. UDR and benign FAR effects were dataset-dependent, confirming that risk allocation is not the same as universal detection improvement. The defensible claim is an auditable, risk-allocating calibration method evaluated under leakage-controlled open-world IDS protocols. Future work should test learned or cost-weighted class budgets, additional backbones and datasets, and formal uncertainty guarantees under deployment shift.

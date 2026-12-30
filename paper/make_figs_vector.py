@@ -23,7 +23,7 @@ plt.rcParams.update({
 })
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-RES = os.path.normpath(os.path.join(ROOT, '..', 'Experiment', 'results', 'audit_v5'))
+RES = os.path.normpath(os.path.join(ROOT, '..', '..', 'Experiment', 'results', 'audit_v5'))
 CCR = os.path.join(RES, 'ccr_m7')
 OUT = ROOT
 
@@ -66,8 +66,8 @@ save('fig1_cas', fig)
 
 # ---------------------------------------------------------------- Fig. 2
 labels = ['UNSW-NB15\n(official split)', 'CICIDS2017\n(day shift)', 'X-IIoTID\n(chronological)']
-known = np.array([86221, 11182, 89652], dtype=float)
-unknown = np.array([19797, 59632, 28575], dtype=float)
+known = np.array([83735, 29966.3, 194358], dtype=float)
+unknown = np.array([22307, 34072.3, 81968], dtype=float)
 kp = known / (known + unknown) * 100
 up = 100 - kp
 y = np.arange(len(labels))
