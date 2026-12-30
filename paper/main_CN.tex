@@ -58,7 +58,7 @@
             state={Melaka},
             country={Malaysia}}
 
-\cortext[1]{Corresponding author}
+\cortext[1]{Corresponding author. Tel.: +62-8137-1053-832}
 
 \begin{abstract}
 Machine-learning intrusion detection systems (IDS) are usually evaluated on attack classes seen during training, but deployed networks face distribution shift and unseen attacks. A single global rejection threshold can impose very unequal false-rejection risk across known traffic. This study proposes CCR-M7, a class-conditional risk-calibrated rejection rule for a rank-normalized ensemble of maximum softmax probability, energy, and Mahalanobis scores. CCR-M7 keeps the classifier and scores fixed and sets one threshold per predicted known class, with a global fallback for sparse classes. Evaluation uses 10 unknown-class partitions and 3 seeds on UNSW-NB15, CICIDS2017 (day shift), and X-IIoTID (chronological split). At a 0.10 risk budget with 90\% of the known test data used for calibration ($n_{\min}=20$ with global fallback), worst-class known false-positive rate (FPR) over predicted classes fell on UNSW-NB15 (0.563 to 0.118), CICIDS2017 (1.000 to 0.285), and X-IIoTID (0.928 to 0.606; one-sided paired Wilcoxon over partitions, wins 10/10, 10/10, and 9/9 non-tied; Holm-adjusted $p=0.003$ across the pre-specified three-dataset family). The CICIDS2017 known test data contain no attacks, so its groups are benign traffic split by predicted label. With only 10\% used for calibration, the predicted-class gain remained on UNSW-NB15 (0.567 to 0.130) but vanished on CICIDS2017 and X-IIoTID. The unknown detection rate was dataset-dependent, and score-ranking metrics were unchanged because the score is identical. CCR-M7 is therefore a risk-allocation rule that needs a sufficiently large labeled calibration slice, not a universal detector.
@@ -351,19 +351,19 @@ The CCR-M7 evaluation reuses raw calibration/evaluation score matrices produced 
 
 %% Vitae: short biographies (max 100 words each). Passport-type photographs supplied as separate figure files.
 \bio{}
-\textbf{Januar Al Amien} is a doctoral candidate in Information Technology at Universiti Kebangsaan Malaysia (UKM) and a lecturer at Universitas Muhammadiyah Riau, Indonesia. His research focuses on network security, intrusion detection systems, and open-set recognition for operational traffic.
+\textbf{Januar Al Amien} is an Associate Professor of the Faculty of Computer Science, Universitas Muhammadiyah Riau, Pekanbaru 28000, Riau, Indonesia (corresponding author to provide phone: 62-8137-1053-832; email: januaralamien@umri.ac.id).
 \endbio
 
 \bio{}
-\textbf{Hadhrami Ab Ghani} is a Senior Lecturer at the Faculty of Data Science and Computing, Universiti Malaysia Kelantan, Malaysia. His research interests include cybersecurity, intrusion detection, and applied machine learning for networked systems.
+\textbf{Hadhrami Ab Ghani} is an Associate Professor of the Faculty of Data Science and Computing, Universiti Malaysia Kelantan, Kelantan, Malaysia (hadhrami.ag@umk.edu.my).
 \endbio
 
 \bio{}
-\textbf{Nurul Izrin Md Saleh} is a faculty member at the Faculty of Information and Communication Technology, Universiti Teknikal Malaysia Melaka, Malaysia. Her research interests include information security, network defense, and intelligent security analytics.
+\textbf{Nurul Izrin Md Saleh} is a Senior Lecturer of the Faculty of Information Communication and Technology, Universiti Teknikal Malaysia Melaka, Malaysia (izrin@utem.edu.my).
 \endbio
 
 \bio{}
-\textbf{Soni} is a lecturer at Universitas Muhammadiyah Riau, Indonesia. His research interests include computer networks, security monitoring, and applied machine learning.
+\textbf{Soni} is an Associate Professor of the Faculty of Computer Science, Universitas Muhammadiyah Riau, Pekanbaru 28000, Riau, Indonesia (email: soni@umri.ac.id).
 \endbio
 
 \end{document}
