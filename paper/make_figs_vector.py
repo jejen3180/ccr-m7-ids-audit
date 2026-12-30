@@ -6,7 +6,7 @@ import os
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-from matplotlib.patches import FancyBboxPatch
+from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Circle
 import pandas as pd
 import numpy as np
 
@@ -37,31 +37,79 @@ def save(name, fig):
 
 
 # ---------------------------------------------------------------- Fig. 1
-fig, ax = plt.subplots(figsize=(9.8, 2.3))
+# Colorblind-safe two-tier workflow (Okabe-Ito inspired), designed at final
+# publication width so that no effective font size falls below 7.5 pt.
+NAVY, MUTED, BORDER = '#1F2A37', '#5A6B7B', '#C7D0D9'
+BLUE, TEAL, ORANGE, PURPLE = '#1F6FB2', '#00806A', '#C85A17', '#7A5195'
+BLUE_T, TEAL_T, ORANGE_T, PURPLE_T = '#EAF2F8', '#E7F4F1', '#FBEEE6', '#F1ECF6'
+
+fig, ax = plt.subplots(figsize=(7.2, 3.45))
 ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.axis('off')
 fig.patch.set_facecolor('white')
-stages = [
-    ('3 public datasets\nUNSW-NB15, CICIDS2017,\nX-IIoTID', '#F2F2F2'),
-    ('Leakage-aware split\nknown / unknown classes\n10 partitions x 3 seeds', '#F8F8F8'),
-    ('Known-only MLP\nMSP, Energy, Mahalanobis\nrank-normalized M7', '#F2F2F2'),
-    ('Target-risk calibration\nglobal threshold\nS1 source / S3 target slice', '#F8F8F8'),
-    ('CCR-M7\nclass-conditional\nrisk budget per class', '#EAEAEA'),
-    ('Evaluate results\nworst-class FPR, UDR,\nCI / Holm Wilcoxon', '#F8F8F8'),
-]
-x, w, h, gap, y0 = 0.012, 0.133, 0.38, 0.038, 0.30
-for i, (txt, col) in enumerate(stages):
-    bx = x + i * (w + gap)
-    box = FancyBboxPatch((bx, y0), w, h,
-                         boxstyle='round,pad=0.008,rounding_size=0.012',
-                         linewidth=0.8, edgecolor='#444444', facecolor=col)
+
+def draw_card(x, y, w, h, num, title, body, accent, tint, highlight=False):
+    box = FancyBboxPatch((x, y), w, h,
+                         boxstyle='round,pad=0.004,rounding_size=0.018',
+                         linewidth=1.8 if highlight else 0.9,
+                         edgecolor=accent if highlight else BORDER,
+                         facecolor=tint, zorder=2)
     ax.add_patch(box)
-    ax.text(bx + w / 2, y0 + h / 2, txt, ha='center', va='center', fontsize=6.6,
-            linespacing=1.32, color='#111111')
-    if i < len(stages) - 1:
-        ax.annotate('', xy=(bx + w + gap - 0.003, y0 + h / 2),
-                    xytext=(bx + w + 0.003, y0 + h / 2),
-                    arrowprops=dict(arrowstyle='->', lw=0.9, color='#444444',
-                                    shrinkA=0, shrinkB=0))
+    ax.add_patch(FancyBboxPatch((x + 0.006, y + 0.014), 0.008, h - 0.028,
+                                boxstyle='round,pad=0.001,rounding_size=0.004',
+                                linewidth=0, facecolor=accent, zorder=3))
+    cx, cy = x + 0.036, y + h - 0.052
+    ax.add_patch(Circle((cx, cy), 0.022, facecolor=accent, edgecolor='none', zorder=4))
+    ax.text(cx, cy, str(num), ha='center', va='center', fontsize=7.5,
+            color='white', fontweight='bold', zorder=5)
+    ax.text(x + 0.070, y + h - 0.052, title, ha='left', va='center',
+            fontsize=8.6, color=NAVY, fontweight='bold', zorder=5)
+    ax.text(x + 0.022, y + h - 0.106, body, ha='left', va='top',
+            fontsize=7.7, color=NAVY, linespacing=1.38, zorder=5)
+
+def arrow(x1, y1, x2, y2):
+    ax.add_patch(FancyArrowPatch((x1, y1), (x2, y2), arrowstyle='-|>',
+                                 mutation_scale=10, lw=1.35, color=MUTED,
+                                 shrinkA=0, shrinkB=0, zorder=6))
+
+top = [
+    (1, 'Data and split', 'UNSW-NB15, CICIDS2017,\nX-IIoTID; 10 partitions\n$\\times$ 3 seeds; leakage control', BLUE, BLUE_T),
+    (2, 'Known-only scores', 'MLP trained on known classes\nMSP, Energy, Mahalanobis\nrank-normalized M7 fusion', TEAL, TEAL_T),
+    (3, 'Target-risk calibration', 'global M7 threshold $T_g$\nS3: 90% calibration slice\n10% held out; $\\alpha=0.10$', PURPLE, PURPLE_T),
+]
+w, gap, yt, ht = 0.300, 0.035, 0.56, 0.34
+for i, (num, title, body, ac, tint) in enumerate(top):
+    x = 0.02 + i * (w + gap)
+    draw_card(x, yt, w, ht, num, title, body, ac, tint)
+    if i < len(top) - 1:
+        arrow(x + w + 0.005, yt + ht / 2, x + w + gap - 0.005, yt + ht / 2)
+
+# Transition from global calibration (S1/S3) to class-conditional rule
+arrow(0.840, yt - 0.006, 0.840, 0.452)
+
+# Bottom tier flows right-to-left (numbered badges 4 -> 5 -> 6)
+bottom = [
+    (4, 'CCR-M7 (this work)', '$T_c=Q_{1-\\alpha}(R\\mid D_{cal}^c)$\nper-predicted-class threshold\nglobal fallback if $|D_{cal}^c|<20$', ORANGE, ORANGE_T, True),
+    (5, 'Partition evaluation', 'worst-class known FPR, UDR\nbenign false-alarm rate, CI\npaired Wilcoxon + Holm $p$', BLUE, BLUE_T, False),
+    (6, 'Audit and scope', 'X-IIoTID column-drop diagnosis\ninvalid runs quarantined\nauditable risk-allocation rule', TEAL, TEAL_T, False),
+]
+yb, hb = 0.10, 0.34
+for i, (num, title, body, ac, tint, hi) in enumerate(bottom):
+    x = 0.02 + (2 - i) * (w + gap)
+    draw_card(x, yb, w, hb, num, title, body, ac, tint, hi)
+    if i < len(bottom) - 1:
+        xr = 0.02 + (1 - i) * (w + gap)
+        arrow(x + 0.006, yb + hb / 2, xr - 0.005, yb + hb / 2)
+
+# Compact colour key (no title inside figure; see caption)
+for x, col, lab in [(0.02, BLUE, 'Data, split and evaluation'),
+                    (0.24, TEAL, 'Scores and audit'),
+                    (0.41, PURPLE, 'Global calibration'),
+                    (0.60, ORANGE, 'Proposed CCR-M7')]:
+    ax.add_patch(FancyBboxPatch((x, 0.030), 0.018, 0.026,
+                                boxstyle='round,pad=0.001,rounding_size=0.003',
+                                linewidth=0, facecolor=col, zorder=3))
+    ax.text(x + 0.026, 0.043, lab, ha='left', va='center',
+            fontsize=7.5, color=MUTED, zorder=3)
 save('fig1_cas', fig)
 
 # ---------------------------------------------------------------- Fig. 2
