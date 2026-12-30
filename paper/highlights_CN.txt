@@ -1,0 +1,5 @@
+﻿- CCR-M7 allocates open-set rejection risk per predicted class, not globally.
+- Leakage-aware evaluation uses 10 unknown-class partitions x 3 seeds per dataset.
+- CCR-M7 lowers worst-class known FPR on UNSW-NB15, CICIDS2017, and X-IIoTID.
+- UDR and false-alarm effects are dataset-dependent and reported transparently.
+- X-IIoTID leakage is diagnosed; invalid near-perfect runs are quarantined.

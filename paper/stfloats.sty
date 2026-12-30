@@ -1,2 +1,5 @@
-\ProvidesPackage{stfloats}[2026/12/26 shim for missing stfloats]
-\RequirePackage{dblfloatfix}
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{stfloats}[2026/12/26 local shim: cas-dc loads stfloats; dblfloatfix conflicts, so provide no-op]
+% cas-dc expects stfloats commands; modern dblfloatfix/stfloats overlap.
+% This shim intentionally does nothing.
+\endinput
