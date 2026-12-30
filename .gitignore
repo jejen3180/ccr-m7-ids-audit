@@ -14,3 +14,9 @@ Thumbs.db
 # large/raw artifacts (not for git)
 results/audit_v5/raw_*.npz
 results/**/_invalid_*/
+results/audit_v5/ccr_m7_rerun/
+results/audit_v5_smoke/
+**/__pycache__/
+*.pyc
+paper/04_FOTO_BIOGRAFI/
+

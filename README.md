@@ -3,7 +3,7 @@
 This repository contains the manuscript source, figures, evaluation code, and audit artifacts for:
 
 > **Class-conditional risk-calibrated rejection for open-world intrusion detection under distribution shift**  
-> Januar Al Amien, Hadhrami Ab Ghani, Nurul Izrin Md Saleh, Soni (2026). Manuscript prepared for journal submission.
+> Januar Al Amien, Hadhrami Ab Ghani, Nurul Izrin Md Saleh, Soni (2026). Manuscript prepared for *Computer Networks* (Elsevier).
 
 ## What this is
 
@@ -17,19 +17,19 @@ This repository contains the manuscript source, figures, evaluation code, and au
 |---|---:|---:|---:|---:|
 | UNSW-NB15 | 0.563 | 0.118 | 0.255 | 0.252 |
 | CICIDS2017 day-shift | 1.000 | 0.285 | 0.474 | 0.402 |
-| X-IIoTID (leakage-audited) | 0.928 | 0.606 | 0.356 | 0.418 |
+| X-IIoTID (leakage-audited) | 0.928 | 0.606 | 0.356 | 0.417 |
 
 Threshold-free metrics (AUROC/FPR@TPR95) are unchanged because CCR-M7 uses the same score and only changes classwise thresholds. UDR/benign-FAR effects are dataset-dependent.
 
 ## Repository layout
 
-- `paper/` — Elsevier CAS (cas-dc) LaTeX source, compiled PDF, figures, BibTeX.
-- `src/` — experiment and evaluation scripts (`eval_ccr_m7.py` computes CCR-M7 from v5 raw score matrices).
-- `results/audit_v5/` — partition-level metrics, confidence intervals, paired tests, manifests, and logs (no raw `.npz` matrices).
-- `results/audit_v5/ccr_m7/` — CCR-M7 metrics/CI/tests/per-class/worst-class outputs.
-- `results/audit_v5/CLAUDE_HANDOFF_v5/` — checksum-backed handoff package.
-- `results/diagnosis_xiiotid_v5/` — X-IIoTID leakage diagnosis (invalid tuple-drop run quarantined).
-- `AUDIT_NUMBER_SOURCES.md` — number-to-source audit.
+- `paper/` - Elsevier CAS (cas-dc) LaTeX source (`main_CN.tex`, numbered refs), compiled PDF, figures, BibTeX.
+- `src/` - experiment and evaluation scripts (`eval_ccr_m7.py` computes CCR-M7 from v5 raw score matrices).
+- `results/audit_v5/` - partition-level metrics, confidence intervals, paired tests, manifests, and logs (no raw `.npz` matrices).
+- `results/audit_v5/ccr_m7/` - CCR-M7 metrics/CI/tests/per-class/worst-class outputs.
+- `results/audit_v5/CLAUDE_HANDOFF_v5/` - checksum-backed handoff package.
+- `results/diagnosis_xiiotid_v5/` - X-IIoTID leakage diagnosis (invalid tuple-drop run quarantined).
+- `AUDIT_NUMBER_SOURCES.md` - number-to-source audit.
 
 ## Reproduce CCR-M7 evaluation
 
