@@ -271,7 +271,10 @@ X-IIoTID* & CCR-M7 & 0.100 [0.100,0.101] & 0.606 [0.495,0.731] & 0.417 [0.265,0.
 \end{tabular*}
 \end{table*}
 
-The UDR/false-alarm trade-off is dataset-dependent (Table~\ref{tbl:ccr}). Under the 90\% calibration / 10\% known-evaluation split ($n_{\min}=20$, global fallback), CCR-M7 reduces predicted-class worst-class FPR on all three datasets (UNSW-NB15 0.563 to 0.118; CICIDS2017 1.000 to 0.285; X-IIoTID 0.928 to 0.606). UDR changes little on UNSW-NB15 (0.255 to 0.252), decreases on CICIDS2017 (0.474 to 0.402; paired two-sided $p=0.002$), and increases on X-IIoTID (0.356 to 0.417; $p=0.695$). Operational benign FAR (rejection-only) increases on UNSW-NB15 (0.032 to 0.062), is unchanged on CICIDS2017 (0.099 to 0.099) because the day-shift known evaluation slice is dominated by BENIGN rows (mean 2{,}919.9 of about 3{,}000 rows per run, $\approx$97\%; the six attack classes still contribute 3.9--35.3 rows each), and decreases on X-IIoTID (0.133 to 0.102). Small predicted-class groups are a limitation: several CICIDS and X-IIoTID known classes have very small per-partition test support (e.g., CICIDS DoS slowloris mean $n\approx3.9$, DoS GoldenEye $6.8$; X-IIoTID \texttt{Generic\_scanning} $2.2$, \texttt{MQTT\_cloud\_broker\_subscription} $3.0$), so worst-class FPR is reported with partition bootstrap CIs and interpreted as risk-allocation evidence, not minority-class protection proof. As a support sensitivity check, restricting the worst-class calculation to predicted classes with $n\ge20$ evaluation rows still favors CCR-M7 on all three datasets (UNSW-NB15 0.563 to 0.118; CICIDS2017 0.942 to 0.127; X-IIoTID 0.358 to 0.136), indicating that the direction of the effect is not an artifact of tiny evaluation groups.
+The UDR/false-alarm trade-off is dataset-dependent (Table~\ref{tbl:ccr}). Under the 90\% calibration / 10\% known-evaluation split ($n_{\min}=20$, global fallback), CCR-M7 reduces predicted-class worst-class FPR on all three datasets (UNSW-NB15 0.563 to 0.118; CICIDS2017 1.000 to 0.285; X-IIoTID 0.928 to 0.606). UDR changes little on UNSW-NB15 (0.255 to 0.252), decreases on CICIDS2017 (0.474 to 0.402; paired two-sided $p=0.002$), and increases on X-IIoTID (0.356 to 0.417; $p=0.695$). Operational benign FAR (rejection-only) increases on UNSW-NB15 (0.032 to 0.062), is unchanged on CICIDS2017 (0.099 to 0.099) because the day-shift known evaluation slice is dominated by BENIGN rows (mean 2{,}919.9 of about 3{,}000 rows per run, $\approx$97\%; the six attack classes still contribute 3.9--35.3 rows each), and decreases on X-IIoTID (0.133 to 0.102). Small predicted-class groups are a limitation: several CICIDS and X-IIoTID known classes have very small per-partition test support (e.g., CICIDS DoS slowloris mean $n\approx3.9$, DoS GoldenEye $6.8$; X-IIoTID \texttt{Generic\_scanning} $2.2$, \texttt{MQTT\_cloud\_broker\_subscription} $3.0$), so worst-class FPR is reported with partition bootstrap CIs and interpreted as risk-allocation evidence, not minority-class protection proof.
+
+\paragraph{Sparse-class fallback ablation (diagnostic).}
+Because CCR-M7 falls back to $T_g$ when $n_c<n_{\min}$, we tested a non-tuned shrinkage fallback on the same S3 partitions/seeds ($\alpha=0.10$, no retraining): $T_c=\lambda Q_{1-\alpha,c}+(1-\lambda)T_g$, $\lambda=n_c/(n_c+n_{\min})$, applied only when $n_c<n_{\min}$ (dense classes kept $T_c=Q_{1-\alpha,c}$). UNSW-NB15 and CICIDS2017 had no sparse predicted calibration class under S3, so the result was identical to hard fallback (no regression). On X-IIoTID (0.73 sparse predicted evaluation classes per partition on average), mean worst-class FPR changed from 0.606 (hard fallback) to 0.511 (delta $-0.095$; wins/lose/tie 3/0/7) with global K-FPR/UDR/benign-FAR/attack-detection unchanged, but the paired partition-level improvement was not significant (one-sided Wilcoxon $p=0.125$); shrinking dense classes was regressive. We therefore retain the pre-specified hard global fallback as the canonical CCR-M7 rule and report sparse-class shrinkage only as a non-regressive candidate refinement. As a support sensitivity check, restricting the worst-class calculation to predicted classes with $n\ge20$ evaluation rows still favors CCR-M7 on all three datasets (UNSW-NB15 0.563 to 0.118; CICIDS2017 0.942 to 0.127; X-IIoTID 0.358 to 0.136), indicating that the direction of the effect is not an artifact of tiny evaluation groups.
 
 \subsection{X-IIoTID leakage diagnosis}
 \label{sec:leakage}
@@ -351,7 +354,7 @@ The CCR-M7 evaluation reuses raw calibration/evaluation score matrices produced 
 
 %% Vitae: short biographies (max 100 words each). Passport-type photographs supplied as separate figure files.
 \bio{}
-\textbf{Januar Al Amien} is an Associate Professor of the Faculty of Computer Science, Universitas Muhammadiyah Riau, Pekanbaru 28000, Riau, Indonesia (corresponding author to provide phone: 62-8137-1053-832; email: januaralamien@umri.ac.id).
+\textbf{Januar Al Amien} is an Associate Professor of the Faculty of Computer Science, Universitas Muhammadiyah Riau, Pekanbaru 28294, Riau, Indonesia (corresponding author to provide phone: 62-8137-1053-832; email: januaralamien@umri.ac.id).
 \endbio
 
 \bio{}
@@ -363,7 +366,7 @@ The CCR-M7 evaluation reuses raw calibration/evaluation score matrices produced 
 \endbio
 
 \bio{}
-\textbf{Soni} is an Associate Professor of the Faculty of Computer Science, Universitas Muhammadiyah Riau, Pekanbaru 28000, Riau, Indonesia (email: soni@umri.ac.id).
+\textbf{Soni} is an Associate Professor of the Faculty of Computer Science, Universitas Muhammadiyah Riau, Pekanbaru 28294, Riau, Indonesia (email: soni@umri.ac.id).
 \endbio
 
 \end{document}
